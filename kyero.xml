@@ -979,8 +979,8 @@
   </property>
   <property>
     <id>396098</id>
-    <date>2026-12-07 17:39:18</date>
-    <ref>CP43467</ref>
+    <date>2026-12-14 20:07:43</date>
+    <ref>CP44265</ref>
     <currency>EUR</currency>
     <price>499000</price>
     <price_freq>sale</price_freq>
@@ -1784,8 +1784,8 @@
   </property>
   <property>
     <id>398388</id>
-    <date>2026-12-07 17:38:51</date>
-    <ref>CP43466</ref>
+    <date>2026-12-14 20:07:15</date>
+    <ref>CP44264</ref>
     <currency>EUR</currency>
     <price>435000</price>
     <price_freq>sale</price_freq>
@@ -3383,8 +3383,8 @@
   </property>
   <property>
     <id>406494</id>
-    <date>2026-12-07 17:33:12</date>
-    <ref>CP43454</ref>
+    <date>2026-12-14 20:01:16</date>
+    <ref>CP44252</ref>
     <currency>EUR</currency>
     <price>1950000</price>
     <price_freq>sale</price_freq>
@@ -3393,8 +3393,8 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.50876909999999</latitude>
-      <longitude>-4.8881787</longitude>
+      <latitude>36.5097544</latitude>
+      <longitude>-4.8882484</longitude>
     </location>
     <type>Villa</type>
     <new_build>0</new_build>
@@ -4435,8 +4435,8 @@
   </property>
   <property>
     <id>424059</id>
-    <date>2026-12-07 17:32:17</date>
-    <ref>CP43452</ref>
+    <date>2026-12-14 20:00:08</date>
+    <ref>CP44250</ref>
     <currency>EUR</currency>
     <price>535000</price>
     <price_freq>sale</price_freq>
@@ -6161,8 +6161,8 @@
   </property>
   <property>
     <id>440530</id>
-    <date>2026-12-07 17:25:46</date>
-    <ref>CP43438</ref>
+    <date>2026-12-14 19:53:07</date>
+    <ref>CP44236</ref>
     <currency>EUR</currency>
     <price>1695000</price>
     <price_freq>sale</price_freq>
@@ -8224,8 +8224,8 @@
   </property>
   <property>
     <id>464318</id>
-    <date>2026-12-07 17:31:22</date>
-    <ref>CP43450</ref>
+    <date>2026-12-14 19:59:09</date>
+    <ref>CP44248</ref>
     <currency>EUR</currency>
     <price>895000</price>
     <price_freq>sale</price_freq>
@@ -11084,8 +11084,8 @@
   </property>
   <property>
     <id>476207</id>
-    <date>2026-12-07 17:31:49</date>
-    <ref>CP43451</ref>
+    <date>2026-12-14 19:59:48</date>
+    <ref>CP44249</ref>
     <currency>EUR</currency>
     <price>575000</price>
     <price_freq>sale</price_freq>
@@ -11093,8 +11093,8 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4782954</latitude>
-      <longitude>-5.0215733</longitude>
+      <latitude>36.4792194</latitude>
+      <longitude>-5.0215568</longitude>
     </location>
     <type>Villa</type>
     <new_build>0</new_build>
@@ -14365,8 +14365,8 @@
   </property>
   <property>
     <id>531533</id>
-    <date>2026-12-07 17:32:44</date>
-    <ref>CP43453</ref>
+    <date>2026-12-14 20:00:47</date>
+    <ref>CP44251</ref>
     <currency>EUR</currency>
     <price>535000</price>
     <price_freq>sale</price_freq>
@@ -14375,8 +14375,8 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Atalaya</location_detail>
     <location>
-      <latitude>36.479205</latitude>
-      <longitude>-5.021781799999999</longitude>
+      <latitude>36.47036</latitude>
+      <longitude>-5.02173</longitude>
     </location>
     <type>Apartment</type>
     <new_build>0</new_build>
@@ -20588,7 +20588,7 @@
   </property>
   <property>
     <id>1000070</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 18:46:42</date>
     <ref>CP50069K</ref>
     <currency>EUR</currency>
     <price>1695000</price>
@@ -20832,8 +20832,8 @@
   </property>
   <property>
     <id>581369</id>
-    <date>2026-12-07 17:29:58</date>
-    <ref>CP43447</ref>
+    <date>2026-12-14 19:57:25</date>
+    <ref>CP44245</ref>
     <currency>EUR</currency>
     <price>957000</price>
     <price_freq>sale</price_freq>
@@ -24846,7 +24846,7 @@
   </property>
   <property>
     <id>1000071</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 13:09:11</date>
     <ref>CP50070K</ref>
     <currency>EUR</currency>
     <price>2050000</price>
@@ -24964,7 +24964,7 @@
   </property>
   <property>
     <id>1000072</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 19:38:43</date>
     <ref>CP50071K</ref>
     <currency>EUR</currency>
     <price>595000</price>
@@ -25313,7 +25313,7 @@
   </property>
   <property>
     <id>1000073</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 18:45:15</date>
     <ref>CP50072K</ref>
     <currency>EUR</currency>
     <price>998000</price>
@@ -25529,7 +25529,7 @@
   </property>
   <property>
     <id>1000074</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 20:03:57</date>
     <ref>CP50073K</ref>
     <currency>EUR</currency>
     <price>450000</price>
@@ -25717,7 +25717,7 @@
   </property>
   <property>
     <id>1000075</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 18:15:57</date>
     <ref>CP50074K</ref>
     <currency>EUR</currency>
     <price>995000</price>
@@ -25862,7 +25862,7 @@
   </property>
   <property>
     <id>1000076</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 18:44:18</date>
     <ref>CP50075K</ref>
     <currency>EUR</currency>
     <price>755000</price>
@@ -26168,7 +26168,7 @@
   </property>
   <property>
     <id>1000077</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 18:18:14</date>
     <ref>CP50076K</ref>
     <currency>EUR</currency>
     <price>467000</price>
@@ -26343,7 +26343,7 @@
   </property>
   <property>
     <id>1000078</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 19:04:43</date>
     <ref>CP50077K</ref>
     <currency>EUR</currency>
     <price>2050000</price>
@@ -26459,7 +26459,7 @@
   </property>
   <property>
     <id>1000079</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 18:43:50</date>
     <ref>CP50078K</ref>
     <currency>EUR</currency>
     <price>685000</price>
@@ -26642,7 +26642,7 @@
   </property>
   <property>
     <id>1000080</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-11 14:57:49</date>
     <ref>CP50079K</ref>
     <currency>EUR</currency>
     <price>350000</price>
@@ -26971,7 +26971,7 @@
   </property>
   <property>
     <id>1000081</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 20:03:29</date>
     <ref>CP50080K</ref>
     <currency>EUR</currency>
     <price>476700</price>
@@ -27156,7 +27156,7 @@
   </property>
   <property>
     <id>1000082</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 13:12:32</date>
     <ref>CP50081K</ref>
     <currency>EUR</currency>
     <price>595000</price>
@@ -27337,7 +27337,7 @@
   </property>
   <property>
     <id>1000083</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 19:44:18</date>
     <ref>CP50082K</ref>
     <currency>EUR</currency>
     <price>407000</price>
@@ -27914,7 +27914,7 @@
   </property>
   <property>
     <id>1000084</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-11 15:22:09</date>
     <ref>CP50083K</ref>
     <currency>EUR</currency>
     <price>967000</price>
@@ -28094,7 +28094,7 @@
   </property>
   <property>
     <id>1000085</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-14 13:11:18</date>
     <ref>CP50084K</ref>
     <currency>EUR</currency>
     <price>525000</price>
@@ -28434,7 +28434,7 @@
   </property>
   <property>
     <id>1000086</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-11 14:20:08</date>
     <ref>CP50085K</ref>
     <currency>EUR</currency>
     <price>6495000</price>
@@ -28826,7 +28826,7 @@
   </property>
   <property>
     <id>1000087</id>
-    <date>2026-12-15 14:20:58</date>
+    <date>2026-12-11 14:23:16</date>
     <ref>CP50086K</ref>
     <currency>EUR</currency>
     <price>4695000</price>
@@ -28975,8 +28975,8 @@
   </property>
   <property>
     <id>630693</id>
-    <date>2026-12-07 17:36:31</date>
-    <ref>CP43461</ref>
+    <date>2026-12-14 20:04:44</date>
+    <ref>CP44259</ref>
     <currency>EUR</currency>
     <price>1975000</price>
     <price_freq>sale</price_freq>
@@ -30787,8 +30787,8 @@
   </property>
   <property>
     <id>639247</id>
-    <date>2026-12-07 17:34:10</date>
-    <ref>CP43456</ref>
+    <date>2026-12-14 20:02:15</date>
+    <ref>CP44254</ref>
     <currency>EUR</currency>
     <price>1750000</price>
     <price_freq>sale</price_freq>
@@ -30968,8 +30968,8 @@
   </property>
   <property>
     <id>640204</id>
-    <date>2026-12-07 17:34:38</date>
-    <ref>CP43457</ref>
+    <date>2026-12-14 20:02:34</date>
+    <ref>CP44255</ref>
     <currency>EUR</currency>
     <price>454000</price>
     <price_freq>sale</price_freq>
@@ -31119,8 +31119,8 @@
   </property>
   <property>
     <id>640429</id>
-    <date>2026-12-07 17:30:55</date>
-    <ref>CP43449</ref>
+    <date>2026-12-14 19:58:49</date>
+    <ref>CP44247</ref>
     <currency>EUR</currency>
     <price>460000</price>
     <price_freq>sale</price_freq>
@@ -33677,184 +33677,6 @@
     <video_url>https://youtu.be/z30pbGIKcbs</video_url>
   </property>
   <property>
-    <id>651783</id>
-    <date>2026-12-14 17:49:48</date>
-    <ref>CP43993</ref>
-    <currency>EUR</currency>
-    <price>2675000</price>
-    <price_freq>sale</price_freq>
-    <country>Spain</country>
-    <province>Malaga</province>
-    <town>Marbella</town>
-    <location_detail>Marbella - Puerto Banus</location_detail>
-    <location>
-      <latitude>36.4858718</latitude>
-      <longitude>-4.9687273</longitude>
-    </location>
-    <type>Semi Detached Villa</type>
-    <new_build>0</new_build>
-    <pool>1</pool>
-    <baths>3</baths>
-    <beds>5</beds>
-    <surface_area>
-      <built>297</built>
-      <plot>0</plot>
-    </surface_area>
-    <energy_rating>
-      <consumption>B</consumption>
-      <emissions>B</emissions>
-    </energy_rating>
-    <desc>
-      <en>Welcome to a property of pure distinction on the magnificent Costa del Sol.&#xD;&#xD;The property features a spacious main living and dining area with direct access to the terrace and pool, a fully equipped open kitchen, and a lower level with a cozy TV lounge ideal for relaxing. The rooftop solarium provides additional outdoor living space, perfect for entertaining or enjoying the Marbella climate. Azure 7 is part of a secure gated community within walking distance to the beach, shops, and restaurants. It’s an ideal option for a permanent residence or holiday home in one of Marbella’s most sought-after locations.&#xD;OUR AGENCY IS REDEFINING THE REAL ESTATE EXPERIENCE WITH A DEDICATION TO SEAMLESS, CLIENT-CENTRIC SERVICE. Our mission goes far beyond property transactions — we deliver a complete, elevated journey into property ownership, designed to make every step as smooth and stress-free as possible. With our specialized Visa support, we simplify international relocation by expertly handling the legal and administrative complexities for you and your family.&#xD;&#xD;To make your start in Spain even easier, we also offer complimentary N.I.E. assistance, removing bureaucratic obstacles and saving you valuable time. We understand that every investment matters. That’s why our collaborating mortgage brokerage team works tirelessly to secure the most competitive terms tailored to your unique financial profile — making your property dreams more attainable than ever.&#xD;Our approach is clear and direct: you deal exclusively with us, without unnecessary intermediaries. This ensures a transparent, streamlined buying process. We also provide complimentary legal guidance to safeguard your investment and guarantee your interests are protected throughout. You benefit from exclusive access to premium listings, offered by our dedicated agents who possess deep market insight and access to off-market opportunities. This is not just about finding a property — it’s about creating a personalized experience that fits your lifestyle and long-term vision.&#xD;We don’t just sell properties — we help you build your future, with care, clarity, and confidence.&#xD;&#xD;LET US MOVE YOU!</en>
-      <nl>Welkom bij Azure 7, een moderne halfvrijstaande villa in de afgesloten gemeenschap Banus Bay, op slechts enkele minuten van Puerto Banús. Deze woning met 5 slaapkamers biedt lichte open leefruimtes, een privétuin, zwembad en een dakterras met jacuzzi. Afgewerkt met hoogwaardige materialen, combineert het comfort, stijl en functionaliteit.&#xD;De woning beschikt over een ruime woonkamer en eetgedeelte met directe toegang tot het terras en zwembad, een volledig uitgeruste open keuken en een benedenverdieping met een gezellige TV-lounge, ideaal om te ontspannen. Het dakterras biedt extra buitenruimte, perfect om te entertainen of te genieten van het klimaat van Marbella.&#xD;Azure 7 maakt deel uit van een veilige gated community op loopafstand van het strand, winkels en restaurants. Het is een ideale optie als permanente woning of vakantiehuis op een van de meest gewilde locaties in Marbella.&#xD;ONS KANTOOR HERDEFINIEERT DE VASTGOEDERVARING MET KLANTGERICHTE, NAADLOZE SERVICE.&#xD;Onze missie gaat veel verder dan vastgoedtransacties — wij bieden een complete en verfijnde ervaring richting eigendom, ontworpen om elke stap zo soepel en stressvrij mogelijk te maken.&#xD;Met onze gespecialiseerde visumondersteuning vereenvoudigen wij internationale verhuizingen door de juridische en administratieve complexiteit professioneel voor u en uw gezin te regelen. Om uw start in Spanje nog makkelijker te maken, bieden wij ook gratis hulp bij het verkrijgen van een N.I.E., waarmee bureaucratische obstakels verdwijnen en u waardevolle tijd bespaart.&#xD;Wij begrijpen dat elke investering telt. Daarom werkt ons samenwerkende hypotheekteam onvermoeibaar om de meest concurrerende voorwaarden te garanderen, afgestemd op uw unieke financiële profiel — waardoor uw vastgoeddromen dichterbij komen dan ooit.&#xD;Onze aanpak is helder en direct: u heeft uitsluitend met ons te maken, zonder onnodige tussenpersonen. Dit verzekert een transparant en gestroomlijnd aankoopproces. Bovendien bieden wij gratis juridisch advies om uw investering te beschermen en uw belangen veilig te stellen.&#xD;U profiteert van exclusieve toegang tot premiumaanbiedingen, gepresenteerd door onze toegewijde makelaars met diepgaand marktinzicht en toegang tot off-market mogelijkheden. Het gaat niet alleen om het vinden van een woning — het gaat om het creëren van een persoonlijke ervaring die past bij uw levensstijl en lange termijn visie.&#xD;Wij verkopen niet alleen vastgoed — wij helpen u uw toekomst op te bouwen, met zorg, helderheid en vertrouwen.&#xD;LAAT ONS U VERHUIZEN!</nl>
-      <sv>Välkommen till Azure 7, en modern parhusvilla belägen i den gated communityn Banus Bay, bara några minuter från Puerto Banús. Detta hem med 5 sovrum erbjuder ljusa öppna sällskapsytor, privat trädgård, pool och en takterrass med jacuzzi. Färdigställt med hög standard kombinerar det komfort, stil och funktionalitet.&#xD;Fastigheten har ett rymligt vardagsrum och matsal med direkt tillgång till terrassen och poolen, ett fullt utrustat öppet kök och en nedre våning med en mysig TV-lounge, perfekt för avkoppling. Takterrassen erbjuder extra utrymme utomhus, perfekt för att underhålla gäster eller njuta av Marbellas klimat.&#xD;Azure 7 är en del av en trygg gated community inom gångavstånd till stranden, butiker och restauranger. Det är ett perfekt alternativ som permanent bostad eller semesterhem i ett av Marbellas mest eftertraktade områden.&#xD;VÅR BYRÅ OMFÖRNYAR FASTIGHETSUPPLEVELSEN MED EN HELHETSLIG, KUNDORIENTERAD SERVICE.&#xD;Vårt uppdrag går långt bortom fastighetstransaktioner — vi erbjuder en komplett och förhöjd resa mot ägande, utformad för att göra varje steg så smidigt och stressfritt som möjligt.&#xD;Med vårt specialiserade visumstöd förenklar vi internationella flyttar genom att professionellt hantera juridiska och administrativa komplexiteter för dig och din familj. För att göra din start i Spanien ännu enklare erbjuder vi även kostnadsfri hjälp med N.I.E., vilket eliminerar byråkratiska hinder och sparar dig värdefull tid.&#xD;Vi förstår att varje investering är viktig. Därför arbetar vårt samarbetande bolåne-team outtröttligt för att säkra de mest konkurrenskraftiga villkoren, anpassade till din unika ekonomiska profil — vilket gör dina bostadsdrömmar mer nåbara än någonsin.&#xD;Vår metod är tydlig och direkt: du har endast kontakt med oss, utan onödiga mellanhänder. Detta garanterar en transparent och effektiv köpprocess. Vi erbjuder även gratis juridisk rådgivning för att skydda din investering och säkerställa att dina intressen bevaras.&#xD;Du får exklusiv tillgång till premiumobjekt, erbjudna av våra engagerade agenter med djup marknadskunskap och tillgång till off-market möjligheter. Det handlar inte bara om att hitta en bostad — det handlar om att skapa en personlig upplevelse som passar din livsstil och långsiktiga vision.&#xD;Vi säljer inte bara fastigheter — vi hjälper dig att bygga din framtid, med omsorg, tydlighet och trygghet.&#xD;LÅT OSS FLYTTA DIG!</sv>
-      <es>Bienvenido a Azure 7, una moderna villa adosada situada en la comunidad cerrada de Banus Bay, a solo minutos de Puerto Banús. Esta vivienda de 5 dormitorios ofrece luminosos espacios de estar de concepto abierto, jardín privado, piscina y un solárium en la azotea con jacuzzi. Terminada con un alto nivel de calidad, combina confort, estilo y funcionalidad.&#xD;La propiedad cuenta con una amplia sala de estar y comedor con acceso directo a la terraza y la piscina, una cocina abierta totalmente equipada, y una planta inferior con un acogedor salón de TV ideal para relajarse. El solárium de la azotea ofrece espacio adicional al aire libre, perfecto para recibir invitados o disfrutar del clima de Marbella.&#xD;Azure 7 forma parte de una comunidad cerrada y segura, a poca distancia a pie de la playa, tiendas y restaurantes. Es una opción ideal como residencia permanente o casa de vacaciones en una de las zonas más exclusivas de Marbella.&#xD;NUESTRA AGENCIA ESTÁ REDEFINIENDO LA EXPERIENCIA INMOBILIARIA CON UNA DEDICACIÓN A UN SERVICIO FLUIDO Y CENTRADO EN EL CLIENTE.&#xD;Nuestra misión va mucho más allá de las transacciones — ofrecemos un recorrido completo y elevado hacia la propiedad, diseñado para que cada paso sea lo más sencillo y libre de estrés posible.&#xD;Con nuestro soporte especializado de visados, simplificamos la reubicación internacional gestionando de manera experta las complejidades legales y administrativas para usted y su familia. Para facilitar aún más su inicio en España, también ofrecemos asistencia gratuita para el N.I.E., eliminando obstáculos burocráticos y ahorrándole un tiempo valioso.&#xD;Entendemos que cada inversión importa. Por eso, nuestro equipo de intermediación hipotecaria trabaja incansablemente para conseguir las condiciones más competitivas, adaptadas a su perfil financiero — haciendo que sus sueños inmobiliarios sean más alcanzables que nunca.&#xD;Nuestro enfoque es claro y directo: trata exclusivamente con nosotros, sin intermediarios innecesarios. Esto garantiza un proceso de compra transparente y ágil. Además, ofrecemos orientación legal gratuita para proteger su inversión y garantizar que sus intereses estén resguardados en todo momento.&#xD;Se beneficiará de un acceso exclusivo a listados premium, ofrecidos por nuestros agentes dedicados que poseen un profundo conocimiento del mercado y acceso a oportunidades fuera del mercado. No se trata solo de encontrar una propiedad — se trata de crear una experiencia personalizada que se ajuste a su estilo de vida y visión a largo plazo.&#xD;No solo vendemos propiedades — le ayudamos a construir su futuro, con cuidado, claridad y confianza.&#xD;¡DÉJENOS MOVERLE!</es>
-      <de>Willkommen bei Azure 7, einer modernen Doppelhaushälfte in der geschlossenen Wohnanlage Banus Bay, nur wenige Minuten von Puerto Banús entfernt. Dieses Haus mit 5 Schlafzimmern bietet helle, offene Wohnbereiche, einen privaten Garten, Swimmingpool und eine Dachterrasse mit Jacuzzi. Mit hochwertigen Materialien fertiggestellt, vereint es Komfort, Stil und Funktionalität.&#xD;Die Immobilie verfügt über ein großzügiges Wohn- und Esszimmer mit direktem Zugang zur Terrasse und zum Pool, eine voll ausgestattete offene Küche sowie ein Untergeschoss mit gemütlichem TV-Lounge-Bereich, ideal zum Entspannen. Die Dachterrasse bietet zusätzlichen Außenbereich, perfekt zum Feiern oder um das Klima Marbellas zu genießen.&#xD;Azure 7 ist Teil einer sicheren, geschlossenen Anlage in fußläufiger Entfernung zum Strand, zu Geschäften und Restaurants. Es ist eine ideale Option als dauerhafter Wohnsitz oder Feriendomizil in einer der begehrtesten Lagen Marbellas.&#xD;UNSERE AGENTUR DEFINIERT DIE IMMOBILIENERFAHRUNG NEU MIT EINEM NAHTLOSEN, KUNDENORIENTIERTEN SERVICE.&#xD;Unsere Mission geht weit über Immobiliengeschäfte hinaus — wir bieten einen umfassenden, hochwertigen Weg zum Eigentum, der darauf ausgelegt ist, jeden Schritt so reibungslos und stressfrei wie möglich zu gestalten.&#xD;Mit unserer spezialisierten Visumsunterstützung vereinfachen wir internationale Umzüge, indem wir die rechtlichen und administrativen Herausforderungen für Sie und Ihre Familie professionell übernehmen. Um Ihren Start in Spanien noch einfacher zu machen, bieten wir außerdem eine kostenlose N.I.E.-Unterstützung, die bürokratische Hürden beseitigt und Ihnen wertvolle Zeit spart.&#xD;Wir verstehen, dass jede Investition zählt. Deshalb arbeitet unser Partnerteam für Hypothekenvermittlung unermüdlich daran, die wettbewerbsfähigsten Konditionen zu sichern, abgestimmt auf Ihr einzigartiges Finanzprofil — damit Ihre Immobilienträume greifbarer werden als je zuvor.&#xD;Unser Ansatz ist klar und direkt: Sie haben ausschließlich mit uns zu tun, ohne unnötige Zwischenhändler. Dies gewährleistet einen transparenten, effizienten Kaufprozess. Zudem bieten wir kostenlose rechtliche Beratung, um Ihre Investition zu schützen und Ihre Interessen jederzeit abzusichern.&#xD;Sie profitieren von exklusivem Zugang zu Premium-Immobilien, die von unseren engagierten Maklern mit tiefem Marktverständnis und Zugang zu Off-Market-Gelegenheiten angeboten werden. Es geht nicht nur darum, eine Immobilie zu finden — es geht darum, ein persönliches Erlebnis zu schaffen, das zu Ihrem Lebensstil und Ihrer langfristigen Vision passt.&#xD;Wir verkaufen nicht nur Immobilien — wir helfen Ihnen, Ihre Zukunft aufzubauen, mit Sorgfalt, Klarheit und Vertrauen.&#xD;LASSEN SIE UNS SIE BEWEGEN!</de>
-      <fr>Bienvenue à Azure 7, une villa mitoyenne moderne située dans la communauté sécurisée de Banus Bay, à seulement quelques minutes de Puerto Banús. Cette maison de 5 chambres offre de lumineux espaces de vie ouverts, un jardin privé, une piscine et un solarium sur le toit avec jacuzzi. Conçue avec des finitions haut de gamme, elle allie confort, style et fonctionnalité.&#xD;La propriété comprend un vaste salon et salle à manger avec accès direct à la terrasse et à la piscine, une cuisine ouverte entièrement équipée, ainsi qu’un niveau inférieur avec un salon TV confortable, idéal pour se détendre. Le solarium sur le toit offre un espace de vie extérieur supplémentaire, parfait pour recevoir ou profiter du climat de Marbella.&#xD;Azure 7 fait partie d’une communauté sécurisée et fermée, à distance de marche de la plage, des commerces et des restaurants. C’est une option idéale pour une résidence principale ou secondaire dans l’un des quartiers les plus recherchés de Marbella.&#xD;NOTRE AGENCE REDÉFINIT L’EXPÉRIENCE IMMOBILIÈRE GRÂCE À UN SERVICE FLUIDE ET CENTRÉ SUR LE CLIENT.&#xD;Notre mission va bien au-delà des transactions immobilières — nous proposons un parcours complet et raffiné vers la propriété, conçu pour rendre chaque étape aussi simple et sereine que possible.&#xD;Avec notre assistance spécialisée en matière de visa, nous simplifions la relocation internationale en gérant de manière experte les complexités juridiques et administratives pour vous et votre famille. Pour rendre votre installation en Espagne encore plus facile, nous proposons également une aide gratuite pour l’obtention du N.I.E., éliminant les obstacles bureaucratiques et vous faisant gagner un temps précieux.&#xD;Nous savons que chaque investissement compte. C’est pourquoi notre équipe partenaire en courtage hypothécaire travaille sans relâche pour obtenir les conditions les plus compétitives, adaptées à votre profil financier — rendant vos rêves immobiliers plus accessibles que jamais.&#xD;Notre approche est claire et directe : vous traitez exclusivement avec nous, sans intermédiaires inutiles. Cela garantit un processus d’achat transparent et efficace. Nous offrons également un accompagnement juridique gratuit pour protéger votre investissement et garantir vos intérêts à chaque étape.&#xD;Vous bénéficiez d’un accès exclusif à des biens premium, proposés par nos agents dévoués disposant d’une connaissance approfondie du marché et d’un accès à des opportunités off-market. Il ne s’agit pas seulement de trouver une propriété — mais de créer une expérience personnalisée adaptée à votre style de vie et à votre vision à long terme.&#xD;Nous ne vendons pas seulement des propriétés — nous vous aidons à bâtir votre avenir, avec soin, clarté et confiance.&#xD;LAISSEZ-NOUS VOUS ACCOMPAGNER !</fr>
-    </desc>
-    <features>
-      <feature>West orientation</feature>
-      <feature>137 m² terrace</feature>
-      <feature>Private garage</feature>
-      <feature>Private garden</feature>
-      <feature>Private pool</feature>
-      <feature>Amenities near</feature>
-      <feature>Transport near</feature>
-      <feature>Air conditioning</feature>
-      <feature>Fully furnished</feature>
-      <feature>Fully fitted kitchen</feature>
-      <feature>Jacuzzi</feature>
-      <feature>Basement</feature>
-      <feature>Guest room</feature>
-      <feature>Solarium</feature>
-      <feature>Double glazing</feature>
-      <feature>Barbecue</feature>
-      <feature>Guest toilet</feature>
-      <feature>Private terrace</feature>
-      <feature>Living room</feature>
-      <feature>Mountain view</feature>
-      <feature>Laundry room</feature>
-      <feature>Internet - Wi-Fi</feature>
-      <feature>Covered terrace</feature>
-      <feature>Fitted wardrobes</feature>
-      <feature>Gated community</feature>
-      <feature>Garden view</feature>
-      <feature>Pool view</feature>
-      <feature>Underfloor heating (bathrooms)</feature>
-      <feature>Close to sea / beach</feature>
-      <feature>Close to golf</feature>
-      <feature>Uncovered terrace</feature>
-      <feature>Glass Doors</feature>
-      <feature>Balcony</feature>
-      <feature>Excellent condition</feature>
-      <feature>Close to shops</feature>
-      <feature>Close to town</feature>
-      <feature>Close to port</feature>
-      <feature>Close to schools</feature>
-      <feature>Partial sea views</feature>
-      <feature>Internet - Fibre optic</feature>
-    </features>
-    <images>
-      <image id="1">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H91Ku9QWQqz~3zgsbKa3bngd0yfC_2YdTt6bKcnzyLdk5LrtMgV3Tj4-.jpg</url>
-      </image>
-      <image id="2">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4kFPxbuNsMvNa3FQ4b8phAZ0~ceBvw0P5eFtST8lt88gAe6ycB_0Yw-.jpg</url>
-      </image>
-      <image id="3">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9_KBiO9h6adW7EM84oACFdsUJA8kqG5Gq_sLfFtfV9V2qYCpBHxQIY-.jpg</url>
-      </image>
-      <image id="4">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H42ZP23r31Xhym~UoBlzDS6SD3i1m1mywLe4SUIe~6gMIwY_o9DvKUc-.jpg</url>
-      </image>
-      <image id="5">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H90fgU2h8tEuJIQeZn6Ycx5RHAER8wMurwWnoi0~Rin3lCK2D7GsxDo-.jpg</url>
-      </image>
-      <image id="6">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H91Nj9en05NWMVT8QFsdv4IAMaKlE7n2MhBuGsoteYPy3ssOILRnlfA-.jpg</url>
-      </image>
-      <image id="7">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4NqkbUP6eh1KxBHeB0hW02Qi2MSJPlqcUtQY8MYe0ZKgVOo6Kd74pY-.jpg</url>
-      </image>
-      <image id="8">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4kKVzl2DOhJvdlDtD0RvQo8DOY5sLPZ5Kt0eLyxWI4k7w0oTT6dHDQ-.jpg</url>
-      </image>
-      <image id="9">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H43OxPe1WnsbpS38p14CwPTSUn8cpVn8kkA_hQAALsEuynXl3VGTKx0-.jpg</url>
-      </image>
-      <image id="10">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9~Wbz25Wszrn9WEFn77RYv5VeScRQiAJCG7cgbKEyYHaGpLfuCGh3E-.jpg</url>
-      </image>
-      <image id="11">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9jVmpatiUSQ4epZIfqG0zWvjDPDisLcDGL_ektyn0Hr9ekIVxmGVjU-.jpg</url>
-      </image>
-      <image id="12">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4LPf9wNLc1FDg7MAW9UIWzzUjFV3sJFNy~z4ikcLNiHeDlx96b_lvU-.jpg</url>
-      </image>
-      <image id="13">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9~bS6TZNLAMQvVpZ8yUUpbT8I1WfdEslHbNfBQ~kk72_rs3u65AaKw-.jpg</url>
-      </image>
-      <image id="14">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4gWJIJWSJP4UqsMCdTmOP21iTiNDH5FoexgOQFLP4DwSHoGnRGZsDo-.jpg</url>
-      </image>
-      <image id="15">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9~divZTuZ~TH_a3udQXGwOXodPivClqYp_UyX0~1j3t_3MRiqR7qkE-.jpg</url>
-      </image>
-      <image id="16">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9_ObsnAUGsvnx~bt7EWE_YxP3_nL92JSFunpSBkU2T9cBhw~AElR5Q-.jpg</url>
-      </image>
-      <image id="17">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9_Ob~H~c2i_TbY0VELZRaUWQEmlPMxK57k6ed5WJ1V9ACMUHGhXV18-.jpg</url>
-      </image>
-      <image id="18">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4_r1NBWf0THmmaBsCJOQrJbq6qK3oKTEPikFDj5ZOdFwaQ_NuzvzZQ-.jpg</url>
-      </image>
-      <image id="19">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9~cn95Wt1yHESGgoi0mOk9Ohj5OaArcV1QxXHEZngZZNmEOj0hoSYU-.jpg</url>
-      </image>
-      <image id="20">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4LPe2P9_5YQD0IVs9PDkzRoXLkMLZlsfHH8ufLd~NY4GE3_FJfW7GQ-.jpg</url>
-      </image>
-      <image id="21">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H97trkegCUkjzIFzNtQy_ho4S2k__D3gAL16goROjXeR41exx~jZSKY-.jpg</url>
-      </image>
-      <image id="22">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H46Bmy~t4a4t6XfxwiJ2YEZ98CEDUTqWfERaQglSxDm0wyRBfSdq09Q-.jpg</url>
-      </image>
-      <image id="23">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H46E0ZL7rUC7WN1hAyO9u6Uc4anqOU255s7USsTdbx6cTELL0tdYYBg-.jpg</url>
-      </image>
-      <image id="24">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H90cIuQIJbtEBBEjsVknVppcTcM~76FACdNND5HBVV8G2lGlSZx1u8k-.jpg</url>
-      </image>
-      <image id="25">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H47TKjjQLocXCnT49_iRp2GVLRUOUTT1VEswfvcrror15d6Gdnf4CtQ-.jpg</url>
-      </image>
-      <image id="26">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9nM2Trqu195_Rqu7ZZUOfRIHvMcMP3oBJjM3q4FS0Oa0Ca07lx~29I-.jpg</url>
-      </image>
-      <image id="27">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H90esNEYZ7dV3yl6Lp~NBaZLPvrthdAragxtU4WhuQom6QksykP1R6M-.jpg</url>
-      </image>
-      <image id="28">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4r96aF~wC3dJLiwu0zOv_Ql4kXRdXsImzkTyzeIhDPfCsp9dgM035w-.jpg</url>
-      </image>
-      <image id="29">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H97m8VW5JbBggPiCHYCJfrwvSLK~o9wR~nUTUJfp1C5BVUySGgQoOls-.jpg</url>
-      </image>
-      <image id="30">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H9rKNJozD5w~6LoujpDKA~VU0rWMoEbn1u3JmKPneyKwxAzAjQiEDMI-.jpg</url>
-      </image>
-      <image id="31">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4quJkYMjoP_Ltd8QbbHeNnRCqRWaqvapT5B4SMA6k3KQbUriVQDMzs-.jpg</url>
-      </image>
-      <image id="32">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtuTe9H4w2cCa_0vOv0xerNEFxe7IzTgLu6oTIIf5Wbe3c8Md~kAd7395SSHc-.png</url>
-      </image>
-    </images>
-    <video_url>https://youtu.be/Th15XQYrRDE</video_url>
-  </property>
-  <property>
     <id>652151</id>
     <date>2026-12-14 18:47:59</date>
     <ref>CP44113</ref>
@@ -35677,8 +35499,8 @@
   </property>
   <property>
     <id>654777</id>
-    <date>2026-12-07 17:28:34</date>
-    <ref>CP43444</ref>
+    <date>2026-12-14 19:55:58</date>
+    <ref>CP44242</ref>
     <currency>EUR</currency>
     <price>410000</price>
     <price_freq>sale</price_freq>
@@ -35844,8 +35666,8 @@
   </property>
   <property>
     <id>655179</id>
-    <date>2026-12-07 17:29:02</date>
-    <ref>CP43445</ref>
+    <date>2026-12-14 19:56:27</date>
+    <ref>CP44243</ref>
     <currency>EUR</currency>
     <price>497500</price>
     <price_freq>sale</price_freq>
