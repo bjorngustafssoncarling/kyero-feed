@@ -5,7 +5,7 @@
   </kyero>
   <property>
     <id>1000001</id>
-    <date>2026-12-27 12:36:09</date>
+    <date>2026-12-31 18:33:54</date>
     <ref>CP50000K</ref>
     <currency>EUR</currency>
     <price>540000</price>
@@ -141,7 +141,7 @@
   </property>
   <property>
     <id>1000002</id>
-    <date>2026-12-27 12:36:45</date>
+    <date>2026-12-31 18:34:36</date>
     <ref>CP50001K</ref>
     <currency>EUR</currency>
     <price>1650000</price>
@@ -349,7 +349,7 @@
   </property>
   <property>
     <id>1000003</id>
-    <date>2026-12-27 12:38:18</date>
+    <date>2026-12-31 18:36:04</date>
     <ref>CP50002K</ref>
     <currency>EUR</currency>
     <price>998000</price>
@@ -470,7 +470,7 @@
   </property>
   <property>
     <id>1000004</id>
-    <date>2026-12-27 13:04:05</date>
+    <date>2026-12-31 19:07:17</date>
     <ref>CP50003K</ref>
     <currency>EUR</currency>
     <price>1499000</price>
@@ -619,7 +619,7 @@
   </property>
   <property>
     <id>1000005</id>
-    <date>2026-12-27 12:52:46</date>
+    <date>2026-12-31 18:55:47</date>
     <ref>CP50004K</ref>
     <currency>EUR</currency>
     <price>500000</price>
@@ -1307,8 +1307,8 @@
   </property>
   <property>
     <id>396636</id>
-    <date>2026-12-27 12:50:45</date>
-    <ref>CP46317</ref>
+    <date>2026-12-31 18:53:28</date>
+    <ref>CP47076</ref>
     <currency>EUR</currency>
     <price>879000</price>
     <price_freq>sale</price_freq>
@@ -1317,7 +1317,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5193507</latitude>
+      <latitude>36.5198507</latitude>
       <longitude>-4.9740602</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -1650,8 +1650,8 @@
   </property>
   <property>
     <id>397837</id>
-    <date>2026-12-27 13:03:37</date>
-    <ref>CP46455</ref>
+    <date>2026-12-31 19:06:48</date>
+    <ref>CP47214</ref>
     <currency>EUR</currency>
     <price>869000</price>
     <price_freq>sale</price_freq>
@@ -1784,8 +1784,8 @@
   </property>
   <property>
     <id>398388</id>
-    <date>2026-12-27 13:13:31</date>
-    <ref>CP46555</ref>
+    <date>2026-12-31 19:16:38</date>
+    <ref>CP47314</ref>
     <currency>EUR</currency>
     <price>435000</price>
     <price_freq>sale</price_freq>
@@ -1976,8 +1976,8 @@
   </property>
   <property>
     <id>399092</id>
-    <date>2026-12-27 12:34:20</date>
-    <ref>CP46146</ref>
+    <date>2026-12-31 18:32:04</date>
+    <ref>CP46905</ref>
     <currency>EUR</currency>
     <price>3895000</price>
     <price_freq>sale</price_freq>
@@ -1986,7 +1986,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4950199</latitude>
+      <latitude>36.4955199</latitude>
       <longitude>-4.9649938</longitude>
     </location>
     <type>Villa</type>
@@ -2294,8 +2294,8 @@
   </property>
   <property>
     <id>401458</id>
-    <date>2026-12-27 12:33:56</date>
-    <ref>CP46143</ref>
+    <date>2026-12-31 18:31:51</date>
+    <ref>CP46902</ref>
     <currency>EUR</currency>
     <price>3100000</price>
     <price_freq>sale</price_freq>
@@ -2304,7 +2304,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.4795323</latitude>
+      <latitude>36.4790323</latitude>
       <longitude>-4.9799643</longitude>
     </location>
     <type>Villa</type>
@@ -2427,8 +2427,8 @@
   </property>
   <property>
     <id>401827</id>
-    <date>2026-12-27 12:55:05</date>
-    <ref>CP46366</ref>
+    <date>2026-12-31 18:58:20</date>
+    <ref>CP47125</ref>
     <currency>EUR</currency>
     <price>1900000</price>
     <price_freq>sale</price_freq>
@@ -2436,7 +2436,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.5268875</latitude>
+      <latitude>36.5263875</latitude>
       <longitude>-5.0450539</longitude>
     </location>
     <type>Villa</type>
@@ -2558,8 +2558,8 @@
   </property>
   <property>
     <id>402345</id>
-    <date>2026-12-27 12:56:20</date>
-    <ref>CP46380</ref>
+    <date>2026-12-31 18:59:46</date>
+    <ref>CP47139</ref>
     <currency>EUR</currency>
     <price>499000</price>
     <price_freq>sale</price_freq>
@@ -2568,7 +2568,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5251595</latitude>
+      <latitude>36.5256595</latitude>
       <longitude>-4.8441064</longitude>
     </location>
     <type>Apartment</type>
@@ -2786,8 +2786,8 @@
   </property>
   <property>
     <id>402687</id>
-    <date>2026-12-27 12:55:42</date>
-    <ref>CP46372</ref>
+    <date>2026-12-31 18:59:06</date>
+    <ref>CP47131</ref>
     <currency>EUR</currency>
     <price>499000</price>
     <price_freq>sale</price_freq>
@@ -3010,8 +3010,8 @@
   </property>
   <property>
     <id>402806</id>
-    <date>2026-12-27 12:18:40</date>
-    <ref>CP45983</ref>
+    <date>2026-12-31 18:16:01</date>
+    <ref>CP46742</ref>
     <currency>EUR</currency>
     <price>600000</price>
     <price_freq>sale</price_freq>
@@ -3020,7 +3020,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5335854</latitude>
+      <latitude>36.5330854</latitude>
       <longitude>-4.9501323</longitude>
     </location>
     <type>Town House</type>
@@ -3231,8 +3231,8 @@
   </property>
   <property>
     <id>402807</id>
-    <date>2026-12-27 12:25:50</date>
-    <ref>CP46057</ref>
+    <date>2026-12-31 18:23:10</date>
+    <ref>CP46816</ref>
     <currency>EUR</currency>
     <price>1950000</price>
     <price_freq>sale</price_freq>
@@ -3241,7 +3241,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5068814</latitude>
+      <latitude>36.5063814</latitude>
       <longitude>-4.9723806</longitude>
     </location>
     <type>Villa</type>
@@ -3383,8 +3383,8 @@
   </property>
   <property>
     <id>406494</id>
-    <date>2026-12-27 13:12:28</date>
-    <ref>CP46545</ref>
+    <date>2026-12-31 19:15:49</date>
+    <ref>CP47304</ref>
     <currency>EUR</currency>
     <price>1950000</price>
     <price_freq>sale</price_freq>
@@ -3393,7 +3393,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5092544</latitude>
+      <latitude>36.5097544</latitude>
       <longitude>-4.8882484</longitude>
     </location>
     <type>Villa</type>
@@ -3527,8 +3527,8 @@
   </property>
   <property>
     <id>411969</id>
-    <date>2026-12-27 13:02:40</date>
-    <ref>CP46445</ref>
+    <date>2026-12-31 19:05:54</date>
+    <ref>CP47204</ref>
     <currency>EUR</currency>
     <price>1995000</price>
     <price_freq>sale</price_freq>
@@ -3537,7 +3537,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.51712</latitude>
+      <latitude>36.51762</latitude>
       <longitude>-4.97934</longitude>
     </location>
     <type>Penthouse</type>
@@ -3736,8 +3736,8 @@
   </property>
   <property>
     <id>420625</id>
-    <date>2026-12-27 12:36:29</date>
-    <ref>CP46169</ref>
+    <date>2026-12-31 18:34:16</date>
+    <ref>CP46928</ref>
     <currency>EUR</currency>
     <price>1499000</price>
     <price_freq>sale</price_freq>
@@ -3904,8 +3904,8 @@
   </property>
   <property>
     <id>421239</id>
-    <date>2026-12-27 12:37:36</date>
-    <ref>CP46181</ref>
+    <date>2026-12-31 18:35:23</date>
+    <ref>CP46940</ref>
     <currency>EUR</currency>
     <price>1795000</price>
     <price_freq>sale</price_freq>
@@ -3914,7 +3914,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5078024</latitude>
+      <latitude>36.5073024</latitude>
       <longitude>-4.9466435</longitude>
     </location>
     <type>Town House</type>
@@ -4048,8 +4048,8 @@
   </property>
   <property>
     <id>421724</id>
-    <date>2026-12-27 13:06:36</date>
-    <ref>CP46487</ref>
+    <date>2026-12-31 19:10:11</date>
+    <ref>CP47246</ref>
     <currency>EUR</currency>
     <price>2295000</price>
     <price_freq>sale</price_freq>
@@ -4058,7 +4058,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5107831</latitude>
+      <latitude>36.5102831</latitude>
       <longitude>-4.8852579</longitude>
     </location>
     <type>Villa</type>
@@ -4211,8 +4211,8 @@
   </property>
   <property>
     <id>423829</id>
-    <date>2026-12-27 12:25:28</date>
-    <ref>CP46053</ref>
+    <date>2026-12-31 18:22:58</date>
+    <ref>CP46812</ref>
     <currency>EUR</currency>
     <price>1991000</price>
     <price_freq>sale</price_freq>
@@ -4435,8 +4435,8 @@
   </property>
   <property>
     <id>424059</id>
-    <date>2026-12-27 13:12:04</date>
-    <ref>CP46543</ref>
+    <date>2026-12-31 19:15:41</date>
+    <ref>CP47302</ref>
     <currency>EUR</currency>
     <price>535000</price>
     <price_freq>sale</price_freq>
@@ -4445,7 +4445,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - New Golden Mile</location_detail>
     <location>
-      <latitude>36.4837129</latitude>
+      <latitude>36.4832129</latitude>
       <longitude>-5.080025</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -4655,8 +4655,8 @@
   </property>
   <property>
     <id>424061</id>
-    <date>2026-12-27 12:24:20</date>
-    <ref>CP46041</ref>
+    <date>2026-12-31 18:21:30</date>
+    <ref>CP46800</ref>
     <currency>EUR</currency>
     <price>2300000</price>
     <price_freq>sale</price_freq>
@@ -4881,8 +4881,8 @@
   </property>
   <property>
     <id>431205</id>
-    <date>2026-12-27 13:04:43</date>
-    <ref>CP46467</ref>
+    <date>2026-12-31 19:08:11</date>
+    <ref>CP47226</ref>
     <currency>EUR</currency>
     <price>1995000</price>
     <price_freq>sale</price_freq>
@@ -4891,7 +4891,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.4959457</latitude>
+      <latitude>36.4954457</latitude>
       <longitude>-4.9660613</longitude>
     </location>
     <type>Villa</type>
@@ -5027,8 +5027,8 @@
   </property>
   <property>
     <id>431470</id>
-    <date>2026-12-27 13:10:36</date>
-    <ref>CP46528</ref>
+    <date>2026-12-31 19:14:18</date>
+    <ref>CP47287</ref>
     <currency>EUR</currency>
     <price>895000</price>
     <price_freq>sale</price_freq>
@@ -5037,7 +5037,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5043006</latitude>
+      <latitude>36.5048006</latitude>
       <longitude>-4.9625992</longitude>
     </location>
     <type>Town House</type>
@@ -5233,8 +5233,8 @@
   </property>
   <property>
     <id>432668</id>
-    <date>2026-12-27 13:06:44</date>
-    <ref>CP46488</ref>
+    <date>2026-12-31 19:10:14</date>
+    <ref>CP47247</ref>
     <currency>EUR</currency>
     <price>1900000</price>
     <price_freq>sale</price_freq>
@@ -5588,8 +5588,8 @@
   </property>
   <property>
     <id>435792</id>
-    <date>2026-12-27 13:04:35</date>
-    <ref>CP46464</ref>
+    <date>2026-12-31 19:07:43</date>
+    <ref>CP47223</ref>
     <currency>EUR</currency>
     <price>799000</price>
     <price_freq>sale</price_freq>
@@ -5598,7 +5598,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5196723</latitude>
+      <latitude>36.5191723</latitude>
       <longitude>-4.9738601</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -5814,8 +5814,8 @@
   </property>
   <property>
     <id>435857</id>
-    <date>2026-12-27 12:57:02</date>
-    <ref>CP46387</ref>
+    <date>2026-12-31 19:00:26</date>
+    <ref>CP47146</ref>
     <currency>EUR</currency>
     <price>995000</price>
     <price_freq>sale</price_freq>
@@ -6023,8 +6023,8 @@
   </property>
   <property>
     <id>437239</id>
-    <date>2026-12-27 13:02:11</date>
-    <ref>CP46440</ref>
+    <date>2026-12-31 19:05:26</date>
+    <ref>CP47199</ref>
     <currency>EUR</currency>
     <price>1795000</price>
     <price_freq>sale</price_freq>
@@ -6033,7 +6033,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5093409</latitude>
+      <latitude>36.5098409</latitude>
       <longitude>-4.9652746</longitude>
     </location>
     <type>Villa</type>
@@ -6161,8 +6161,8 @@
   </property>
   <property>
     <id>440530</id>
-    <date>2026-12-27 13:10:52</date>
-    <ref>CP46529</ref>
+    <date>2026-12-31 19:14:24</date>
+    <ref>CP47288</ref>
     <currency>EUR</currency>
     <price>1695000</price>
     <price_freq>sale</price_freq>
@@ -6170,7 +6170,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.5268875</latitude>
+      <latitude>36.5263875</latitude>
       <longitude>-5.0450539</longitude>
     </location>
     <type>Apartment</type>
@@ -6290,8 +6290,8 @@
   </property>
   <property>
     <id>440664</id>
-    <date>2026-12-27 13:08:33</date>
-    <ref>CP46507</ref>
+    <date>2026-12-31 19:12:08</date>
+    <ref>CP47266</ref>
     <currency>EUR</currency>
     <price>597000</price>
     <price_freq>sale</price_freq>
@@ -6300,7 +6300,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.4965459</latitude>
+      <latitude>36.4960459</latitude>
       <longitude>-4.7848565</longitude>
     </location>
     <type>Town House</type>
@@ -6453,8 +6453,8 @@
   </property>
   <property>
     <id>440666</id>
-    <date>2026-12-27 12:37:46</date>
-    <ref>CP46183</ref>
+    <date>2026-12-31 18:35:31</date>
+    <ref>CP46942</ref>
     <currency>EUR</currency>
     <price>1850000</price>
     <price_freq>sale</price_freq>
@@ -6463,7 +6463,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5063131</latitude>
+      <latitude>36.5068131</latitude>
       <longitude>-4.9257097</longitude>
     </location>
     <type>Villa</type>
@@ -6612,8 +6612,8 @@
   </property>
   <property>
     <id>440667</id>
-    <date>2026-12-27 12:25:24</date>
-    <ref>CP46052</ref>
+    <date>2026-12-31 18:22:39</date>
+    <ref>CP46811</ref>
     <currency>EUR</currency>
     <price>1992000</price>
     <price_freq>sale</price_freq>
@@ -6622,7 +6622,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.4903859</latitude>
+      <latitude>36.4908859</latitude>
       <longitude>-4.7345803</longitude>
     </location>
     <type>Villa</type>
@@ -6839,8 +6839,8 @@
   </property>
   <property>
     <id>442419</id>
-    <date>2026-12-27 12:34:03</date>
-    <ref>CP46144</ref>
+    <date>2026-12-31 18:31:58</date>
+    <ref>CP46903</ref>
     <currency>EUR</currency>
     <price>2990000</price>
     <price_freq>sale</price_freq>
@@ -6849,7 +6849,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5092544</latitude>
+      <latitude>36.5097544</latitude>
       <longitude>-4.8882484</longitude>
     </location>
     <type>Villa</type>
@@ -7061,8 +7061,8 @@
   </property>
   <property>
     <id>448282</id>
-    <date>2026-12-27 12:24:27</date>
-    <ref>CP46042</ref>
+    <date>2026-12-31 18:21:48</date>
+    <ref>CP46801</ref>
     <currency>EUR</currency>
     <price>2300000</price>
     <price_freq>sale</price_freq>
@@ -7071,7 +7071,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4991845</latitude>
+      <latitude>36.4996845</latitude>
       <longitude>-4.9797898</longitude>
     </location>
     <type>Villa</type>
@@ -7284,8 +7284,8 @@
   </property>
   <property>
     <id>449698</id>
-    <date>2026-12-27 12:37:15</date>
-    <ref>CP46177</ref>
+    <date>2026-12-31 18:35:02</date>
+    <ref>CP46936</ref>
     <currency>EUR</currency>
     <price>1700000</price>
     <price_freq>sale</price_freq>
@@ -7294,7 +7294,7 @@
     <town>Mijas Costa</town>
     <location_detail>Cala de Mijas</location_detail>
     <location>
-      <latitude>36.5149499</latitude>
+      <latitude>36.5144499</latitude>
       <longitude>-4.66066</longitude>
     </location>
     <type>Villa</type>
@@ -7432,8 +7432,8 @@
   </property>
   <property>
     <id>458667</id>
-    <date>2026-12-27 12:36:43</date>
-    <ref>CP46171</ref>
+    <date>2026-12-31 18:34:30</date>
+    <ref>CP46930</ref>
     <currency>EUR</currency>
     <price>1595000</price>
     <price_freq>sale</price_freq>
@@ -7442,7 +7442,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4933238</latitude>
+      <latitude>36.4938238</latitude>
       <longitude>-4.971835</longitude>
     </location>
     <type>Villa</type>
@@ -7556,8 +7556,8 @@
   </property>
   <property>
     <id>460091</id>
-    <date>2026-12-27 12:37:09</date>
-    <ref>CP46176</ref>
+    <date>2026-12-31 18:34:57</date>
+    <ref>CP46935</ref>
     <currency>EUR</currency>
     <price>1700000</price>
     <price_freq>sale</price_freq>
@@ -7566,7 +7566,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5189303</latitude>
+      <latitude>36.5184303</latitude>
       <longitude>-4.9807805</longitude>
     </location>
     <type>Villa</type>
@@ -7679,7 +7679,7 @@
   </property>
   <property>
     <id>1000016</id>
-    <date>2026-12-27 13:04:14</date>
+    <date>2026-12-31 19:07:40</date>
     <ref>CP50015K</ref>
     <currency>EUR</currency>
     <price>650000</price>
@@ -7830,7 +7830,7 @@
   </property>
   <property>
     <id>1000007</id>
-    <date>2026-12-27 13:07:58</date>
+    <date>2026-12-31 19:11:17</date>
     <ref>CP50006K</ref>
     <currency>EUR</currency>
     <price>995000</price>
@@ -7957,7 +7957,7 @@
   </property>
   <property>
     <id>1000017</id>
-    <date>2026-12-27 12:56:45</date>
+    <date>2026-12-31 19:00:09</date>
     <ref>CP50016K</ref>
     <currency>EUR</currency>
     <price>1995000</price>
@@ -8088,7 +8088,7 @@
   </property>
   <property>
     <id>1000018</id>
-    <date>2026-12-27 12:56:52</date>
+    <date>2026-12-31 19:00:18</date>
     <ref>CP50017K</ref>
     <currency>EUR</currency>
     <price>895000</price>
@@ -8224,8 +8224,8 @@
   </property>
   <property>
     <id>464318</id>
-    <date>2026-12-27 13:12:01</date>
-    <ref>CP46541</ref>
+    <date>2026-12-31 19:15:23</date>
+    <ref>CP47300</ref>
     <currency>EUR</currency>
     <price>895000</price>
     <price_freq>sale</price_freq>
@@ -8233,7 +8233,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.43366</latitude>
+      <latitude>36.43316</latitude>
       <longitude>-5.19671</longitude>
     </location>
     <type>Villa</type>
@@ -8349,7 +8349,7 @@
   </property>
   <property>
     <id>1000008</id>
-    <date>2026-12-27 12:56:41</date>
+    <date>2026-12-31 19:00:06</date>
     <ref>CP50007K</ref>
     <currency>EUR</currency>
     <price>640000</price>
@@ -8572,7 +8572,7 @@
   </property>
   <property>
     <id>1000009</id>
-    <date>2026-12-27 12:52:55</date>
+    <date>2026-12-31 18:55:58</date>
     <ref>CP50008K</ref>
     <currency>EUR</currency>
     <price>499000</price>
@@ -8780,7 +8780,7 @@
   </property>
   <property>
     <id>1000019</id>
-    <date>2026-12-27 13:05:07</date>
+    <date>2026-12-31 19:08:16</date>
     <ref>CP50018K</ref>
     <currency>EUR</currency>
     <price>4100000</price>
@@ -9011,8 +9011,8 @@
   </property>
   <property>
     <id>465936</id>
-    <date>2026-12-27 12:33:35</date>
-    <ref>CP46139</ref>
+    <date>2026-12-31 18:31:27</date>
+    <ref>CP46898</ref>
     <currency>EUR</currency>
     <price>685000</price>
     <price_freq>sale</price_freq>
@@ -9020,7 +9020,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.5190585</latitude>
+      <latitude>36.5195585</latitude>
       <longitude>-5.0039284</longitude>
     </location>
     <type>Apartment</type>
@@ -9127,7 +9127,7 @@
   </property>
   <property>
     <id>1000020</id>
-    <date>2026-12-27 13:04:53</date>
+    <date>2026-12-31 19:08:15</date>
     <ref>CP50019K</ref>
     <currency>EUR</currency>
     <price>2500000</price>
@@ -9341,7 +9341,7 @@
   </property>
   <property>
     <id>1000021</id>
-    <date>2026-12-27 12:37:03</date>
+    <date>2026-12-31 18:34:49</date>
     <ref>CP50020K</ref>
     <currency>EUR</currency>
     <price>1695000</price>
@@ -9468,7 +9468,7 @@
   </property>
   <property>
     <id>1000022</id>
-    <date>2026-12-27 12:57:14</date>
+    <date>2026-12-31 19:00:40</date>
     <ref>CP50021K</ref>
     <currency>EUR</currency>
     <price>1186000</price>
@@ -9589,8 +9589,8 @@
   </property>
   <property>
     <id>467147</id>
-    <date>2026-12-27 12:33:20</date>
-    <ref>CP46136</ref>
+    <date>2026-12-31 18:31:03</date>
+    <ref>CP46895</ref>
     <currency>EUR</currency>
     <price>840000</price>
     <price_freq>sale</price_freq>
@@ -9599,7 +9599,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5178798</latitude>
+      <latitude>36.5173798</latitude>
       <longitude>-4.9741724</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -9731,7 +9731,7 @@
   </property>
   <property>
     <id>1000023</id>
-    <date>2026-12-27 12:54:05</date>
+    <date>2026-12-31 18:57:09</date>
     <ref>CP50022K</ref>
     <currency>EUR</currency>
     <price>1150000</price>
@@ -9852,7 +9852,7 @@
   </property>
   <property>
     <id>1000024</id>
-    <date>2026-12-27 13:07:39</date>
+    <date>2026-12-31 19:11:11</date>
     <ref>CP50023K</ref>
     <currency>EUR</currency>
     <price>1150000</price>
@@ -9973,7 +9973,7 @@
   </property>
   <property>
     <id>1000025</id>
-    <date>2026-12-27 12:33:51</date>
+    <date>2026-12-31 18:31:33</date>
     <ref>CP50024K</ref>
     <currency>EUR</currency>
     <price>3250000</price>
@@ -10181,7 +10181,7 @@
   </property>
   <property>
     <id>1000026</id>
-    <date>2026-12-27 12:23:25</date>
+    <date>2026-12-31 18:20:34</date>
     <ref>CP50025K</ref>
     <currency>EUR</currency>
     <price>2650000</price>
@@ -10330,8 +10330,8 @@
   </property>
   <property>
     <id>471993</id>
-    <date>2026-12-27 12:33:25</date>
-    <ref>CP46138</ref>
+    <date>2026-12-31 18:31:24</date>
+    <ref>CP46897</ref>
     <currency>EUR</currency>
     <price>750000</price>
     <price_freq>sale</price_freq>
@@ -10340,7 +10340,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.52569</latitude>
+      <latitude>36.52519</latitude>
       <longitude>-4.9695</longitude>
     </location>
     <type>Apartment</type>
@@ -10498,7 +10498,7 @@
   </property>
   <property>
     <id>1000010</id>
-    <date>2026-12-27 12:20:05</date>
+    <date>2026-12-31 18:17:27</date>
     <ref>CP50009K</ref>
     <currency>EUR</currency>
     <price>575000</price>
@@ -10717,8 +10717,8 @@
   </property>
   <property>
     <id>476207</id>
-    <date>2026-12-27 13:12:02</date>
-    <ref>CP46542</ref>
+    <date>2026-12-31 19:15:26</date>
+    <ref>CP47301</ref>
     <currency>EUR</currency>
     <price>575000</price>
     <price_freq>sale</price_freq>
@@ -10726,7 +10726,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4797194</latitude>
+      <latitude>36.4792194</latitude>
       <longitude>-5.0215568</longitude>
     </location>
     <type>Villa</type>
@@ -10837,8 +10837,8 @@
   </property>
   <property>
     <id>485176</id>
-    <date>2026-12-27 12:13:43</date>
-    <ref>CP45939</ref>
+    <date>2026-12-31 18:11:42</date>
+    <ref>CP46698</ref>
     <currency>EUR</currency>
     <price>1790000</price>
     <price_freq>sale</price_freq>
@@ -10847,7 +10847,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile</location_detail>
     <location>
-      <latitude>36.5187637</latitude>
+      <latitude>36.5182637</latitude>
       <longitude>-4.9231156</longitude>
     </location>
     <type>Town House</type>
@@ -10988,7 +10988,7 @@
   </property>
   <property>
     <id>1000027</id>
-    <date>2026-12-27 13:08:01</date>
+    <date>2026-12-31 19:11:19</date>
     <ref>CP50026K</ref>
     <currency>EUR</currency>
     <price>995000</price>
@@ -11154,7 +11154,7 @@
   </property>
   <property>
     <id>1000028</id>
-    <date>2026-12-27 13:08:37</date>
+    <date>2026-12-31 19:12:14</date>
     <ref>CP50027K</ref>
     <currency>EUR</currency>
     <price>650000</price>
@@ -11293,7 +11293,7 @@
   </property>
   <property>
     <id>1000029</id>
-    <date>2026-12-27 12:33:54</date>
+    <date>2026-12-31 18:31:38</date>
     <ref>CP50028K</ref>
     <currency>EUR</currency>
     <price>3150000</price>
@@ -11428,7 +11428,7 @@
   </property>
   <property>
     <id>1000011</id>
-    <date>2026-12-27 12:33:22</date>
+    <date>2026-12-31 18:31:04</date>
     <ref>CP50010K</ref>
     <currency>EUR</currency>
     <price>799000</price>
@@ -11553,8 +11553,8 @@
   </property>
   <property>
     <id>485612</id>
-    <date>2026-12-27 13:07:36</date>
-    <ref>CP46497</ref>
+    <date>2026-12-31 19:11:14</date>
+    <ref>CP47256</ref>
     <currency>EUR</currency>
     <price>1195000</price>
     <price_freq>sale</price_freq>
@@ -11563,7 +11563,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5127253</latitude>
+      <latitude>36.5122253</latitude>
       <longitude>-4.9569176</longitude>
     </location>
     <type>Town House</type>
@@ -11742,7 +11742,7 @@
   </property>
   <property>
     <id>1000012</id>
-    <date>2026-12-27 13:02:45</date>
+    <date>2026-12-31 19:06:07</date>
     <ref>CP50011K</ref>
     <currency>EUR</currency>
     <price>540000</price>
@@ -11869,7 +11869,7 @@
   </property>
   <property>
     <id>1000013</id>
-    <date>2026-12-27 12:57:51</date>
+    <date>2026-12-31 19:01:23</date>
     <ref>CP50012K</ref>
     <currency>EUR</currency>
     <price>578000</price>
@@ -11988,7 +11988,7 @@
   </property>
   <property>
     <id>1000014</id>
-    <date>2026-12-27 13:01:06</date>
+    <date>2026-12-31 19:04:16</date>
     <ref>CP50013K</ref>
     <currency>EUR</currency>
     <price>945000</price>
@@ -12115,8 +12115,8 @@
   </property>
   <property>
     <id>496590</id>
-    <date>2026-12-27 12:36:17</date>
-    <ref>CP46167</ref>
+    <date>2026-12-31 18:34:08</date>
+    <ref>CP46926</ref>
     <currency>EUR</currency>
     <price>1450000</price>
     <price_freq>sale</price_freq>
@@ -12124,7 +12124,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.457172</latitude>
+      <latitude>36.457672</latitude>
       <longitude>-5.0633808</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -12300,8 +12300,8 @@
   </property>
   <property>
     <id>497389</id>
-    <date>2026-12-27 12:53:46</date>
-    <ref>CP46351</ref>
+    <date>2026-12-31 18:56:57</date>
+    <ref>CP47110</ref>
     <currency>EUR</currency>
     <price>649000</price>
     <price_freq>sale</price_freq>
@@ -12310,7 +12310,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - New Golden Mile</location_detail>
     <location>
-      <latitude>36.4522809</latitude>
+      <latitude>36.4527809</latitude>
       <longitude>-5.0841875</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -12486,7 +12486,7 @@
   </property>
   <property>
     <id>1000015</id>
-    <date>2026-12-27 13:09:31</date>
+    <date>2026-12-31 19:12:47</date>
     <ref>CP50014K</ref>
     <currency>EUR</currency>
     <price>475000</price>
@@ -12705,7 +12705,7 @@
   </property>
   <property>
     <id>1000030</id>
-    <date>2026-12-27 12:58:00</date>
+    <date>2026-12-31 19:01:27</date>
     <ref>CP50029K</ref>
     <currency>EUR</currency>
     <price>590000</price>
@@ -12842,8 +12842,8 @@
   </property>
   <property>
     <id>510490</id>
-    <date>2026-12-27 12:37:33</date>
-    <ref>CP46180</ref>
+    <date>2026-12-31 18:35:15</date>
+    <ref>CP46939</ref>
     <currency>EUR</currency>
     <price>1795000</price>
     <price_freq>sale</price_freq>
@@ -12852,7 +12852,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - New Golden Mile</location_detail>
     <location>
-      <latitude>36.4638904</latitude>
+      <latitude>36.4633904</latitude>
       <longitude>-5.0792855</longitude>
     </location>
     <type>Villa</type>
@@ -12967,7 +12967,7 @@
   </property>
   <property>
     <id>1000031</id>
-    <date>2026-12-27 12:52:59</date>
+    <date>2026-12-31 18:56:02</date>
     <ref>CP50030K</ref>
     <currency>EUR</currency>
     <price>580000</price>
@@ -13096,7 +13096,7 @@
   </property>
   <property>
     <id>1000032</id>
-    <date>2026-12-27 13:04:37</date>
+    <date>2026-12-31 19:07:46</date>
     <ref>CP50031K</ref>
     <currency>EUR</currency>
     <price>999000</price>
@@ -13208,7 +13208,7 @@
   </property>
   <property>
     <id>1000033</id>
-    <date>2026-12-27 12:29:15</date>
+    <date>2026-12-31 18:26:50</date>
     <ref>CP50032K</ref>
     <currency>EUR</currency>
     <price>700000</price>
@@ -13327,8 +13327,8 @@
   </property>
   <property>
     <id>523873</id>
-    <date>2026-12-27 12:34:33</date>
-    <ref>CP46149</ref>
+    <date>2026-12-31 18:32:26</date>
+    <ref>CP46908</ref>
     <currency>EUR</currency>
     <price>1290000</price>
     <price_freq>sale</price_freq>
@@ -13336,7 +13336,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.533952</latitude>
+      <latitude>36.533452</latitude>
       <longitude>-4.9894009</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -13496,8 +13496,8 @@
   </property>
   <property>
     <id>523874</id>
-    <date>2026-12-27 12:54:13</date>
-    <ref>CP46356</ref>
+    <date>2026-12-31 18:57:27</date>
+    <ref>CP47115</ref>
     <currency>EUR</currency>
     <price>1390000</price>
     <price_freq>sale</price_freq>
@@ -13505,7 +13505,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.533952</latitude>
+      <latitude>36.533452</latitude>
       <longitude>-4.9894009</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -13668,7 +13668,7 @@
   </property>
   <property>
     <id>1000034</id>
-    <date>2026-12-27 13:04:08</date>
+    <date>2026-12-31 19:07:35</date>
     <ref>CP50033K</ref>
     <currency>EUR</currency>
     <price>584000</price>
@@ -13792,8 +13792,8 @@
   </property>
   <property>
     <id>527172</id>
-    <date>2026-12-27 12:54:51</date>
-    <ref>CP46363</ref>
+    <date>2026-12-31 18:58:06</date>
+    <ref>CP47122</ref>
     <currency>EUR</currency>
     <price>420000</price>
     <price_freq>sale</price_freq>
@@ -13801,7 +13801,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4638904</latitude>
+      <latitude>36.4633904</latitude>
       <longitude>-5.0792855</longitude>
     </location>
     <type>Apartment</type>
@@ -13998,8 +13998,8 @@
   </property>
   <property>
     <id>531533</id>
-    <date>2026-12-27 13:12:24</date>
-    <ref>CP46544</ref>
+    <date>2026-12-31 19:15:46</date>
+    <ref>CP47303</ref>
     <currency>EUR</currency>
     <price>535000</price>
     <price_freq>sale</price_freq>
@@ -14008,7 +14008,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Atalaya</location_detail>
     <location>
-      <latitude>36.47086</latitude>
+      <latitude>36.47036</latitude>
       <longitude>-5.02173</longitude>
     </location>
     <type>Apartment</type>
@@ -14209,8 +14209,8 @@
   </property>
   <property>
     <id>545401</id>
-    <date>2026-12-27 13:00:50</date>
-    <ref>CP46427</ref>
+    <date>2026-12-31 19:04:09</date>
+    <ref>CP47186</ref>
     <currency>EUR</currency>
     <price>725000</price>
     <price_freq>sale</price_freq>
@@ -14219,7 +14219,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5021092</latitude>
+      <latitude>36.5026092</latitude>
       <longitude>-4.9672934</longitude>
     </location>
     <type>Apartment</type>
@@ -14352,8 +14352,8 @@
   </property>
   <property>
     <id>545960</id>
-    <date>2026-12-27 13:02:37</date>
-    <ref>CP46444</ref>
+    <date>2026-12-31 19:05:47</date>
+    <ref>CP47203</ref>
     <currency>EUR</currency>
     <price>545000</price>
     <price_freq>sale</price_freq>
@@ -14361,7 +14361,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4738416</latitude>
+      <latitude>36.4733416</latitude>
       <longitude>-5.0216046</longitude>
     </location>
     <type>Apartment</type>
@@ -14483,8 +14483,8 @@
   </property>
   <property>
     <id>545961</id>
-    <date>2026-12-27 12:57:47</date>
-    <ref>CP46396</ref>
+    <date>2026-12-31 19:01:18</date>
+    <ref>CP47155</ref>
     <currency>EUR</currency>
     <price>535000</price>
     <price_freq>sale</price_freq>
@@ -14492,7 +14492,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4768897</latitude>
+      <latitude>36.4763897</latitude>
       <longitude>-5.0221278</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -14702,8 +14702,8 @@
   </property>
   <property>
     <id>548953</id>
-    <date>2026-12-27 12:19:15</date>
-    <ref>CP45989</ref>
+    <date>2026-12-31 18:16:35</date>
+    <ref>CP46748</ref>
     <currency>EUR</currency>
     <price>465000</price>
     <price_freq>sale</price_freq>
@@ -14711,7 +14711,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.420179</latitude>
+      <latitude>36.420679</latitude>
       <longitude>-5.1510548</longitude>
     </location>
     <type>Apartment</type>
@@ -14824,8 +14824,8 @@
   </property>
   <property>
     <id>548954</id>
-    <date>2026-12-27 12:18:43</date>
-    <ref>CP45984</ref>
+    <date>2026-12-31 18:16:07</date>
+    <ref>CP46743</ref>
     <currency>EUR</currency>
     <price>500000</price>
     <price_freq>sale</price_freq>
@@ -14833,7 +14833,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4234035</latitude>
+      <latitude>36.4239035</latitude>
       <longitude>-5.150758</longitude>
     </location>
     <type>Penthouse</type>
@@ -15023,8 +15023,8 @@
   </property>
   <property>
     <id>553687</id>
-    <date>2026-12-27 12:14:10</date>
-    <ref>CP45943</ref>
+    <date>2026-12-31 18:12:03</date>
+    <ref>CP46702</ref>
     <currency>EUR</currency>
     <price>1895000</price>
     <price_freq>sale</price_freq>
@@ -15033,7 +15033,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4893927</latitude>
+      <latitude>36.4898927</latitude>
       <longitude>-4.9717651</longitude>
     </location>
     <type>Villa</type>
@@ -15221,8 +15221,8 @@
   </property>
   <property>
     <id>555884</id>
-    <date>2026-12-27 13:03:07</date>
-    <ref>CP46449</ref>
+    <date>2026-12-31 19:06:18</date>
+    <ref>CP47208</ref>
     <currency>EUR</currency>
     <price>540000</price>
     <price_freq>sale</price_freq>
@@ -15230,7 +15230,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.3908588</latitude>
+      <latitude>36.3903588</latitude>
       <longitude>-5.204555</longitude>
     </location>
     <type>Penthouse</type>
@@ -15343,8 +15343,8 @@
   </property>
   <property>
     <id>556056</id>
-    <date>2026-12-27 12:57:42</date>
-    <ref>CP46395</ref>
+    <date>2026-12-31 19:01:10</date>
+    <ref>CP47154</ref>
     <currency>EUR</currency>
     <price>524000</price>
     <price_freq>sale</price_freq>
@@ -15352,7 +15352,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.42684</latitude>
+      <latitude>36.42634</latitude>
       <longitude>-5.16171</longitude>
     </location>
     <type>Penthouse</type>
@@ -15535,8 +15535,8 @@
   </property>
   <property>
     <id>556057</id>
-    <date>2026-12-27 13:01:11</date>
-    <ref>CP46429</ref>
+    <date>2026-12-31 19:04:13</date>
+    <ref>CP47188</ref>
     <currency>EUR</currency>
     <price>1520000</price>
     <price_freq>sale</price_freq>
@@ -15545,7 +15545,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - El Paraiso</location_detail>
     <location>
-      <latitude>36.4789061</latitude>
+      <latitude>36.4784061</latitude>
       <longitude>-5.0232859</longitude>
     </location>
     <type>Villa</type>
@@ -15692,8 +15692,8 @@
   </property>
   <property>
     <id>558501</id>
-    <date>2026-12-27 12:58:05</date>
-    <ref>CP46399</ref>
+    <date>2026-12-31 19:01:32</date>
+    <ref>CP47158</ref>
     <currency>EUR</currency>
     <price>713698</price>
     <price_freq>sale</price_freq>
@@ -15702,7 +15702,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - New Golden Mile</location_detail>
     <location>
-      <latitude>36.4646913</latitude>
+      <latitude>36.4641913</latitude>
       <longitude>-5.0719721</longitude>
     </location>
     <type>Apartment</type>
@@ -15865,8 +15865,8 @@
   </property>
   <property>
     <id>560726</id>
-    <date>2026-12-27 13:07:32</date>
-    <ref>CP46495</ref>
+    <date>2026-12-31 19:10:50</date>
+    <ref>CP47254</ref>
     <currency>EUR</currency>
     <price>1290000</price>
     <price_freq>sale</price_freq>
@@ -15875,7 +15875,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4923944</latitude>
+      <latitude>36.4928944</latitude>
       <longitude>-4.9570858</longitude>
     </location>
     <type>Town House</type>
@@ -16063,8 +16063,8 @@
   </property>
   <property>
     <id>561971</id>
-    <date>2026-12-27 13:09:03</date>
-    <ref>CP46510</ref>
+    <date>2026-12-31 19:12:16</date>
+    <ref>CP47269</ref>
     <currency>EUR</currency>
     <price>591000</price>
     <price_freq>sale</price_freq>
@@ -16072,7 +16072,7 @@
     <province>Malaga</province>
     <town>Fuengirola</town>
     <location>
-      <latitude>36.5688425</latitude>
+      <latitude>36.5683425</latitude>
       <longitude>-4.6016168</longitude>
     </location>
     <type>Town House</type>
@@ -16182,7 +16182,7 @@
   </property>
   <property>
     <id>1000035</id>
-    <date>2026-12-27 12:56:08</date>
+    <date>2026-12-31 18:59:34</date>
     <ref>CP50034K</ref>
     <currency>EUR</currency>
     <price>3695000</price>
@@ -16399,8 +16399,8 @@
   </property>
   <property>
     <id>565691</id>
-    <date>2026-12-27 12:33:11</date>
-    <ref>CP46135</ref>
+    <date>2026-12-31 18:31:01</date>
+    <ref>CP46894</ref>
     <currency>EUR</currency>
     <price>550000</price>
     <price_freq>sale</price_freq>
@@ -16408,7 +16408,7 @@
     <province>Malaga</province>
     <town>Mijas</town>
     <location>
-      <latitude>36.51452</latitude>
+      <latitude>36.51402</latitude>
       <longitude>-4.65385</longitude>
     </location>
     <type>Apartment</type>
@@ -16536,7 +16536,7 @@
   </property>
   <property>
     <id>1000036</id>
-    <date>2026-12-27 12:50:21</date>
+    <date>2026-12-31 18:52:58</date>
     <ref>CP50035K</ref>
     <currency>EUR</currency>
     <price>3250000</price>
@@ -16727,7 +16727,7 @@
   </property>
   <property>
     <id>1000037</id>
-    <date>2026-12-27 12:35:38</date>
+    <date>2026-12-31 18:33:30</date>
     <ref>CP50036K</ref>
     <currency>EUR</currency>
     <price>4550000</price>
@@ -16869,7 +16869,7 @@
   </property>
   <property>
     <id>1000038</id>
-    <date>2026-12-27 12:17:12</date>
+    <date>2026-12-31 18:14:39</date>
     <ref>CP50037K</ref>
     <currency>EUR</currency>
     <price>3300000</price>
@@ -17025,7 +17025,7 @@
   </property>
   <property>
     <id>1000039</id>
-    <date>2026-12-27 12:19:19</date>
+    <date>2026-12-31 18:16:44</date>
     <ref>CP50038K</ref>
     <currency>EUR</currency>
     <price>459000</price>
@@ -17215,7 +17215,7 @@
   </property>
   <property>
     <id>1000040</id>
-    <date>2026-12-27 12:36:36</date>
+    <date>2026-12-31 18:34:22</date>
     <ref>CP50039K</ref>
     <currency>EUR</currency>
     <price>1530000</price>
@@ -17338,7 +17338,7 @@
   </property>
   <property>
     <id>1000041</id>
-    <date>2026-12-27 12:45:03</date>
+    <date>2026-12-31 18:42:09</date>
     <ref>CP50040K</ref>
     <currency>EUR</currency>
     <price>930000</price>
@@ -17556,7 +17556,7 @@
   </property>
   <property>
     <id>1000042</id>
-    <date>2026-12-27 12:19:09</date>
+    <date>2026-12-31 18:16:25</date>
     <ref>CP50041K</ref>
     <currency>EUR</currency>
     <price>480000</price>
@@ -17755,7 +17755,7 @@
   </property>
   <property>
     <id>1000043</id>
-    <date>2026-12-27 12:45:10</date>
+    <date>2026-12-31 18:42:10</date>
     <ref>CP50042K</ref>
     <currency>EUR</currency>
     <price>1495000</price>
@@ -17914,7 +17914,7 @@
   </property>
   <property>
     <id>1000044</id>
-    <date>2026-12-27 13:03:10</date>
+    <date>2026-12-31 19:06:34</date>
     <ref>CP50043K</ref>
     <currency>EUR</currency>
     <price>520000</price>
@@ -18138,8 +18138,8 @@
   </property>
   <property>
     <id>570585</id>
-    <date>2026-12-27 12:54:47</date>
-    <ref>CP46362</ref>
+    <date>2026-12-31 18:58:08</date>
+    <ref>CP47121</ref>
     <currency>EUR</currency>
     <price>513000</price>
     <price_freq>sale</price_freq>
@@ -18147,7 +18147,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.41539</latitude>
+      <latitude>36.41589</latitude>
       <longitude>-5.1874399</longitude>
     </location>
     <type>Apartment</type>
@@ -18355,7 +18355,7 @@
   </property>
   <property>
     <id>1000045</id>
-    <date>2026-12-27 12:58:41</date>
+    <date>2026-12-31 19:02:12</date>
     <ref>CP50044K</ref>
     <currency>EUR</currency>
     <price>595794</price>
@@ -18540,7 +18540,7 @@
   </property>
   <property>
     <id>1000046</id>
-    <date>2026-12-27 12:13:49</date>
+    <date>2026-12-31 18:11:44</date>
     <ref>CP50045K</ref>
     <currency>EUR</currency>
     <price>880000</price>
@@ -18647,7 +18647,7 @@
   </property>
   <property>
     <id>1000047</id>
-    <date>2026-12-27 12:51:07</date>
+    <date>2026-12-31 18:53:57</date>
     <ref>CP50046K</ref>
     <currency>EUR</currency>
     <price>560000</price>
@@ -18773,7 +18773,7 @@
   </property>
   <property>
     <id>1000048</id>
-    <date>2026-12-27 13:06:05</date>
+    <date>2026-12-31 19:09:18</date>
     <ref>CP50047K</ref>
     <currency>EUR</currency>
     <price>543000</price>
@@ -18899,7 +18899,7 @@
   </property>
   <property>
     <id>1000049</id>
-    <date>2026-12-27 13:09:25</date>
+    <date>2026-12-31 19:12:46</date>
     <ref>CP50048K</ref>
     <currency>EUR</currency>
     <price>483000</price>
@@ -19101,7 +19101,7 @@
   </property>
   <property>
     <id>1000050</id>
-    <date>2026-12-27 12:37:23</date>
+    <date>2026-12-31 18:35:09</date>
     <ref>CP50049K</ref>
     <currency>EUR</currency>
     <price>1779000</price>
@@ -19217,8 +19217,8 @@
   </property>
   <property>
     <id>575483</id>
-    <date>2026-12-27 12:54:40</date>
-    <ref>CP46361</ref>
+    <date>2026-12-31 18:57:56</date>
+    <ref>CP47120</ref>
     <currency>EUR</currency>
     <price>585000</price>
     <price_freq>sale</price_freq>
@@ -19226,7 +19226,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4131306</latitude>
+      <latitude>36.4136306</latitude>
       <longitude>-5.1842896</longitude>
     </location>
     <type>Penthouse</type>
@@ -19345,8 +19345,8 @@
   </property>
   <property>
     <id>575847</id>
-    <date>2026-12-27 12:15:33</date>
-    <ref>CP45956</ref>
+    <date>2026-12-31 18:13:17</date>
+    <ref>CP46715</ref>
     <currency>EUR</currency>
     <price>5750000</price>
     <price_freq>sale</price_freq>
@@ -19355,7 +19355,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4955199</latitude>
+      <latitude>36.4950199</latitude>
       <longitude>-4.9649938</longitude>
     </location>
     <type>Villa</type>
@@ -19492,8 +19492,8 @@
   </property>
   <property>
     <id>576502</id>
-    <date>2026-12-27 12:45:52</date>
-    <ref>CP46264</ref>
+    <date>2026-12-31 18:43:00</date>
+    <ref>CP47023</ref>
     <currency>EUR</currency>
     <price>980000</price>
     <price_freq>sale</price_freq>
@@ -19501,7 +19501,7 @@
     <province>Malaga</province>
     <town>Mijas</town>
     <location>
-      <latitude>36.5045692</latitude>
+      <latitude>36.5040692</latitude>
       <longitude>-4.7161055</longitude>
     </location>
     <type>Town House</type>
@@ -19628,7 +19628,7 @@
   </property>
   <property>
     <id>1000051</id>
-    <date>2026-12-27 12:53:27</date>
+    <date>2026-12-31 18:56:31</date>
     <ref>CP50050K</ref>
     <currency>EUR</currency>
     <price>1995000</price>
@@ -19804,7 +19804,7 @@
   </property>
   <property>
     <id>1000070</id>
-    <date>2026-12-27 12:59:17</date>
+    <date>2026-12-31 19:02:51</date>
     <ref>CP50069K</ref>
     <currency>EUR</currency>
     <price>1695000</price>
@@ -19921,7 +19921,7 @@
   </property>
   <property>
     <id>1000052</id>
-    <date>2026-12-27 12:58:58</date>
+    <date>2026-12-31 19:02:26</date>
     <ref>CP50051K</ref>
     <currency>EUR</currency>
     <price>967000</price>
@@ -20048,8 +20048,8 @@
   </property>
   <property>
     <id>581369</id>
-    <date>2026-12-27 13:11:35</date>
-    <ref>CP46538</ref>
+    <date>2026-12-31 19:15:15</date>
+    <ref>CP47297</ref>
     <currency>EUR</currency>
     <price>957000</price>
     <price_freq>sale</price_freq>
@@ -20058,7 +20058,7 @@
     <town>Mijas Costa</town>
     <location_detail>Mijas Golf</location_detail>
     <location>
-      <latitude>36.5149499</latitude>
+      <latitude>36.5144499</latitude>
       <longitude>-4.66066</longitude>
     </location>
     <type>Villa</type>
@@ -20172,8 +20172,8 @@
   </property>
   <property>
     <id>581564</id>
-    <date>2026-12-27 12:48:27</date>
-    <ref>CP46292</ref>
+    <date>2026-12-31 18:45:33</date>
+    <ref>CP47051</ref>
     <currency>EUR</currency>
     <price>639000</price>
     <price_freq>sale</price_freq>
@@ -20182,7 +20182,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - New Golden Mile</location_detail>
     <location>
-      <latitude>36.4646357</latitude>
+      <latitude>36.4641357</latitude>
       <longitude>-5.0880215</longitude>
     </location>
     <type>Penthouse</type>
@@ -20383,7 +20383,7 @@
   </property>
   <property>
     <id>1000053</id>
-    <date>2026-12-27 12:18:45</date>
+    <date>2026-12-31 18:16:12</date>
     <ref>CP50052K</ref>
     <currency>EUR</currency>
     <price>495000</price>
@@ -20565,7 +20565,7 @@
   </property>
   <property>
     <id>1000054</id>
-    <date>2026-12-27 12:36:22</date>
+    <date>2026-12-31 18:34:08</date>
     <ref>CP50053K</ref>
     <currency>EUR</currency>
     <price>1495000</price>
@@ -20720,8 +20720,8 @@
   </property>
   <property>
     <id>587623</id>
-    <date>2026-12-27 12:32:35</date>
-    <ref>CP46129</ref>
+    <date>2026-12-31 18:30:29</date>
+    <ref>CP46888</ref>
     <currency>EUR</currency>
     <price>565000</price>
     <price_freq>sale</price_freq>
@@ -20729,7 +20729,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.43429</latitude>
+      <latitude>36.43479</latitude>
       <longitude>-5.14343</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -20862,7 +20862,7 @@
   </property>
   <property>
     <id>1000055</id>
-    <date>2026-12-27 12:35:47</date>
+    <date>2026-12-31 18:33:33</date>
     <ref>CP50054K</ref>
     <currency>EUR</currency>
     <price>449000</price>
@@ -21032,7 +21032,7 @@
   </property>
   <property>
     <id>1000056</id>
-    <date>2026-12-27 12:45:57</date>
+    <date>2026-12-31 18:43:06</date>
     <ref>CP50055K</ref>
     <currency>EUR</currency>
     <price>990000</price>
@@ -21156,7 +21156,7 @@
   </property>
   <property>
     <id>1000057</id>
-    <date>2026-12-27 12:45:43</date>
+    <date>2026-12-31 18:42:51</date>
     <ref>CP50056K</ref>
     <currency>EUR</currency>
     <price>975000</price>
@@ -21270,8 +21270,8 @@
   </property>
   <property>
     <id>594479</id>
-    <date>2026-12-27 12:16:42</date>
-    <ref>CP45965</ref>
+    <date>2026-12-31 18:14:12</date>
+    <ref>CP46724</ref>
     <currency>EUR</currency>
     <price>3950000</price>
     <price_freq>sale</price_freq>
@@ -21280,7 +21280,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.52519</latitude>
+      <latitude>36.52569</latitude>
       <longitude>-4.9695</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -21492,7 +21492,7 @@
   </property>
   <property>
     <id>1000058</id>
-    <date>2026-12-27 12:45:41</date>
+    <date>2026-12-31 18:42:46</date>
     <ref>CP50057K</ref>
     <currency>EUR</currency>
     <price>850000</price>
@@ -21613,7 +21613,7 @@
   </property>
   <property>
     <id>1000059</id>
-    <date>2026-12-27 12:46:10</date>
+    <date>2026-12-31 18:43:16</date>
     <ref>CP50058K</ref>
     <currency>EUR</currency>
     <price>4750000</price>
@@ -21735,7 +21735,7 @@
   </property>
   <property>
     <id>1000060</id>
-    <date>2026-12-27 12:45:38</date>
+    <date>2026-12-31 18:42:39</date>
     <ref>CP50059K</ref>
     <currency>EUR</currency>
     <price>599000</price>
@@ -21854,7 +21854,7 @@
   </property>
   <property>
     <id>1000061</id>
-    <date>2026-12-27 12:46:05</date>
+    <date>2026-12-31 18:43:06</date>
     <ref>CP50060K</ref>
     <currency>EUR</currency>
     <price>505000</price>
@@ -22058,8 +22058,8 @@
   </property>
   <property>
     <id>595850</id>
-    <date>2026-12-27 12:50:46</date>
-    <ref>CP46318</ref>
+    <date>2026-12-31 18:53:29</date>
+    <ref>CP47077</ref>
     <currency>EUR</currency>
     <price>999000</price>
     <price_freq>sale</price_freq>
@@ -22068,7 +22068,7 @@
     <town>Mijas Costa</town>
     <location_detail>Mijas Golf</location_detail>
     <location>
-      <latitude>36.5542703</latitude>
+      <latitude>36.5547703</latitude>
       <longitude>-4.6787972</longitude>
     </location>
     <type>Villa</type>
@@ -22256,8 +22256,8 @@
   </property>
   <property>
     <id>595851</id>
-    <date>2026-12-27 12:18:15</date>
-    <ref>CP45979</ref>
+    <date>2026-12-31 18:15:40</date>
+    <ref>CP46738</ref>
     <currency>EUR</currency>
     <price>995000</price>
     <price_freq>sale</price_freq>
@@ -22266,7 +22266,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Cancelada</location_detail>
     <location>
-      <latitude>36.4654997</latitude>
+      <latitude>36.4659997</latitude>
       <longitude>-5.0483562</longitude>
     </location>
     <type>Villa</type>
@@ -22370,7 +22370,7 @@
   </property>
   <property>
     <id>1000062</id>
-    <date>2026-12-27 12:45:30</date>
+    <date>2026-12-31 18:42:37</date>
     <ref>CP50061K</ref>
     <currency>EUR</currency>
     <price>530000</price>
@@ -22492,8 +22492,8 @@
   </property>
   <property>
     <id>599324</id>
-    <date>2026-12-27 12:54:32</date>
-    <ref>CP46360</ref>
+    <date>2026-12-31 18:57:40</date>
+    <ref>CP47119</ref>
     <currency>EUR</currency>
     <price>440500</price>
     <price_freq>sale</price_freq>
@@ -22501,7 +22501,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4979772</latitude>
+      <latitude>36.4974772</latitude>
       <longitude>-4.9867435</longitude>
     </location>
     <type>Apartment</type>
@@ -22671,7 +22671,7 @@
   </property>
   <property>
     <id>1000063</id>
-    <date>2026-12-27 12:36:49</date>
+    <date>2026-12-31 18:34:37</date>
     <ref>CP50062K</ref>
     <currency>EUR</currency>
     <price>1675000</price>
@@ -22796,7 +22796,7 @@
   </property>
   <property>
     <id>1000064</id>
-    <date>2026-12-27 12:19:11</date>
+    <date>2026-12-31 18:16:29</date>
     <ref>CP50063K</ref>
     <currency>EUR</currency>
     <price>467600</price>
@@ -22988,8 +22988,8 @@
   </property>
   <property>
     <id>600236</id>
-    <date>2026-12-27 12:58:35</date>
-    <ref>CP46405</ref>
+    <date>2026-12-31 19:02:05</date>
+    <ref>CP47164</ref>
     <currency>EUR</currency>
     <price>587000</price>
     <price_freq>sale</price_freq>
@@ -22998,7 +22998,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este - Los Monteros</location_detail>
     <location>
-      <latitude>36.5170168</latitude>
+      <latitude>36.5175168</latitude>
       <longitude>-4.8412555</longitude>
     </location>
     <type>Penthouse</type>
@@ -23102,7 +23102,7 @@
   </property>
   <property>
     <id>1000065</id>
-    <date>2026-12-27 12:10:00</date>
+    <date>2026-12-31 18:07:41</date>
     <ref>CP50064K</ref>
     <currency>EUR</currency>
     <price>514500</price>
@@ -23278,7 +23278,7 @@
   </property>
   <property>
     <id>1000066</id>
-    <date>2026-12-27 12:46:38</date>
+    <date>2026-12-31 18:43:44</date>
     <ref>CP50065K</ref>
     <currency>EUR</currency>
     <price>1500000</price>
@@ -23495,7 +23495,7 @@
   </property>
   <property>
     <id>1000067</id>
-    <date>2026-12-27 12:46:12</date>
+    <date>2026-12-31 18:43:19</date>
     <ref>CP50066K</ref>
     <currency>EUR</currency>
     <price>1400000</price>
@@ -23638,7 +23638,7 @@
   </property>
   <property>
     <id>1000068</id>
-    <date>2026-12-27 13:07:35</date>
+    <date>2026-12-31 19:10:53</date>
     <ref>CP50067K</ref>
     <currency>EUR</currency>
     <price>1241000</price>
@@ -23747,8 +23747,8 @@
   </property>
   <property>
     <id>603845</id>
-    <date>2026-12-27 12:18:12</date>
-    <ref>CP45981</ref>
+    <date>2026-12-31 18:15:46</date>
+    <ref>CP46740</ref>
     <currency>EUR</currency>
     <price>583000</price>
     <price_freq>sale</price_freq>
@@ -23757,7 +23757,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5088237</latitude>
+      <latitude>36.5083237</latitude>
       <longitude>-4.9734225</longitude>
     </location>
     <type>Apartment</type>
@@ -23858,7 +23858,7 @@
   </property>
   <property>
     <id>1000069</id>
-    <date>2026-12-27 12:19:40</date>
+    <date>2026-12-31 18:17:01</date>
     <ref>CP50068K</ref>
     <currency>EUR</currency>
     <price>455000</price>
@@ -24062,7 +24062,7 @@
   </property>
   <property>
     <id>1000071</id>
-    <date>2026-12-27 12:46:17</date>
+    <date>2026-12-31 18:43:24</date>
     <ref>CP50070K</ref>
     <currency>EUR</currency>
     <price>2050000</price>
@@ -24180,7 +24180,7 @@
   </property>
   <property>
     <id>1000072</id>
-    <date>2026-12-27 13:08:56</date>
+    <date>2026-12-31 19:12:17</date>
     <ref>CP50071K</ref>
     <currency>EUR</currency>
     <price>595000</price>
@@ -24370,8 +24370,8 @@
   </property>
   <property>
     <id>607712</id>
-    <date>2026-12-27 12:24:10</date>
-    <ref>CP46040</ref>
+    <date>2026-12-31 18:21:28</date>
+    <ref>CP46799</ref>
     <currency>EUR</currency>
     <price>2395000</price>
     <price_freq>sale</price_freq>
@@ -24380,7 +24380,7 @@
     <town>Marbella</town>
     <location_detail>Marbella - Puerto Banus</location_detail>
     <location>
-      <latitude>36.4895402</latitude>
+      <latitude>36.4890402</latitude>
       <longitude>-4.9690449</longitude>
     </location>
     <type>Town House</type>
@@ -24529,7 +24529,7 @@
   </property>
   <property>
     <id>1000073</id>
-    <date>2026-12-27 12:59:05</date>
+    <date>2026-12-31 19:02:31</date>
     <ref>CP50072K</ref>
     <currency>EUR</currency>
     <price>998000</price>
@@ -24745,7 +24745,7 @@
   </property>
   <property>
     <id>1000074</id>
-    <date>2026-12-27 13:13:14</date>
+    <date>2026-12-31 19:16:18</date>
     <ref>CP50073K</ref>
     <currency>EUR</currency>
     <price>450000</price>
@@ -24933,7 +24933,7 @@
   </property>
   <property>
     <id>1000075</id>
-    <date>2026-12-27 12:54:00</date>
+    <date>2026-12-31 18:57:07</date>
     <ref>CP50074K</ref>
     <currency>EUR</currency>
     <price>995000</price>
@@ -25078,7 +25078,7 @@
   </property>
   <property>
     <id>1000076</id>
-    <date>2026-12-27 12:58:50</date>
+    <date>2026-12-31 19:02:22</date>
     <ref>CP50075K</ref>
     <currency>EUR</currency>
     <price>755000</price>
@@ -25211,8 +25211,8 @@
   </property>
   <property>
     <id>615763</id>
-    <date>2026-12-27 12:23:58</date>
-    <ref>CP46037</ref>
+    <date>2026-12-31 18:21:19</date>
+    <ref>CP46796</ref>
     <currency>EUR</currency>
     <price>2548000</price>
     <price_freq>sale</price_freq>
@@ -25221,7 +25221,7 @@
     <town>Malaga</town>
     <location_detail>Malaga - Puerto de la Torre - El Chaparral</location_detail>
     <location>
-      <latitude>36.5162604</latitude>
+      <latitude>36.5167604</latitude>
       <longitude>-4.6711434</longitude>
     </location>
     <type>Villa</type>
@@ -25384,7 +25384,7 @@
   </property>
   <property>
     <id>1000077</id>
-    <date>2026-12-27 12:54:28</date>
+    <date>2026-12-31 18:57:36</date>
     <ref>CP50076K</ref>
     <currency>EUR</currency>
     <price>467000</price>
@@ -25559,7 +25559,7 @@
   </property>
   <property>
     <id>1000078</id>
-    <date>2026-12-27 13:03:02</date>
+    <date>2026-12-31 19:06:09</date>
     <ref>CP50077K</ref>
     <currency>EUR</currency>
     <price>2050000</price>
@@ -25675,7 +25675,7 @@
   </property>
   <property>
     <id>1000079</id>
-    <date>2026-12-27 12:58:45</date>
+    <date>2026-12-31 19:02:19</date>
     <ref>CP50078K</ref>
     <currency>EUR</currency>
     <price>685000</price>
@@ -25858,7 +25858,7 @@
   </property>
   <property>
     <id>1000080</id>
-    <date>2026-12-27 12:32:43</date>
+    <date>2026-12-31 18:30:31</date>
     <ref>CP50079K</ref>
     <currency>EUR</currency>
     <price>350000</price>
@@ -25984,8 +25984,8 @@
   </property>
   <property>
     <id>623196</id>
-    <date>2026-12-27 12:34:51</date>
-    <ref>CP46152</ref>
+    <date>2026-12-31 18:32:38</date>
+    <ref>CP46911</ref>
     <currency>EUR</currency>
     <price>2450000</price>
     <price_freq>sale</price_freq>
@@ -25994,7 +25994,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5170168</latitude>
+      <latitude>36.5175168</latitude>
       <longitude>-4.8412555</longitude>
     </location>
     <type>Apartment</type>
@@ -26187,7 +26187,7 @@
   </property>
   <property>
     <id>1000081</id>
-    <date>2026-12-27 13:13:04</date>
+    <date>2026-12-31 19:16:14</date>
     <ref>CP50080K</ref>
     <currency>EUR</currency>
     <price>476700</price>
@@ -26372,7 +26372,7 @@
   </property>
   <property>
     <id>1000082</id>
-    <date>2026-12-27 12:46:51</date>
+    <date>2026-12-31 18:43:56</date>
     <ref>CP50081K</ref>
     <currency>EUR</currency>
     <price>595000</price>
@@ -26553,7 +26553,7 @@
   </property>
   <property>
     <id>1000083</id>
-    <date>2026-12-27 13:09:31</date>
+    <date>2026-12-31 19:12:47</date>
     <ref>CP50082K</ref>
     <currency>EUR</currency>
     <price>407000</price>
@@ -26898,8 +26898,8 @@
   </property>
   <property>
     <id>626279</id>
-    <date>2026-12-27 12:17:40</date>
-    <ref>CP45973</ref>
+    <date>2026-12-31 18:15:02</date>
+    <ref>CP46732</ref>
     <currency>EUR</currency>
     <price>2900000</price>
     <price_freq>sale</price_freq>
@@ -26907,7 +26907,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4672355</latitude>
+      <latitude>36.4677355</latitude>
       <longitude>-5.0832843</longitude>
     </location>
     <type>Villa</type>
@@ -27130,7 +27130,7 @@
   </property>
   <property>
     <id>1000089</id>
-    <date>2026-12-27 12:35:47</date>
+    <date>2026-12-31 18:33:40</date>
     <ref>CP50088K</ref>
     <currency>EUR</currency>
     <price>967000</price>
@@ -27310,7 +27310,7 @@
   </property>
   <property>
     <id>1000085</id>
-    <date>2026-12-27 12:46:39</date>
+    <date>2026-12-31 18:43:48</date>
     <ref>CP50084K</ref>
     <currency>EUR</currency>
     <price>525000</price>
@@ -27475,8 +27475,8 @@
   </property>
   <property>
     <id>627312</id>
-    <date>2026-12-27 12:46:45</date>
-    <ref>CP46274</ref>
+    <date>2026-12-31 18:43:51</date>
+    <ref>CP47033</ref>
     <currency>EUR</currency>
     <price>565000</price>
     <price_freq>sale</price_freq>
@@ -27484,7 +27484,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.47999</latitude>
+      <latitude>36.47949</latitude>
       <longitude>-4.99271</longitude>
     </location>
     <type>Apartment</type>
@@ -27650,8 +27650,8 @@
   </property>
   <property>
     <id>629209</id>
-    <date>2026-12-27 12:24:38</date>
-    <ref>CP46045</ref>
+    <date>2026-12-31 18:21:59</date>
+    <ref>CP46804</ref>
     <currency>EUR</currency>
     <price>2295000</price>
     <price_freq>sale</price_freq>
@@ -27660,7 +27660,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile - Nagüeles</location_detail>
     <location>
-      <latitude>36.5273625</latitude>
+      <latitude>36.5278625</latitude>
       <longitude>-4.9280058</longitude>
     </location>
     <type>Town House</type>
@@ -27825,7 +27825,7 @@
   </property>
   <property>
     <id>1000087</id>
-    <date>2026-12-27 12:28:10</date>
+    <date>2026-12-31 18:25:33</date>
     <ref>CP50086K</ref>
     <currency>EUR</currency>
     <price>4695000</price>
@@ -27974,7 +27974,7 @@
   </property>
   <property>
     <id>1000090</id>
-    <date>2026-12-27 13:13:11</date>
+    <date>2026-12-31 19:16:26</date>
     <ref>CP50089K</ref>
     <currency>EUR</currency>
     <price>1975000</price>
@@ -28156,7 +28156,7 @@
   </property>
   <property>
     <id>1000091</id>
-    <date>2026-12-27 12:19:48</date>
+    <date>2026-12-31 18:17:08</date>
     <ref>CP50090K</ref>
     <currency>EUR</currency>
     <price>441000</price>
@@ -28311,7 +28311,7 @@
   </property>
   <property>
     <id>1000092</id>
-    <date>2026-12-27 12:39:03</date>
+    <date>2026-12-31 18:36:46</date>
     <ref>CP50091K</ref>
     <currency>EUR</currency>
     <price>3995000</price>
@@ -28494,7 +28494,7 @@
   </property>
   <property>
     <id>1000093</id>
-    <date>2026-12-27 12:59:24</date>
+    <date>2026-12-31 19:02:54</date>
     <ref>CP50092K</ref>
     <currency>EUR</currency>
     <price>1995000</price>
@@ -28622,7 +28622,7 @@
   </property>
   <property>
     <id>1000094</id>
-    <date>2026-12-27 12:47:00</date>
+    <date>2026-12-31 18:44:03</date>
     <ref>CP50093K</ref>
     <currency>EUR</currency>
     <price>899000</price>
@@ -28800,8 +28800,8 @@
   </property>
   <property>
     <id>634079</id>
-    <date>2026-12-27 12:28:32</date>
-    <ref>CP46086</ref>
+    <date>2026-12-31 18:25:58</date>
+    <ref>CP46845</ref>
     <currency>EUR</currency>
     <price>3450000</price>
     <price_freq>sale</price_freq>
@@ -28810,7 +28810,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5088737</latitude>
+      <latitude>36.5083737</latitude>
       <longitude>-4.9734225</longitude>
     </location>
     <type>Villa</type>
@@ -28967,7 +28967,7 @@
   </property>
   <property>
     <id>1000095</id>
-    <date>2026-12-27 12:55:20</date>
+    <date>2026-12-31 18:58:39</date>
     <ref>CP50094K</ref>
     <currency>EUR</currency>
     <price>489700</price>
@@ -29123,7 +29123,7 @@
   </property>
   <property>
     <id>1000096</id>
-    <date>2026-12-27 12:18:48</date>
+    <date>2026-12-31 18:16:15</date>
     <ref>CP50095K</ref>
     <currency>EUR</currency>
     <price>490000</price>
@@ -29283,7 +29283,7 @@
   </property>
   <property>
     <id>1000097</id>
-    <date>2026-12-27 12:47:11</date>
+    <date>2026-12-31 18:44:15</date>
     <ref>CP50096K</ref>
     <currency>EUR</currency>
     <price>699000</price>
@@ -29420,7 +29420,7 @@
   </property>
   <property>
     <id>1000098</id>
-    <date>2026-12-27 12:47:14</date>
+    <date>2026-12-31 18:44:19</date>
     <ref>CP50097K</ref>
     <currency>EUR</currency>
     <price>690000</price>
@@ -29589,8 +29589,8 @@
   </property>
   <property>
     <id>639247</id>
-    <date>2026-12-27 13:12:30</date>
-    <ref>CP46547</ref>
+    <date>2026-12-31 19:15:58</date>
+    <ref>CP47306</ref>
     <currency>EUR</currency>
     <price>1750000</price>
     <price_freq>sale</price_freq>
@@ -29770,7 +29770,7 @@
   </property>
   <property>
     <id>1000099</id>
-    <date>2026-12-27 13:12:35</date>
+    <date>2026-12-31 19:16:07</date>
     <ref>CP50098K</ref>
     <currency>EUR</currency>
     <price>454000</price>
@@ -29921,7 +29921,7 @@
   </property>
   <property>
     <id>1000100</id>
-    <date>2026-12-27 13:11:59</date>
+    <date>2026-12-31 19:15:22</date>
     <ref>CP50099K</ref>
     <currency>EUR</currency>
     <price>460000</price>
@@ -30065,7 +30065,7 @@
   </property>
   <property>
     <id>1000101</id>
-    <date>2026-12-27 12:47:20</date>
+    <date>2026-12-31 18:44:22</date>
     <ref>CP50100K</ref>
     <currency>EUR</currency>
     <price>631000</price>
@@ -30234,7 +30234,7 @@
   </property>
   <property>
     <id>1000102</id>
-    <date>2026-12-27 12:29:53</date>
+    <date>2026-12-31 18:27:26</date>
     <ref>CP50101K</ref>
     <currency>EUR</currency>
     <price>3195000</price>
@@ -30383,7 +30383,7 @@
   </property>
   <property>
     <id>1000103</id>
-    <date>2026-12-27 12:55:33</date>
+    <date>2026-12-31 18:58:52</date>
     <ref>CP50102K</ref>
     <currency>EUR</currency>
     <price>494000</price>
@@ -30585,8 +30585,8 @@
   </property>
   <property>
     <id>643805</id>
-    <date>2026-12-27 12:47:25</date>
-    <ref>CP46281</ref>
+    <date>2026-12-31 18:44:29</date>
+    <ref>CP47040</ref>
     <currency>EUR</currency>
     <price>1356000</price>
     <price_freq>sale</price_freq>
@@ -30762,7 +30762,7 @@
   </property>
   <property>
     <id>1000104</id>
-    <date>2026-12-27 12:47:31</date>
+    <date>2026-12-31 18:44:38</date>
     <ref>CP50103K</ref>
     <currency>EUR</currency>
     <price>1095000</price>
@@ -30933,7 +30933,7 @@
   </property>
   <property>
     <id>1000105</id>
-    <date>2026-12-27 12:47:39</date>
+    <date>2026-12-31 18:44:41</date>
     <ref>CP50104K</ref>
     <currency>EUR</currency>
     <price>530000</price>
@@ -31077,7 +31077,7 @@
   </property>
   <property>
     <id>1000106</id>
-    <date>2026-12-27 12:19:15</date>
+    <date>2026-12-31 18:16:41</date>
     <ref>CP50105K</ref>
     <currency>EUR</currency>
     <price>465000</price>
@@ -31404,7 +31404,7 @@
   </property>
   <property>
     <id>1000108</id>
-    <date>2026-12-27 13:09:03</date>
+    <date>2026-12-31 19:12:19</date>
     <ref>CP50107K</ref>
     <currency>EUR</currency>
     <price>513000</price>
@@ -31545,8 +31545,8 @@
   </property>
   <property>
     <id>648255</id>
-    <date>2026-12-27 12:10:51</date>
-    <ref>CP45907</ref>
+    <date>2026-12-31 18:08:37</date>
+    <ref>CP46666</ref>
     <currency>EUR</currency>
     <price>4975000</price>
     <price_freq>sale</price_freq>
@@ -31555,7 +31555,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5147006</latitude>
+      <latitude>36.5142006</latitude>
       <longitude>-4.9628497</longitude>
     </location>
     <type>Villa</type>
@@ -31706,8 +31706,8 @@
   </property>
   <property>
     <id>648601</id>
-    <date>2026-12-27 12:49:14</date>
-    <ref>CP46301</ref>
+    <date>2026-12-31 18:46:28</date>
+    <ref>CP47060</ref>
     <currency>EUR</currency>
     <price>4950000</price>
     <price_freq>sale</price_freq>
@@ -31716,7 +31716,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.51575</latitude>
+      <latitude>36.51525</latitude>
       <longitude>-4.9846199</longitude>
     </location>
     <type>Villa</type>
@@ -31862,7 +31862,7 @@
   </property>
   <property>
     <id>1000109</id>
-    <date>2026-12-27 12:49:21</date>
+    <date>2026-12-31 18:46:31</date>
     <ref>CP50108K</ref>
     <currency>EUR</currency>
     <price>2695000</price>
@@ -32020,7 +32020,7 @@
   </property>
   <property>
     <id>1000110</id>
-    <date>2026-12-27 12:59:34</date>
+    <date>2026-12-31 19:03:06</date>
     <ref>CP50109K</ref>
     <currency>EUR</currency>
     <price>550000</price>
@@ -32181,7 +32181,7 @@
   </property>
   <property>
     <id>1000111</id>
-    <date>2026-12-27 12:59:36</date>
+    <date>2026-12-31 19:03:14</date>
     <ref>CP50110K</ref>
     <currency>EUR</currency>
     <price>535000</price>
@@ -32343,7 +32343,7 @@
   </property>
   <property>
     <id>1000112</id>
-    <date>2026-12-27 12:49:33</date>
+    <date>2026-12-31 18:46:39</date>
     <ref>CP50111K</ref>
     <currency>EUR</currency>
     <price>759000</price>
@@ -32538,7 +32538,7 @@
   </property>
   <property>
     <id>1000113</id>
-    <date>2026-12-27 13:02:14</date>
+    <date>2026-12-31 19:05:33</date>
     <ref>CP50112K</ref>
     <currency>EUR</currency>
     <price>850000</price>
@@ -32714,7 +32714,7 @@
   </property>
   <property>
     <id>1000114</id>
-    <date>2026-12-27 12:59:43</date>
+    <date>2026-12-31 19:03:20</date>
     <ref>CP50113K</ref>
     <currency>EUR</currency>
     <price>590000</price>
@@ -32858,7 +32858,7 @@
   </property>
   <property>
     <id>1000115</id>
-    <date>2026-12-27 12:59:52</date>
+    <date>2026-12-31 19:03:23</date>
     <ref>CP50114K</ref>
     <currency>EUR</currency>
     <price>697700</price>
@@ -33087,8 +33087,8 @@
   </property>
   <property>
     <id>653191</id>
-    <date>2026-12-27 12:35:51</date>
-    <ref>CP46163</ref>
+    <date>2026-12-31 18:33:41</date>
+    <ref>CP46922</ref>
     <currency>EUR</currency>
     <price>3100000</price>
     <price_freq>sale</price_freq>
@@ -33097,7 +33097,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.52569</latitude>
+      <latitude>36.52519</latitude>
       <longitude>-4.9695</longitude>
     </location>
     <type>Villa</type>
@@ -33321,8 +33321,8 @@
   </property>
   <property>
     <id>653708</id>
-    <date>2026-12-27 13:10:38</date>
-    <ref>CP46527</ref>
+    <date>2026-12-31 19:14:05</date>
+    <ref>CP47286</ref>
     <currency>EUR</currency>
     <price>463000</price>
     <price_freq>sale</price_freq>
@@ -33330,7 +33330,7 @@
     <province>Malaga</province>
     <town>Casares</town>
     <location>
-      <latitude>36.38399</latitude>
+      <latitude>36.38349</latitude>
       <longitude>-5.22473</longitude>
     </location>
     <type>Penthouse</type>
@@ -33479,8 +33479,8 @@
   </property>
   <property>
     <id>654499</id>
-    <date>2026-12-27 12:49:38</date>
-    <ref>CP46305</ref>
+    <date>2026-12-31 18:46:47</date>
+    <ref>CP47064</ref>
     <currency>EUR</currency>
     <price>698000</price>
     <price_freq>sale</price_freq>
@@ -33488,7 +33488,7 @@
     <province>Malaga</province>
     <town>Mijas</town>
     <location>
-      <latitude>36.5979011</latitude>
+      <latitude>36.5974011</latitude>
       <longitude>-4.6108386</longitude>
     </location>
     <type>Penthouse</type>
@@ -33686,8 +33686,8 @@
   </property>
   <property>
     <id>654531</id>
-    <date>2026-12-27 13:10:32</date>
-    <ref>CP46526</ref>
+    <date>2026-12-31 19:13:54</date>
+    <ref>CP47285</ref>
     <currency>EUR</currency>
     <price>450000</price>
     <price_freq>sale</price_freq>
@@ -33695,7 +33695,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.44025</latitude>
+      <latitude>36.44075</latitude>
       <longitude>-5.1524599</longitude>
     </location>
     <type>Penthouse</type>
@@ -33841,8 +33841,8 @@
   </property>
   <property>
     <id>654777</id>
-    <date>2026-12-27 13:11:29</date>
-    <ref>CP46535</ref>
+    <date>2026-12-31 19:14:53</date>
+    <ref>CP47294</ref>
     <currency>EUR</currency>
     <price>410000</price>
     <price_freq>sale</price_freq>
@@ -33850,7 +33850,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4045899</latitude>
+      <latitude>36.4040899</latitude>
       <longitude>-5.21528</longitude>
     </location>
     <type>Apartment</type>
@@ -34008,8 +34008,8 @@
   </property>
   <property>
     <id>655179</id>
-    <date>2026-12-27 13:11:31</date>
-    <ref>CP46536</ref>
+    <date>2026-12-31 19:14:52</date>
+    <ref>CP47295</ref>
     <currency>EUR</currency>
     <price>497500</price>
     <price_freq>sale</price_freq>
@@ -34018,7 +34018,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - Be Aloha</location_detail>
     <location>
-      <latitude>36.5258061</latitude>
+      <latitude>36.5253061</latitude>
       <longitude>-4.9717775</longitude>
     </location>
     <type>Apartment</type>
@@ -34177,8 +34177,8 @@
   </property>
   <property>
     <id>655290</id>
-    <date>2026-12-27 12:49:44</date>
-    <ref>CP46306</ref>
+    <date>2026-12-31 18:46:54</date>
+    <ref>CP47065</ref>
     <currency>EUR</currency>
     <price>530000</price>
     <price_freq>sale</price_freq>
@@ -34186,7 +34186,7 @@
     <province>Malaga</province>
     <town>Marbella</town>
     <location>
-      <latitude>36.5240136</latitude>
+      <latitude>36.5245136</latitude>
       <longitude>-4.8415804</longitude>
     </location>
     <type>Apartment</type>
@@ -34340,8 +34340,8 @@
   </property>
   <property>
     <id>656365</id>
-    <date>2026-12-27 12:20:16</date>
-    <ref>CP45999</ref>
+    <date>2026-12-31 18:17:35</date>
+    <ref>CP46758</ref>
     <currency>EUR</currency>
     <price>4450000</price>
     <price_freq>sale</price_freq>
@@ -34350,7 +34350,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - Celeste Marbella</location_detail>
     <location>
-      <latitude>36.4909</latitude>
+      <latitude>36.4904</latitude>
       <longitude>-4.96851</longitude>
     </location>
     <type>Semi Detached Villa</type>
@@ -34582,8 +34582,8 @@
   </property>
   <property>
     <id>656440</id>
-    <date>2026-12-27 12:49:52</date>
-    <ref>CP46307</ref>
+    <date>2026-12-31 18:47:02</date>
+    <ref>CP47066</ref>
     <currency>EUR</currency>
     <price>721000</price>
     <price_freq>sale</price_freq>
@@ -34592,7 +34592,7 @@
     <town>Casares</town>
     <location_detail>Casares del Sol - Casares Golf - Casares Golf</location_detail>
     <location>
-      <latitude>36.3960756</latitude>
+      <latitude>36.3965756</latitude>
       <longitude>-5.2280203</longitude>
     </location>
     <type>Penthouse</type>
@@ -34754,8 +34754,8 @@
   </property>
   <property>
     <id>657729</id>
-    <date>2026-12-27 12:49:55</date>
-    <ref>CP46308</ref>
+    <date>2026-12-31 18:51:49</date>
+    <ref>CP47067</ref>
     <currency>EUR</currency>
     <price>1650000</price>
     <price_freq>sale</price_freq>
@@ -34764,7 +34764,7 @@
     <town>Mijas Costa</town>
     <location_detail>Calahonda</location_detail>
     <location>
-      <latitude>36.4900151</latitude>
+      <latitude>36.4905151</latitude>
       <longitude>-4.7223672</longitude>
     </location>
     <type>Villa</type>
@@ -34988,8 +34988,8 @@
   </property>
   <property>
     <id>658303</id>
-    <date>2026-12-27 13:07:08</date>
-    <ref>CP46492</ref>
+    <date>2026-12-31 19:10:41</date>
+    <ref>CP47251</ref>
     <currency>EUR</currency>
     <price>2195000</price>
     <price_freq>sale</price_freq>
@@ -34997,7 +34997,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4644285</latitude>
+      <latitude>36.4649285</latitude>
       <longitude>-5.0433516</longitude>
     </location>
     <type>Villa</type>
@@ -35184,8 +35184,8 @@
   </property>
   <property>
     <id>658355</id>
-    <date>2026-12-27 13:07:06</date>
-    <ref>CP46491</ref>
+    <date>2026-12-31 19:10:27</date>
+    <ref>CP47250</ref>
     <currency>EUR</currency>
     <price>430000</price>
     <price_freq>sale</price_freq>
@@ -35193,7 +35193,7 @@
     <province>Malaga</province>
     <town>Fuengirola</town>
     <location>
-      <latitude>36.5756891</latitude>
+      <latitude>36.5751891</latitude>
       <longitude>-4.611414</longitude>
     </location>
     <type>Apartment</type>
@@ -35344,8 +35344,8 @@
   </property>
   <property>
     <id>658610</id>
-    <date>2026-12-27 13:07:02</date>
-    <ref>CP46490</ref>
+    <date>2026-12-31 19:10:14</date>
+    <ref>CP47249</ref>
     <currency>EUR</currency>
     <price>468000</price>
     <price_freq>sale</price_freq>
@@ -35353,7 +35353,7 @@
     <province>Malaga</province>
     <town>Casares</town>
     <location>
-      <latitude>36.3960756</latitude>
+      <latitude>36.3965756</latitude>
       <longitude>-5.2280203</longitude>
     </location>
     <type>Duplex</type>
@@ -35494,8 +35494,8 @@
   </property>
   <property>
     <id>659278</id>
-    <date>2026-12-27 12:32:10</date>
-    <ref>CP46125</ref>
+    <date>2026-12-31 18:30:01</date>
+    <ref>CP46884</ref>
     <currency>EUR</currency>
     <price>1395000</price>
     <price_freq>sale</price_freq>
@@ -35504,7 +35504,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5002813</latitude>
+      <latitude>36.5007813</latitude>
       <longitude>-4.9640048</longitude>
     </location>
     <type>Town House</type>
@@ -35725,8 +35725,8 @@
   </property>
   <property>
     <id>662543</id>
-    <date>2026-12-27 12:50:10</date>
-    <ref>CP46311</ref>
+    <date>2026-12-31 18:52:55</date>
+    <ref>CP47070</ref>
     <currency>EUR</currency>
     <price>799000</price>
     <price_freq>sale</price_freq>
@@ -35735,7 +35735,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - El Paraiso</location_detail>
     <location>
-      <latitude>36.4785945</latitude>
+      <latitude>36.4780945</latitude>
       <longitude>-5.0247882</longitude>
     </location>
     <type>Town House</type>
@@ -35893,8 +35893,8 @@
   </property>
   <property>
     <id>664065</id>
-    <date>2026-12-27 13:01:42</date>
-    <ref>CP46435</ref>
+    <date>2026-12-31 19:04:59</date>
+    <ref>CP47194</ref>
     <currency>EUR</currency>
     <price>845000</price>
     <price_freq>sale</price_freq>
@@ -35903,7 +35903,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - La Morelia de Marbella</location_detail>
     <location>
-      <latitude>36.52569</latitude>
+      <latitude>36.52519</latitude>
       <longitude>-4.9695</longitude>
     </location>
     <type>Apartment</type>
@@ -36059,8 +36059,8 @@
   </property>
   <property>
     <id>664516</id>
-    <date>2026-12-27 12:50:18</date>
-    <ref>CP46312</ref>
+    <date>2026-12-31 18:52:55</date>
+    <ref>CP47071</ref>
     <currency>EUR</currency>
     <price>795000</price>
     <price_freq>sale</price_freq>
@@ -36068,7 +36068,7 @@
     <province>Malaga</province>
     <town>Fuengirola</town>
     <location>
-      <latitude>36.574449</latitude>
+      <latitude>36.574949</latitude>
       <longitude>-4.5965855</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -36207,8 +36207,8 @@
   </property>
   <property>
     <id>665451</id>
-    <date>2026-12-27 12:26:38</date>
-    <ref>CP46066</ref>
+    <date>2026-12-31 18:24:02</date>
+    <ref>CP46825</ref>
     <currency>EUR</currency>
     <price>899000</price>
     <price_freq>sale</price_freq>
@@ -36217,7 +36217,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.515742</latitude>
+      <latitude>36.515242</latitude>
       <longitude>-4.9966754</longitude>
     </location>
     <type>Apartment</type>
@@ -36409,8 +36409,8 @@
   </property>
   <property>
     <id>665535</id>
-    <date>2026-12-27 12:28:03</date>
-    <ref>CP46081</ref>
+    <date>2026-12-31 18:25:28</date>
+    <ref>CP46840</ref>
     <currency>EUR</currency>
     <price>4990000</price>
     <price_freq>sale</price_freq>
@@ -36419,7 +36419,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5081116</latitude>
+      <latitude>36.5086116</latitude>
       <longitude>-4.9741773</longitude>
     </location>
     <type>Villa</type>
@@ -36631,8 +36631,8 @@
   </property>
   <property>
     <id>665784</id>
-    <date>2026-12-27 12:53:12</date>
-    <ref>CP46345</ref>
+    <date>2026-12-31 18:56:12</date>
+    <ref>CP47104</ref>
     <currency>EUR</currency>
     <price>421000</price>
     <price_freq>sale</price_freq>
@@ -36641,7 +36641,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Cancelada</location_detail>
     <location>
-      <latitude>36.45484</latitude>
+      <latitude>36.45434</latitude>
       <longitude>-5.05913</longitude>
     </location>
     <type>Apartment</type>
@@ -36795,8 +36795,8 @@
   </property>
   <property>
     <id>666706</id>
-    <date>2026-12-27 13:01:42</date>
-    <ref>CP46436</ref>
+    <date>2026-12-31 19:05:02</date>
+    <ref>CP47195</ref>
     <currency>EUR</currency>
     <price>1950000</price>
     <price_freq>sale</price_freq>
@@ -36804,7 +36804,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4719217</latitude>
+      <latitude>36.4714217</latitude>
       <longitude>-5.021917</longitude>
     </location>
     <type>Villa</type>
@@ -36974,8 +36974,8 @@
   </property>
   <property>
     <id>670142</id>
-    <date>2026-12-27 13:01:48</date>
-    <ref>CP46437</ref>
+    <date>2026-12-31 19:05:08</date>
+    <ref>CP47196</ref>
     <currency>EUR</currency>
     <price>730000</price>
     <price_freq>sale</price_freq>
@@ -36983,7 +36983,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4157618</latitude>
+      <latitude>36.4152618</latitude>
       <longitude>-5.195982</longitude>
     </location>
     <type>Town House</type>
@@ -37139,8 +37139,8 @@
   </property>
   <property>
     <id>672877</id>
-    <date>2026-12-27 12:50:25</date>
-    <ref>CP46314</ref>
+    <date>2026-12-31 18:53:02</date>
+    <ref>CP47073</ref>
     <currency>EUR</currency>
     <price>4580000</price>
     <price_freq>sale</price_freq>
@@ -37148,7 +37148,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4675843</latitude>
+      <latitude>36.4670843</latitude>
       <longitude>-5.0033437</longitude>
     </location>
     <type>Villa</type>
@@ -37376,8 +37376,8 @@
   </property>
   <property>
     <id>675723</id>
-    <date>2026-12-27 12:20:44</date>
-    <ref>CP46005</ref>
+    <date>2026-12-31 18:18:06</date>
+    <ref>CP46764</ref>
     <currency>EUR</currency>
     <price>530000</price>
     <price_freq>sale</price_freq>
@@ -37385,7 +37385,7 @@
     <province>Malaga</province>
     <town>Mijas Costa</town>
     <location>
-      <latitude>36.54231</latitude>
+      <latitude>36.54281</latitude>
       <longitude>-4.72717</longitude>
     </location>
     <type>Apartment</type>
@@ -37522,8 +37522,8 @@
   </property>
   <property>
     <id>675728</id>
-    <date>2026-12-27 12:22:12</date>
-    <ref>CP46019</ref>
+    <date>2026-12-31 18:19:27</date>
+    <ref>CP46778</ref>
     <currency>EUR</currency>
     <price>560000</price>
     <price_freq>sale</price_freq>
@@ -37531,7 +37531,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4660402</latitude>
+      <latitude>36.4665402</latitude>
       <longitude>-5.0775263</longitude>
     </location>
     <type>Apartment</type>
@@ -37642,8 +37642,8 @@
   </property>
   <property>
     <id>676039</id>
-    <date>2026-12-27 12:21:07</date>
-    <ref>CP46008</ref>
+    <date>2026-12-31 18:18:35</date>
+    <ref>CP46767</ref>
     <currency>EUR</currency>
     <price>1650000</price>
     <price_freq>sale</price_freq>
@@ -37652,7 +37652,7 @@
     <town>Mijas Costa</town>
     <location_detail>Calahonda</location_detail>
     <location>
-      <latitude>36.4940642</latitude>
+      <latitude>36.4945642</latitude>
       <longitude>-4.721787</longitude>
     </location>
     <type>Villa</type>
@@ -37875,8 +37875,8 @@
   </property>
   <property>
     <id>676053</id>
-    <date>2026-12-27 12:21:14</date>
-    <ref>CP46010</ref>
+    <date>2026-12-31 18:18:34</date>
+    <ref>CP46769</ref>
     <currency>EUR</currency>
     <price>1995000</price>
     <price_freq>sale</price_freq>
@@ -37885,7 +37885,7 @@
     <town>Marbella</town>
     <location_detail>Marbella</location_detail>
     <location>
-      <latitude>36.5046343</latitude>
+      <latitude>36.5041343</latitude>
       <longitude>-4.9733924</longitude>
     </location>
     <type>Villa</type>
@@ -38021,8 +38021,8 @@
   </property>
   <property>
     <id>676994</id>
-    <date>2026-12-27 12:51:53</date>
-    <ref>CP46330</ref>
+    <date>2026-12-31 18:54:48</date>
+    <ref>CP47089</ref>
     <currency>EUR</currency>
     <price>593900</price>
     <price_freq>sale</price_freq>
@@ -38031,7 +38031,7 @@
     <town>Mijas Costa</town>
     <location_detail>Cala de Mijas</location_detail>
     <location>
-      <latitude>36.5342612</latitude>
+      <latitude>36.5347612</latitude>
       <longitude>-4.7159972</longitude>
     </location>
     <type>Penthouse</type>
@@ -38200,8 +38200,8 @@
   </property>
   <property>
     <id>677181</id>
-    <date>2026-12-27 12:52:09</date>
-    <ref>CP46333</ref>
+    <date>2026-12-31 18:55:03</date>
+    <ref>CP47092</ref>
     <currency>EUR</currency>
     <price>990000</price>
     <price_freq>sale</price_freq>
@@ -38209,7 +38209,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.5023891</latitude>
+      <latitude>36.5028891</latitude>
       <longitude>-5.0082511</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -38363,8 +38363,8 @@
   </property>
   <property>
     <id>677345</id>
-    <date>2026-12-27 12:51:27</date>
-    <ref>CP46325</ref>
+    <date>2026-12-31 18:54:15</date>
+    <ref>CP47084</ref>
     <currency>EUR</currency>
     <price>575000</price>
     <price_freq>sale</price_freq>
@@ -38372,7 +38372,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4213018</latitude>
+      <latitude>36.4218018</latitude>
       <longitude>-5.1578425</longitude>
     </location>
     <type>Penthouse</type>
@@ -38511,8 +38511,8 @@
   </property>
   <property>
     <id>677443</id>
-    <date>2026-12-27 12:51:19</date>
-    <ref>CP46324</ref>
+    <date>2026-12-31 18:54:17</date>
+    <ref>CP47083</ref>
     <currency>EUR</currency>
     <price>1550000</price>
     <price_freq>sale</price_freq>
@@ -38520,7 +38520,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4127899</latitude>
+      <latitude>36.4122899</latitude>
       <longitude>-5.17338</longitude>
     </location>
     <type>Villa</type>
@@ -38657,8 +38657,8 @@
   </property>
   <property>
     <id>678237</id>
-    <date>2026-12-27 12:29:56</date>
-    <ref>CP46101</ref>
+    <date>2026-12-31 18:27:29</date>
+    <ref>CP46860</ref>
     <currency>EUR</currency>
     <price>899000</price>
     <price_freq>sale</price_freq>
@@ -38667,7 +38667,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.5117629</latitude>
+      <latitude>36.5112629</latitude>
       <longitude>-4.9948622</longitude>
     </location>
     <type>Penthouse</type>
@@ -38829,8 +38829,8 @@
   </property>
   <property>
     <id>678751</id>
-    <date>2026-12-27 12:51:13</date>
-    <ref>CP46323</ref>
+    <date>2026-12-31 18:53:59</date>
+    <ref>CP47082</ref>
     <currency>EUR</currency>
     <price>1200000</price>
     <price_freq>sale</price_freq>
@@ -38839,7 +38839,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este - Rio Real</location_detail>
     <location>
-      <latitude>36.5177312</latitude>
+      <latitude>36.5172312</latitude>
       <longitude>-4.8456671</longitude>
     </location>
     <type>Apartment</type>
@@ -38981,8 +38981,8 @@
   </property>
   <property>
     <id>678765</id>
-    <date>2026-12-27 12:51:13</date>
-    <ref>CP46322</ref>
+    <date>2026-12-31 18:53:59</date>
+    <ref>CP47081</ref>
     <currency>EUR</currency>
     <price>3465000</price>
     <price_freq>sale</price_freq>
@@ -38991,7 +38991,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este - Rio Real</location_detail>
     <location>
-      <latitude>36.5177312</latitude>
+      <latitude>36.5172312</latitude>
       <longitude>-4.8456671</longitude>
     </location>
     <type>Penthouse</type>
@@ -39138,8 +39138,8 @@
   </property>
   <property>
     <id>679075</id>
-    <date>2026-12-27 12:52:32</date>
-    <ref>CP46337</ref>
+    <date>2026-12-31 18:55:28</date>
+    <ref>CP47096</ref>
     <currency>EUR</currency>
     <price>2995000</price>
     <price_freq>sale</price_freq>
@@ -39148,7 +39148,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.52556</latitude>
+      <latitude>36.52506</latitude>
       <longitude>-5.00046</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -39326,8 +39326,8 @@
   </property>
   <property>
     <id>679304</id>
-    <date>2026-12-27 12:51:41</date>
-    <ref>CP46328</ref>
+    <date>2026-12-31 18:54:32</date>
+    <ref>CP47087</ref>
     <currency>EUR</currency>
     <price>4290000</price>
     <price_freq>sale</price_freq>
@@ -39336,7 +39336,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5135988</latitude>
+      <latitude>36.5130988</latitude>
       <longitude>-4.9687159</longitude>
     </location>
     <type>Villa</type>
@@ -39549,8 +39549,8 @@
   </property>
   <property>
     <id>681676</id>
-    <date>2026-12-27 12:10:25</date>
-    <ref>CP45902</ref>
+    <date>2026-12-31 18:08:07</date>
+    <ref>CP46661</ref>
     <currency>EUR</currency>
     <price>1204970</price>
     <price_freq>sale</price_freq>
@@ -39558,7 +39558,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4622167</latitude>
+      <latitude>36.4627167</latitude>
       <longitude>-5.0044444</longitude>
     </location>
     <type>Town House</type>
@@ -39714,8 +39714,8 @@
   </property>
   <property>
     <id>682227</id>
-    <date>2026-12-27 12:48:45</date>
-    <ref>CP46296</ref>
+    <date>2026-12-31 18:45:56</date>
+    <ref>CP47055</ref>
     <currency>EUR</currency>
     <price>695000</price>
     <price_freq>sale</price_freq>
@@ -39867,8 +39867,8 @@
   </property>
   <property>
     <id>682972</id>
-    <date>2026-12-27 12:10:41</date>
-    <ref>CP45905</ref>
+    <date>2026-12-31 18:08:28</date>
+    <ref>CP46664</ref>
     <currency>EUR</currency>
     <price>595000</price>
     <price_freq>sale</price_freq>
@@ -39877,7 +39877,7 @@
     <town>Mijas Costa</town>
     <location_detail>La Cala Golf Resort</location_detail>
     <location>
-      <latitude>36.54257</latitude>
+      <latitude>36.54207</latitude>
       <longitude>-4.72133</longitude>
     </location>
     <type>Semi Detached Villa</type>
@@ -40038,8 +40038,8 @@
   </property>
   <property>
     <id>683844</id>
-    <date>2026-12-27 12:48:55</date>
-    <ref>CP46297</ref>
+    <date>2026-12-31 18:46:01</date>
+    <ref>CP47056</ref>
     <currency>EUR</currency>
     <price>1699000</price>
     <price_freq>sale</price_freq>
@@ -40047,7 +40047,7 @@
     <province>Malaga</province>
     <town>Mijas</town>
     <location>
-      <latitude>36.5813299</latitude>
+      <latitude>36.5818299</latitude>
       <longitude>-4.6337</longitude>
     </location>
     <type>Villa</type>
@@ -40184,8 +40184,8 @@
   </property>
   <property>
     <id>684415</id>
-    <date>2026-12-27 12:48:40</date>
-    <ref>CP46294</ref>
+    <date>2026-12-31 18:45:40</date>
+    <ref>CP47053</ref>
     <currency>EUR</currency>
     <price>889000</price>
     <price_freq>sale</price_freq>
@@ -40193,7 +40193,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4826785</latitude>
+      <latitude>36.4821785</latitude>
       <longitude>-5.0180987</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -40327,8 +40327,8 @@
   </property>
   <property>
     <id>689360</id>
-    <date>2026-12-27 12:26:31</date>
-    <ref>CP46065</ref>
+    <date>2026-12-31 18:23:58</date>
+    <ref>CP46824</ref>
     <currency>EUR</currency>
     <price>1195000</price>
     <price_freq>sale</price_freq>
@@ -40336,7 +40336,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4813273</latitude>
+      <latitude>36.4818273</latitude>
       <longitude>-4.9990925</longitude>
     </location>
     <type>Semi Detached House</type>
@@ -40526,8 +40526,8 @@
   </property>
   <property>
     <id>692972</id>
-    <date>2026-12-27 12:38:45</date>
-    <ref>CP46192</ref>
+    <date>2026-12-31 18:36:26</date>
+    <ref>CP46951</ref>
     <currency>EUR</currency>
     <price>535000</price>
     <price_freq>sale</price_freq>
@@ -40536,7 +40536,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4990802</latitude>
+      <latitude>36.4995802</latitude>
       <longitude>-4.9628938</longitude>
     </location>
     <type>Duplex</type>
@@ -40687,8 +40687,8 @@
   </property>
   <property>
     <id>693029</id>
-    <date>2026-12-27 12:38:45</date>
-    <ref>CP46193</ref>
+    <date>2026-12-31 18:36:28</date>
+    <ref>CP46952</ref>
     <currency>EUR</currency>
     <price>549000</price>
     <price_freq>sale</price_freq>
@@ -40697,7 +40697,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.5105631</latitude>
+      <latitude>36.5100631</latitude>
       <longitude>-4.9949952</longitude>
     </location>
     <type>Apartment</type>
@@ -40851,8 +40851,8 @@
   </property>
   <property>
     <id>693566</id>
-    <date>2026-12-27 12:38:46</date>
-    <ref>CP46194</ref>
+    <date>2026-12-31 18:36:30</date>
+    <ref>CP46953</ref>
     <currency>EUR</currency>
     <price>639000</price>
     <price_freq>sale</price_freq>
@@ -40861,7 +40861,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.51169</latitude>
+      <latitude>36.51119</latitude>
       <longitude>-4.96864</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -40978,8 +40978,8 @@
   </property>
   <property>
     <id>693972</id>
-    <date>2026-12-27 12:48:14</date>
-    <ref>CP46290</ref>
+    <date>2026-12-31 18:45:16</date>
+    <ref>CP47049</ref>
     <currency>EUR</currency>
     <price>1320000</price>
     <price_freq>sale</price_freq>
@@ -40987,7 +40987,7 @@
     <province>Cadiz</province>
     <town>Sotogrande</town>
     <location>
-      <latitude>36.2929</latitude>
+      <latitude>36.2924</latitude>
       <longitude>-5.31205</longitude>
     </location>
     <type>Villa</type>
@@ -41146,8 +41146,8 @@
   </property>
   <property>
     <id>695831</id>
-    <date>2026-12-27 12:31:01</date>
-    <ref>CP46111</ref>
+    <date>2026-12-31 18:28:32</date>
+    <ref>CP46870</ref>
     <currency>EUR</currency>
     <price>2195000</price>
     <price_freq>sale</price_freq>
@@ -41156,7 +41156,7 @@
     <town>Mijas Costa</town>
     <location_detail>La Cala Golf Resort</location_detail>
     <location>
-      <latitude>36.54057</latitude>
+      <latitude>36.54007</latitude>
       <longitude>-4.72552</longitude>
     </location>
     <type>Villa</type>
@@ -41388,8 +41388,8 @@
   </property>
   <property>
     <id>695883</id>
-    <date>2026-12-27 12:30:24</date>
-    <ref>CP46105</ref>
+    <date>2026-12-31 18:28:00</date>
+    <ref>CP46864</ref>
     <currency>EUR</currency>
     <price>799000</price>
     <price_freq>sale</price_freq>
@@ -41398,7 +41398,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.5181296</latitude>
+      <latitude>36.5186296</latitude>
       <longitude>-4.9963033</longitude>
     </location>
     <type>Duplex</type>
@@ -41616,8 +41616,8 @@
   </property>
   <property>
     <id>696832</id>
-    <date>2026-12-27 12:30:14</date>
-    <ref>CP46103</ref>
+    <date>2026-12-31 18:27:53</date>
+    <ref>CP46862</ref>
     <currency>EUR</currency>
     <price>561000</price>
     <price_freq>sale</price_freq>
@@ -41626,7 +41626,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - La Resina Golf</location_detail>
     <location>
-      <latitude>36.4708304</latitude>
+      <latitude>36.4703304</latitude>
       <longitude>-5.0687041</longitude>
     </location>
     <type>Apartment</type>
@@ -41761,8 +41761,8 @@
   </property>
   <property>
     <id>699010</id>
-    <date>2026-12-27 12:30:19</date>
-    <ref>CP46104</ref>
+    <date>2026-12-31 18:27:57</date>
+    <ref>CP46863</ref>
     <currency>EUR</currency>
     <price>590000</price>
     <price_freq>sale</price_freq>
@@ -41770,7 +41770,7 @@
     <province>Malaga</province>
     <town>Manilva</town>
     <location>
-      <latitude>36.3610103</latitude>
+      <latitude>36.3615103</latitude>
       <longitude>-5.2518051</longitude>
     </location>
     <type>Apartment</type>
@@ -41894,8 +41894,8 @@
   </property>
   <property>
     <id>699275</id>
-    <date>2026-12-27 12:32:56</date>
-    <ref>CP46132</ref>
+    <date>2026-12-31 18:30:36</date>
+    <ref>CP46891</ref>
     <currency>EUR</currency>
     <price>412500</price>
     <price_freq>sale</price_freq>
@@ -41903,7 +41903,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.39308</latitude>
+      <latitude>36.39358</latitude>
       <longitude>-5.20417</longitude>
     </location>
     <type>Apartment</type>
@@ -42033,8 +42033,8 @@
   </property>
   <property>
     <id>699315</id>
-    <date>2026-12-27 12:32:59</date>
-    <ref>CP46133</ref>
+    <date>2026-12-31 18:30:53</date>
+    <ref>CP46892</ref>
     <currency>EUR</currency>
     <price>747000</price>
     <price_freq>sale</price_freq>
@@ -42043,7 +42043,7 @@
     <town>Fuengirola</town>
     <location_detail>El Higueron</location_detail>
     <location>
-      <latitude>36.5732515</latitude>
+      <latitude>36.5737515</latitude>
       <longitude>-4.5960085</longitude>
     </location>
     <type>Duplex</type>
@@ -42175,8 +42175,8 @@
   </property>
   <property>
     <id>702932</id>
-    <date>2026-12-27 12:28:47</date>
-    <ref>CP46088</ref>
+    <date>2026-12-31 18:26:22</date>
+    <ref>CP46847</ref>
     <currency>EUR</currency>
     <price>3950000</price>
     <price_freq>sale</price_freq>
@@ -42184,7 +42184,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.4941713</latitude>
+      <latitude>36.4946713</latitude>
       <longitude>-5.0234767</longitude>
     </location>
     <type>Villa</type>
@@ -42398,8 +42398,8 @@
   </property>
   <property>
     <id>703909</id>
-    <date>2026-12-27 12:26:26</date>
-    <ref>CP46063</ref>
+    <date>2026-12-31 18:23:54</date>
+    <ref>CP46822</ref>
     <currency>EUR</currency>
     <price>418000</price>
     <price_freq>sale</price_freq>
@@ -42407,7 +42407,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.46512</latitude>
+      <latitude>36.46562</latitude>
       <longitude>-5.04552</longitude>
     </location>
     <type>Apartment</type>
@@ -42559,8 +42559,8 @@
   </property>
   <property>
     <id>703948</id>
-    <date>2026-12-27 12:26:29</date>
-    <ref>CP46064</ref>
+    <date>2026-12-31 18:23:57</date>
+    <ref>CP46823</ref>
     <currency>EUR</currency>
     <price>565000</price>
     <price_freq>sale</price_freq>
@@ -42568,7 +42568,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4157618</latitude>
+      <latitude>36.4152618</latitude>
       <longitude>-5.195982</longitude>
     </location>
     <type>Apartment</type>
@@ -42715,8 +42715,8 @@
   </property>
   <property>
     <id>704703</id>
-    <date>2026-12-27 12:26:58</date>
-    <ref>CP46069</ref>
+    <date>2026-12-31 18:24:27</date>
+    <ref>CP46828</ref>
     <currency>EUR</currency>
     <price>3995000</price>
     <price_freq>sale</price_freq>
@@ -42725,7 +42725,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5068504</latitude>
+      <latitude>36.5063504</latitude>
       <longitude>-4.9647143</longitude>
     </location>
     <type>Villa</type>
@@ -42951,8 +42951,8 @@
   </property>
   <property>
     <id>704970</id>
-    <date>2026-12-27 12:10:13</date>
-    <ref>CP45900</ref>
+    <date>2026-12-31 18:08:01</date>
+    <ref>CP46659</ref>
     <currency>EUR</currency>
     <price>690000</price>
     <price_freq>sale</price_freq>
@@ -42960,7 +42960,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.5251932</latitude>
+      <latitude>36.5256932</latitude>
       <longitude>-5.0456026</longitude>
     </location>
     <type>Apartment</type>
@@ -43078,8 +43078,8 @@
   </property>
   <property>
     <id>705211</id>
-    <date>2026-12-27 12:44:50</date>
-    <ref>CP46253</ref>
+    <date>2026-12-31 18:41:59</date>
+    <ref>CP47012</ref>
     <currency>EUR</currency>
     <price>410000</price>
     <price_freq>sale</price_freq>
@@ -43087,7 +43087,7 @@
     <province>Cadiz</province>
     <town>Cadiz</town>
     <location>
-      <latitude>36.20893</latitude>
+      <latitude>36.20843</latitude>
       <longitude>-5.32825</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -43220,8 +43220,8 @@
   </property>
   <property>
     <id>705414</id>
-    <date>2026-12-27 12:44:43</date>
-    <ref>CP46252</ref>
+    <date>2026-12-31 18:41:49</date>
+    <ref>CP47011</ref>
     <currency>EUR</currency>
     <price>1520000</price>
     <price_freq>sale</price_freq>
@@ -43229,7 +43229,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.42483</latitude>
+      <latitude>36.42433</latitude>
       <longitude>-5.20084</longitude>
     </location>
     <type>Villa</type>
@@ -43373,8 +43373,8 @@
   </property>
   <property>
     <id>705428</id>
-    <date>2026-12-27 12:44:58</date>
-    <ref>CP46254</ref>
+    <date>2026-12-31 18:42:06</date>
+    <ref>CP47013</ref>
     <currency>EUR</currency>
     <price>464000</price>
     <price_freq>sale</price_freq>
@@ -43382,7 +43382,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.42684</latitude>
+      <latitude>36.42634</latitude>
       <longitude>-5.16171</longitude>
     </location>
     <type>Apartment</type>
@@ -43521,8 +43521,8 @@
   </property>
   <property>
     <id>706678</id>
-    <date>2026-12-27 12:44:40</date>
-    <ref>CP46251</ref>
+    <date>2026-12-31 18:41:45</date>
+    <ref>CP47010</ref>
     <currency>EUR</currency>
     <price>2695000</price>
     <price_freq>sale</price_freq>
@@ -43530,7 +43530,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4480183</latitude>
+      <latitude>36.4485183</latitude>
       <longitude>-5.096218</longitude>
     </location>
     <type>Penthouse</type>
@@ -43758,8 +43758,8 @@
   </property>
   <property>
     <id>708587</id>
-    <date>2026-12-27 12:43:06</date>
-    <ref>CP46236</ref>
+    <date>2026-12-31 18:40:25</date>
+    <ref>CP46995</ref>
     <currency>EUR</currency>
     <price>2395000</price>
     <price_freq>sale</price_freq>
@@ -43767,7 +43767,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.43785</latitude>
+      <latitude>36.43735</latitude>
       <longitude>-5.11291</longitude>
     </location>
     <type>Apartment</type>
@@ -43902,8 +43902,8 @@
   </property>
   <property>
     <id>708620</id>
-    <date>2026-12-27 12:42:38</date>
-    <ref>CP46234</ref>
+    <date>2026-12-31 18:40:14</date>
+    <ref>CP46993</ref>
     <currency>EUR</currency>
     <price>1995000</price>
     <price_freq>sale</price_freq>
@@ -43911,7 +43911,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.44268</latitude>
+      <latitude>36.44218</latitude>
       <longitude>-5.09636</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -44088,8 +44088,8 @@
   </property>
   <property>
     <id>710001</id>
-    <date>2026-12-27 12:30:47</date>
-    <ref>CP46109</ref>
+    <date>2026-12-31 18:28:28</date>
+    <ref>CP46868</ref>
     <currency>EUR</currency>
     <price>500000</price>
     <price_freq>sale</price_freq>
@@ -44098,7 +44098,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4930624</latitude>
+      <latitude>36.4935624</latitude>
       <longitude>-4.9798093</longitude>
     </location>
     <type>Apartment</type>
@@ -44234,8 +44234,8 @@
   </property>
   <property>
     <id>710086</id>
-    <date>2026-12-27 12:30:38</date>
-    <ref>CP46108</ref>
+    <date>2026-12-31 18:28:22</date>
+    <ref>CP46867</ref>
     <currency>EUR</currency>
     <price>520000</price>
     <price_freq>sale</price_freq>
@@ -44244,7 +44244,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4935169</latitude>
+      <latitude>36.4930169</latitude>
       <longitude>-4.9623704</longitude>
     </location>
     <type>Apartment</type>
@@ -44377,8 +44377,8 @@
   </property>
   <property>
     <id>710261</id>
-    <date>2026-12-27 12:31:02</date>
-    <ref>CP46112</ref>
+    <date>2026-12-31 18:28:34</date>
+    <ref>CP46871</ref>
     <currency>EUR</currency>
     <price>530000</price>
     <price_freq>sale</price_freq>
@@ -44387,7 +44387,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4990802</latitude>
+      <latitude>36.4995802</latitude>
       <longitude>-4.9628938</longitude>
     </location>
     <type>Penthouse</type>
@@ -44526,8 +44526,8 @@
   </property>
   <property>
     <id>710279</id>
-    <date>2026-12-27 12:30:26</date>
-    <ref>CP46106</ref>
+    <date>2026-12-31 18:28:01</date>
+    <ref>CP46865</ref>
     <currency>EUR</currency>
     <price>540000</price>
     <price_freq>sale</price_freq>
@@ -44536,7 +44536,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4990802</latitude>
+      <latitude>36.4995802</latitude>
       <longitude>-4.9628938</longitude>
     </location>
     <type>Apartment</type>
@@ -44699,8 +44699,8 @@
   </property>
   <property>
     <id>712210</id>
-    <date>2026-12-27 12:25:58</date>
-    <ref>CP46059</ref>
+    <date>2026-12-31 18:23:28</date>
+    <ref>CP46818</ref>
     <currency>EUR</currency>
     <price>1795000</price>
     <price_freq>sale</price_freq>
@@ -44708,7 +44708,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4813529</latitude>
+      <latitude>36.4818529</latitude>
       <longitude>-4.9871788</longitude>
     </location>
     <type>Penthouse</type>
@@ -44885,8 +44885,8 @@
   </property>
   <property>
     <id>712298</id>
-    <date>2026-12-27 12:44:16</date>
-    <ref>CP46247</ref>
+    <date>2026-12-31 18:41:24</date>
+    <ref>CP47006</ref>
     <currency>EUR</currency>
     <price>565000</price>
     <price_freq>sale</price_freq>
@@ -45025,8 +45025,8 @@
   </property>
   <property>
     <id>712380</id>
-    <date>2026-12-27 12:42:37</date>
-    <ref>CP46231</ref>
+    <date>2026-12-31 18:39:57</date>
+    <ref>CP46990</ref>
     <currency>EUR</currency>
     <price>569000</price>
     <price_freq>sale</price_freq>
@@ -45035,7 +45035,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4981959</latitude>
+      <latitude>36.4986959</latitude>
       <longitude>-4.9629162</longitude>
     </location>
     <type>Apartment</type>
@@ -45172,8 +45172,8 @@
   </property>
   <property>
     <id>712504</id>
-    <date>2026-12-27 12:42:03</date>
-    <ref>CP46225</ref>
+    <date>2026-12-31 18:39:25</date>
+    <ref>CP46984</ref>
     <currency>EUR</currency>
     <price>570000</price>
     <price_freq>sale</price_freq>
@@ -45182,7 +45182,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5022873</latitude>
+      <latitude>36.5027873</latitude>
       <longitude>-4.9519688</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -45331,8 +45331,8 @@
   </property>
   <property>
     <id>712523</id>
-    <date>2026-12-27 12:42:41</date>
-    <ref>CP46233</ref>
+    <date>2026-12-31 18:40:12</date>
+    <ref>CP46992</ref>
     <currency>EUR</currency>
     <price>570000</price>
     <price_freq>sale</price_freq>
@@ -45481,8 +45481,8 @@
   </property>
   <property>
     <id>712539</id>
-    <date>2026-12-27 12:44:05</date>
-    <ref>CP46245</ref>
+    <date>2026-12-31 18:41:13</date>
+    <ref>CP47004</ref>
     <currency>EUR</currency>
     <price>4750000</price>
     <price_freq>sale</price_freq>
@@ -45491,7 +45491,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Casasola</location_detail>
     <location>
-      <latitude>36.4618618</latitude>
+      <latitude>36.4613618</latitude>
       <longitude>-5.0061572</longitude>
     </location>
     <type>Villa</type>
@@ -45645,8 +45645,8 @@
   </property>
   <property>
     <id>712578</id>
-    <date>2026-12-27 12:42:07</date>
-    <ref>CP46228</ref>
+    <date>2026-12-31 18:39:45</date>
+    <ref>CP46987</ref>
     <currency>EUR</currency>
     <price>595000</price>
     <price_freq>sale</price_freq>
@@ -45767,8 +45767,8 @@
   </property>
   <property>
     <id>712763</id>
-    <date>2026-12-27 12:42:04</date>
-    <ref>CP46226</ref>
+    <date>2026-12-31 18:39:30</date>
+    <ref>CP46985</ref>
     <currency>EUR</currency>
     <price>599000</price>
     <price_freq>sale</price_freq>
@@ -45932,8 +45932,8 @@
   </property>
   <property>
     <id>712812</id>
-    <date>2026-12-27 12:42:09</date>
-    <ref>CP46229</ref>
+    <date>2026-12-31 18:39:49</date>
+    <ref>CP46988</ref>
     <currency>EUR</currency>
     <price>599000</price>
     <price_freq>sale</price_freq>
@@ -45942,7 +45942,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4973024</latitude>
+      <latitude>36.4978024</latitude>
       <longitude>-4.9645644</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -46072,8 +46072,8 @@
   </property>
   <property>
     <id>721003</id>
-    <date>2026-12-27 12:54:59</date>
-    <ref>CP46365</ref>
+    <date>2026-12-31 18:58:10</date>
+    <ref>CP47124</ref>
     <currency>EUR</currency>
     <price>1495000</price>
     <price_freq>sale</price_freq>
@@ -46245,8 +46245,8 @@
   </property>
   <property>
     <id>721041</id>
-    <date>2026-12-27 12:35:31</date>
-    <ref>CP46159</ref>
+    <date>2026-12-31 18:33:19</date>
+    <ref>CP46918</ref>
     <currency>EUR</currency>
     <price>1895000</price>
     <price_freq>sale</price_freq>
@@ -46437,8 +46437,8 @@
   </property>
   <property>
     <id>721085</id>
-    <date>2026-12-27 12:54:54</date>
-    <ref>CP46364</ref>
+    <date>2026-12-31 18:58:13</date>
+    <ref>CP47123</ref>
     <currency>EUR</currency>
     <price>1349000</price>
     <price_freq>sale</price_freq>
@@ -46447,7 +46447,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - Aldea Blanca</location_detail>
     <location>
-      <latitude>36.4990802</latitude>
+      <latitude>36.4995802</latitude>
       <longitude>-4.9628938</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -46764,8 +46764,8 @@
   </property>
   <property>
     <id>726979</id>
-    <date>2026-12-27 12:42:35</date>
-    <ref>CP46232</ref>
+    <date>2026-12-31 18:40:06</date>
+    <ref>CP46991</ref>
     <currency>EUR</currency>
     <price>2695000</price>
     <price_freq>sale</price_freq>
@@ -46774,7 +46774,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile</location_detail>
     <location>
-      <latitude>36.5175109</latitude>
+      <latitude>36.5170109</latitude>
       <longitude>-4.9109278</longitude>
     </location>
     <type>Penthouse</type>
@@ -46926,8 +46926,8 @@
   </property>
   <property>
     <id>727484</id>
-    <date>2026-12-27 12:43:34</date>
-    <ref>CP46241</ref>
+    <date>2026-12-31 18:40:50</date>
+    <ref>CP47000</ref>
     <currency>EUR</currency>
     <price>4995000</price>
     <price_freq>sale</price_freq>
@@ -46935,7 +46935,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.503036</latitude>
+      <latitude>36.503536</latitude>
       <longitude>-5.0007875</longitude>
     </location>
     <type>Villa</type>
@@ -47161,8 +47161,8 @@
   </property>
   <property>
     <id>727501</id>
-    <date>2026-12-27 12:41:35</date>
-    <ref>CP46224</ref>
+    <date>2026-12-31 18:39:22</date>
+    <ref>CP46983</ref>
     <currency>EUR</currency>
     <price>3495000</price>
     <price_freq>sale</price_freq>
@@ -47171,7 +47171,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5258061</latitude>
+      <latitude>36.5253061</latitude>
       <longitude>-4.9717775</longitude>
     </location>
     <type>Villa</type>
@@ -47392,8 +47392,8 @@
   </property>
   <property>
     <id>727643</id>
-    <date>2026-12-27 12:42:35</date>
-    <ref>CP46230</ref>
+    <date>2026-12-31 18:39:52</date>
+    <ref>CP46989</ref>
     <currency>EUR</currency>
     <price>2495000</price>
     <price_freq>sale</price_freq>
@@ -47402,7 +47402,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5151896</latitude>
+      <latitude>36.5156896</latitude>
       <longitude>-4.9317817</longitude>
     </location>
     <type>Penthouse</type>
@@ -47597,8 +47597,8 @@
   </property>
   <property>
     <id>730872</id>
-    <date>2026-12-27 12:41:32</date>
-    <ref>CP46221</ref>
+    <date>2026-12-31 18:39:04</date>
+    <ref>CP46980</ref>
     <currency>EUR</currency>
     <price>527500</price>
     <price_freq>sale</price_freq>
@@ -47606,7 +47606,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4749048</latitude>
+      <latitude>36.4744048</latitude>
       <longitude>-4.9873211</longitude>
     </location>
     <type>Apartment</type>
@@ -47781,8 +47781,8 @@
   </property>
   <property>
     <id>730877</id>
-    <date>2026-12-27 12:41:37</date>
-    <ref>CP46223</ref>
+    <date>2026-12-31 18:39:18</date>
+    <ref>CP46982</ref>
     <currency>EUR</currency>
     <price>954650</price>
     <price_freq>sale</price_freq>
@@ -47790,7 +47790,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.47589</latitude>
+      <latitude>36.47539</latitude>
       <longitude>-4.98762</longitude>
     </location>
     <type>Apartment</type>
@@ -47967,8 +47967,8 @@
   </property>
   <property>
     <id>731234</id>
-    <date>2026-12-27 12:43:40</date>
-    <ref>CP46240</ref>
+    <date>2026-12-31 18:40:44</date>
+    <ref>CP46999</ref>
     <currency>EUR</currency>
     <price>3500000</price>
     <price_freq>sale</price_freq>
@@ -47977,7 +47977,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile</location_detail>
     <location>
-      <latitude>36.5006915</latitude>
+      <latitude>36.5001915</latitude>
       <longitude>-4.9288887</longitude>
     </location>
     <type>Apartment</type>
@@ -48159,8 +48159,8 @@
   </property>
   <property>
     <id>731372</id>
-    <date>2026-12-27 12:43:17</date>
-    <ref>CP46239</ref>
+    <date>2026-12-31 18:40:42</date>
+    <ref>CP46998</ref>
     <currency>EUR</currency>
     <price>3995000</price>
     <price_freq>sale</price_freq>
@@ -48169,7 +48169,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile - Sierra Blanca</location_detail>
     <location>
-      <latitude>36.5298983</latitude>
+      <latitude>36.5293983</latitude>
       <longitude>-4.9164411</longitude>
     </location>
     <type>Villa</type>
@@ -48367,8 +48367,8 @@
   </property>
   <property>
     <id>731625</id>
-    <date>2026-12-27 12:41:06</date>
-    <ref>CP46219</ref>
+    <date>2026-12-31 18:38:55</date>
+    <ref>CP46978</ref>
     <currency>EUR</currency>
     <price>1350000</price>
     <price_freq>sale</price_freq>
@@ -48376,7 +48376,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.5161143</latitude>
+      <latitude>36.5166143</latitude>
       <longitude>-5.0425516</longitude>
     </location>
     <type>Villa</type>
@@ -48529,8 +48529,8 @@
   </property>
   <property>
     <id>731712</id>
-    <date>2026-12-27 12:41:04</date>
-    <ref>CP46218</ref>
+    <date>2026-12-31 18:38:52</date>
+    <ref>CP46977</ref>
     <currency>EUR</currency>
     <price>549000</price>
     <price_freq>sale</price_freq>
@@ -48665,8 +48665,8 @@
   </property>
   <property>
     <id>731887</id>
-    <date>2026-12-27 12:41:03</date>
-    <ref>CP46217</ref>
+    <date>2026-12-31 18:38:45</date>
+    <ref>CP46976</ref>
     <currency>EUR</currency>
     <price>540000</price>
     <price_freq>sale</price_freq>
@@ -48675,7 +48675,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este - Los Altos de los Monteros</location_detail>
     <location>
-      <latitude>36.5251595</latitude>
+      <latitude>36.5256595</latitude>
       <longitude>-4.8441064</longitude>
     </location>
     <type>Apartment</type>
@@ -48840,8 +48840,8 @@
   </property>
   <property>
     <id>731909</id>
-    <date>2026-12-27 12:41:00</date>
-    <ref>CP46216</ref>
+    <date>2026-12-31 18:38:32</date>
+    <ref>CP46975</ref>
     <currency>EUR</currency>
     <price>590000</price>
     <price_freq>sale</price_freq>
@@ -48850,7 +48850,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este - Los Altos de los Monteros</location_detail>
     <location>
-      <latitude>36.5240136</latitude>
+      <latitude>36.5245136</latitude>
       <longitude>-4.8415804</longitude>
     </location>
     <type>Penthouse</type>
@@ -49031,8 +49031,8 @@
   </property>
   <property>
     <id>731962</id>
-    <date>2026-12-27 12:40:54</date>
-    <ref>CP46215</ref>
+    <date>2026-12-31 18:38:29</date>
+    <ref>CP46974</ref>
     <currency>EUR</currency>
     <price>997500</price>
     <price_freq>sale</price_freq>
@@ -49040,7 +49040,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4297103</latitude>
+      <latitude>36.4292103</latitude>
       <longitude>-5.1560795</longitude>
     </location>
     <type>Penthouse</type>
@@ -49207,8 +49207,8 @@
   </property>
   <property>
     <id>731995</id>
-    <date>2026-12-27 12:40:41</date>
-    <ref>CP46214</ref>
+    <date>2026-12-31 18:38:28</date>
+    <ref>CP46973</ref>
     <currency>EUR</currency>
     <price>890000</price>
     <price_freq>sale</price_freq>
@@ -49217,7 +49217,7 @@
     <town>San Pedro de Alcantara</town>
     <location_detail>Guadalmina Alta</location_detail>
     <location>
-      <latitude>36.4772091</latitude>
+      <latitude>36.4777091</latitude>
       <longitude>-4.9987039</longitude>
     </location>
     <type>Duplex</type>
@@ -49386,8 +49386,8 @@
   </property>
   <property>
     <id>732019</id>
-    <date>2026-12-27 12:40:37</date>
-    <ref>CP46213</ref>
+    <date>2026-12-31 18:38:22</date>
+    <ref>CP46972</ref>
     <currency>EUR</currency>
     <price>990000</price>
     <price_freq>sale</price_freq>
@@ -49395,7 +49395,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4735167</latitude>
+      <latitude>36.4730167</latitude>
       <longitude>-4.9919457</longitude>
     </location>
     <type>Penthouse</type>
@@ -49521,8 +49521,8 @@
   </property>
   <property>
     <id>732058</id>
-    <date>2026-12-27 12:40:32</date>
-    <ref>CP46212</ref>
+    <date>2026-12-31 18:38:19</date>
+    <ref>CP46971</ref>
     <currency>EUR</currency>
     <price>950000</price>
     <price_freq>sale</price_freq>
@@ -49530,7 +49530,7 @@
     <province>Malaga</province>
     <town>Marbella</town>
     <location>
-      <latitude>36.5129481</latitude>
+      <latitude>36.5124481</latitude>
       <longitude>-4.827964</longitude>
     </location>
     <type>Penthouse</type>
@@ -49672,8 +49672,8 @@
   </property>
   <property>
     <id>732383</id>
-    <date>2026-12-27 12:40:25</date>
-    <ref>CP46210</ref>
+    <date>2026-12-31 18:38:03</date>
+    <ref>CP46969</ref>
     <currency>EUR</currency>
     <price>1245000</price>
     <price_freq>sale</price_freq>
@@ -49682,7 +49682,7 @@
     <town>Marbella</town>
     <location_detail>Marbella - Puerto Banus</location_detail>
     <location>
-      <latitude>36.4841403</latitude>
+      <latitude>36.4846403</latitude>
       <longitude>-4.9546377</longitude>
     </location>
     <type>Apartment</type>
@@ -50121,8 +50121,8 @@
   </property>
   <property>
     <id>732538</id>
-    <date>2026-12-27 12:40:08</date>
-    <ref>CP46208</ref>
+    <date>2026-12-31 18:37:52</date>
+    <ref>CP46967</ref>
     <currency>EUR</currency>
     <price>4950000</price>
     <price_freq>sale</price_freq>
@@ -50131,7 +50131,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile</location_detail>
     <location>
-      <latitude>36.5287143</latitude>
+      <latitude>36.5282143</latitude>
       <longitude>-4.9034963</longitude>
     </location>
     <type>Villa</type>
@@ -50311,8 +50311,8 @@
   </property>
   <property>
     <id>732753</id>
-    <date>2026-12-27 12:39:46</date>
-    <ref>CP46204</ref>
+    <date>2026-12-31 18:37:25</date>
+    <ref>CP46963</ref>
     <currency>EUR</currency>
     <price>590000</price>
     <price_freq>sale</price_freq>
@@ -50320,7 +50320,7 @@
     <province>Malaga</province>
     <town>Istan</town>
     <location>
-      <latitude>36.5483977</latitude>
+      <latitude>36.5488977</latitude>
       <longitude>-4.9481426</longitude>
     </location>
     <type>Town House</type>
@@ -50626,8 +50626,8 @@
   </property>
   <property>
     <id>733186</id>
-    <date>2026-12-27 12:39:16</date>
-    <ref>CP46199</ref>
+    <date>2026-12-31 18:36:57</date>
+    <ref>CP46958</ref>
     <currency>EUR</currency>
     <price>3900000</price>
     <price_freq>sale</price_freq>
@@ -50636,7 +50636,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - La Cerquilla</location_detail>
     <location>
-      <latitude>36.5102093</latitude>
+      <latitude>36.5107093</latitude>
       <longitude>-4.9779808</longitude>
     </location>
     <type>Villa</type>
@@ -50799,8 +50799,8 @@
   </property>
   <property>
     <id>733414</id>
-    <date>2026-12-27 12:12:24</date>
-    <ref>CP45924</ref>
+    <date>2026-12-31 18:10:15</date>
+    <ref>CP46683</ref>
     <currency>EUR</currency>
     <price>1690000</price>
     <price_freq>sale</price_freq>
@@ -50809,7 +50809,7 @@
     <town>Estepona</town>
     <location_detail>Estepona West - Buenas Noches</location_detail>
     <location>
-      <latitude>36.3965259</latitude>
+      <latitude>36.3960259</latitude>
       <longitude>-5.2052689</longitude>
     </location>
     <type>Villa</type>
@@ -50984,8 +50984,8 @@
   </property>
   <property>
     <id>733790</id>
-    <date>2026-12-27 12:11:05</date>
-    <ref>CP45909</ref>
+    <date>2026-12-31 18:08:51</date>
+    <ref>CP46668</ref>
     <currency>EUR</currency>
     <price>458000</price>
     <price_freq>sale</price_freq>
@@ -50993,7 +50993,7 @@
     <province>Malaga</province>
     <town>Marbella</town>
     <location>
-      <latitude>36.5245136</latitude>
+      <latitude>36.5240136</latitude>
       <longitude>-4.8415804</longitude>
     </location>
     <type>Penthouse</type>
@@ -51119,8 +51119,8 @@
   </property>
   <property>
     <id>734880</id>
-    <date>2026-12-27 12:11:16</date>
-    <ref>CP45912</ref>
+    <date>2026-12-31 18:09:04</date>
+    <ref>CP46671</ref>
     <currency>EUR</currency>
     <price>850000</price>
     <price_freq>sale</price_freq>
@@ -51129,7 +51129,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Beach Side New Golden Mile</location_detail>
     <location>
-      <latitude>36.4527809</latitude>
+      <latitude>36.4522809</latitude>
       <longitude>-5.0841875</longitude>
     </location>
     <type>Town House</type>
@@ -51281,8 +51281,8 @@
   </property>
   <property>
     <id>734970</id>
-    <date>2026-12-27 12:11:23</date>
-    <ref>CP45913</ref>
+    <date>2026-12-31 18:09:10</date>
+    <ref>CP46672</ref>
     <currency>EUR</currency>
     <price>850000</price>
     <price_freq>sale</price_freq>
@@ -51290,7 +51290,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4485351</latitude>
+      <latitude>36.4480351</latitude>
       <longitude>-5.1557565</longitude>
     </location>
     <type>Villa</type>
@@ -51468,8 +51468,8 @@
   </property>
   <property>
     <id>735013</id>
-    <date>2026-12-27 12:11:32</date>
-    <ref>CP45914</ref>
+    <date>2026-12-31 18:09:18</date>
+    <ref>CP46673</ref>
     <currency>EUR</currency>
     <price>850000</price>
     <price_freq>sale</price_freq>
@@ -51478,7 +51478,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.5112629</latitude>
+      <latitude>36.5117629</latitude>
       <longitude>-4.9948622</longitude>
     </location>
     <type>Penthouse</type>
@@ -51638,8 +51638,8 @@
   </property>
   <property>
     <id>735044</id>
-    <date>2026-12-27 12:11:38</date>
-    <ref>CP45915</ref>
+    <date>2026-12-31 18:09:23</date>
+    <ref>CP46674</ref>
     <currency>EUR</currency>
     <price>925000</price>
     <price_freq>sale</price_freq>
@@ -51648,7 +51648,7 @@
     <town>Benahavis</town>
     <location_detail>Los Flamingos</location_detail>
     <location>
-      <latitude>36.4654997</latitude>
+      <latitude>36.4659997</latitude>
       <longitude>-5.0483562</longitude>
     </location>
     <type>Apartment</type>
@@ -51812,8 +51812,8 @@
   </property>
   <property>
     <id>735067</id>
-    <date>2026-12-27 12:11:39</date>
-    <ref>CP45916</ref>
+    <date>2026-12-31 18:09:26</date>
+    <ref>CP46675</ref>
     <currency>EUR</currency>
     <price>940000</price>
     <price_freq>sale</price_freq>
@@ -51822,7 +51822,7 @@
     <town>Manilva</town>
     <location_detail>Puerto La Duquesa</location_detail>
     <location>
-      <latitude>36.3582038</latitude>
+      <latitude>36.3587038</latitude>
       <longitude>-5.2319835</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -51969,8 +51969,8 @@
   </property>
   <property>
     <id>735100</id>
-    <date>2026-12-27 12:11:44</date>
-    <ref>CP45917</ref>
+    <date>2026-12-31 18:09:32</date>
+    <ref>CP46676</ref>
     <currency>EUR</currency>
     <price>980000</price>
     <price_freq>sale</price_freq>
@@ -51979,7 +51979,7 @@
     <town>Manilva</town>
     <location_detail>La Duquesa</location_detail>
     <location>
-      <latitude>36.364</latitude>
+      <latitude>36.3645</latitude>
       <longitude>-5.24522</longitude>
     </location>
     <type>Villa</type>
@@ -52187,8 +52187,8 @@
   </property>
   <property>
     <id>735303</id>
-    <date>2026-12-27 12:11:51</date>
-    <ref>CP45918</ref>
+    <date>2026-12-31 18:09:39</date>
+    <ref>CP46677</ref>
     <currency>EUR</currency>
     <price>999999</price>
     <price_freq>sale</price_freq>
@@ -52196,7 +52196,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4242527</latitude>
+      <latitude>36.4247527</latitude>
       <longitude>-5.1477545</longitude>
     </location>
     <type>Villa</type>
@@ -52332,8 +52332,8 @@
   </property>
   <property>
     <id>736078</id>
-    <date>2026-12-27 12:12:08</date>
-    <ref>CP45921</ref>
+    <date>2026-12-31 18:09:55</date>
+    <ref>CP46680</ref>
     <currency>EUR</currency>
     <price>4500000</price>
     <price_freq>sale</price_freq>
@@ -52342,7 +52342,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5072194</latitude>
+      <latitude>36.5077194</latitude>
       <longitude>-4.9814284</longitude>
     </location>
     <type>Villa</type>
@@ -52575,8 +52575,8 @@
   </property>
   <property>
     <id>738122</id>
-    <date>2026-12-27 12:12:49</date>
-    <ref>CP45929</ref>
+    <date>2026-12-31 18:10:46</date>
+    <ref>CP46688</ref>
     <currency>EUR</currency>
     <price>525000</price>
     <price_freq>sale</price_freq>
@@ -52585,7 +52585,7 @@
     <town>Casares</town>
     <location_detail>Casares del Sol - Casares Golf - Casares Golf</location_detail>
     <location>
-      <latitude>36.38877</latitude>
+      <latitude>36.38827</latitude>
       <longitude>-5.23389</longitude>
     </location>
     <type>Town House</type>
@@ -52807,8 +52807,8 @@
   </property>
   <property>
     <id>738586</id>
-    <date>2026-12-27 12:12:32</date>
-    <ref>CP45925</ref>
+    <date>2026-12-31 18:10:20</date>
+    <ref>CP46684</ref>
     <currency>EUR</currency>
     <price>945000</price>
     <price_freq>sale</price_freq>
@@ -52817,7 +52817,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5163939</latitude>
+      <latitude>36.5168939</latitude>
       <longitude>-4.9702636</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -53004,8 +53004,8 @@
   </property>
   <property>
     <id>738653</id>
-    <date>2026-12-27 12:12:57</date>
-    <ref>CP45930</ref>
+    <date>2026-12-31 18:10:47</date>
+    <ref>CP46689</ref>
     <currency>EUR</currency>
     <price>950000</price>
     <price_freq>sale</price_freq>
@@ -53014,7 +53014,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5231873</latitude>
+      <latitude>36.5236873</latitude>
       <longitude>-4.9761927</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -53171,8 +53171,8 @@
   </property>
   <property>
     <id>738679</id>
-    <date>2026-12-27 12:13:04</date>
-    <ref>CP45931</ref>
+    <date>2026-12-31 18:10:49</date>
+    <ref>CP46690</ref>
     <currency>EUR</currency>
     <price>980000</price>
     <price_freq>sale</price_freq>
@@ -53181,7 +53181,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.513779</latitude>
+      <latitude>36.513279</latitude>
       <longitude>-4.9627987</longitude>
     </location>
     <type>Town House</type>
@@ -53315,8 +53315,8 @@
   </property>
   <property>
     <id>738921</id>
-    <date>2026-12-27 12:13:10</date>
-    <ref>CP45933</ref>
+    <date>2026-12-31 18:11:04</date>
+    <ref>CP46692</ref>
     <currency>EUR</currency>
     <price>1090000</price>
     <price_freq>sale</price_freq>
@@ -53325,7 +53325,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.49918</latitude>
+      <latitude>36.49968</latitude>
       <longitude>-4.96038</longitude>
     </location>
     <type>Ground Floor Apartment</type>
@@ -53460,8 +53460,8 @@
   </property>
   <property>
     <id>739107</id>
-    <date>2026-12-27 12:13:30</date>
-    <ref>CP45936</ref>
+    <date>2026-12-31 18:11:17</date>
+    <ref>CP46695</ref>
     <currency>EUR</currency>
     <price>750000</price>
     <price_freq>sale</price_freq>
@@ -53470,7 +53470,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.52519</latitude>
+      <latitude>36.52569</latitude>
       <longitude>-4.9695</longitude>
     </location>
     <type>Plot</type>
@@ -53629,8 +53629,8 @@
   </property>
   <property>
     <id>739127</id>
-    <date>2026-12-27 12:13:33</date>
-    <ref>CP45937</ref>
+    <date>2026-12-31 18:11:27</date>
+    <ref>CP46696</ref>
     <currency>EUR</currency>
     <price>750000</price>
     <price_freq>sale</price_freq>
@@ -53639,7 +53639,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.52519</latitude>
+      <latitude>36.52569</latitude>
       <longitude>-4.9695</longitude>
     </location>
     <type>Plot</type>
@@ -53781,8 +53781,8 @@
   </property>
   <property>
     <id>740124</id>
-    <date>2026-12-27 11:59:46</date>
-    <ref>CP45797</ref>
+    <date>2026-12-31 17:57:24</date>
+    <ref>CP46556</ref>
     <currency>EUR</currency>
     <price>1349000</price>
     <price_freq>sale</price_freq>
@@ -53791,7 +53791,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.4970406</latitude>
+      <latitude>36.4975406</latitude>
       <longitude>-4.9637723</longitude>
     </location>
     <type>Apartment</type>
@@ -53925,8 +53925,8 @@
   </property>
   <property>
     <id>740247</id>
-    <date>2026-12-27 11:59:52</date>
-    <ref>CP45799</ref>
+    <date>2026-12-31 17:58:17</date>
+    <ref>CP46558</ref>
     <currency>EUR</currency>
     <price>418950</price>
     <price_freq>sale</price_freq>
@@ -53935,7 +53935,7 @@
     <town>Fuengirola</town>
     <location_detail>Los Pacos</location_detail>
     <location>
-      <latitude>36.5535174</latitude>
+      <latitude>36.5530174</latitude>
       <longitude>-4.6180108</longitude>
     </location>
     <type>Penthouse</type>
@@ -54084,8 +54084,8 @@
   </property>
   <property>
     <id>741061</id>
-    <date>2026-12-27 12:00:18</date>
-    <ref>CP45803</ref>
+    <date>2026-12-31 17:58:44</date>
+    <ref>CP46562</ref>
     <currency>EUR</currency>
     <price>1395000</price>
     <price_freq>sale</price_freq>
@@ -54094,7 +54094,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5254173</latitude>
+      <latitude>36.5259173</latitude>
       <longitude>-4.971155</longitude>
     </location>
     <type>Town House</type>
@@ -54222,8 +54222,8 @@
   </property>
   <property>
     <id>741786</id>
-    <date>2026-12-27 12:02:16</date>
-    <ref>CP45815</ref>
+    <date>2026-12-31 17:59:46</date>
+    <ref>CP46574</ref>
     <currency>EUR</currency>
     <price>470250</price>
     <price_freq>sale</price_freq>
@@ -54231,7 +54231,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4234205</latitude>
+      <latitude>36.4239205</latitude>
       <longitude>-5.1994393</longitude>
     </location>
     <type>Town House</type>
@@ -54343,8 +54343,8 @@
   </property>
   <property>
     <id>742253</id>
-    <date>2026-12-27 12:07:26</date>
-    <ref>CP45868</ref>
+    <date>2026-12-31 18:05:03</date>
+    <ref>CP46627</ref>
     <currency>EUR</currency>
     <price>1695000</price>
     <price_freq>sale</price_freq>
@@ -54353,7 +54353,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.5190706</latitude>
+      <latitude>36.5195706</latitude>
       <longitude>-4.9952361</longitude>
     </location>
     <type>Town House</type>
@@ -54547,8 +54547,8 @@
   </property>
   <property>
     <id>742872</id>
-    <date>2026-12-27 12:04:07</date>
-    <ref>CP45832</ref>
+    <date>2026-12-31 18:01:16</date>
+    <ref>CP46591</ref>
     <currency>EUR</currency>
     <price>709000</price>
     <price_freq>sale</price_freq>
@@ -54556,7 +54556,7 @@
     <province>Malaga</province>
     <town>Fuengirola</town>
     <location>
-      <latitude>36.54999</latitude>
+      <latitude>36.54949</latitude>
       <longitude>-4.62707</longitude>
     </location>
     <type>Penthouse</type>
@@ -54665,8 +54665,8 @@
   </property>
   <property>
     <id>742902</id>
-    <date>2026-12-27 12:04:15</date>
-    <ref>CP45834</ref>
+    <date>2026-12-31 18:01:39</date>
+    <ref>CP46593</ref>
     <currency>EUR</currency>
     <price>620000</price>
     <price_freq>sale</price_freq>
@@ -54674,7 +54674,7 @@
     <province>Malaga</province>
     <town>Casares</town>
     <location>
-      <latitude>36.3706361</latitude>
+      <latitude>36.3701361</latitude>
       <longitude>-5.222053</longitude>
     </location>
     <type>Penthouse</type>
@@ -54762,8 +54762,8 @@
   </property>
   <property>
     <id>743240</id>
-    <date>2026-12-27 12:04:12</date>
-    <ref>CP45835</ref>
+    <date>2026-12-31 18:01:39</date>
+    <ref>CP46594</ref>
     <currency>EUR</currency>
     <price>615000</price>
     <price_freq>sale</price_freq>
@@ -54771,7 +54771,7 @@
     <province>Malaga</province>
     <town>Casares</town>
     <location>
-      <latitude>36.4187928</latitude>
+      <latitude>36.4182928</latitude>
       <longitude>-5.2259197</longitude>
     </location>
     <type>Apartment</type>
@@ -54886,8 +54886,8 @@
   </property>
   <property>
     <id>743433</id>
-    <date>2026-12-27 12:04:41</date>
-    <ref>CP45840</ref>
+    <date>2026-12-31 18:02:09</date>
+    <ref>CP46599</ref>
     <currency>EUR</currency>
     <price>2475000</price>
     <price_freq>sale</price_freq>
@@ -54896,7 +54896,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - Alcores del Golf</location_detail>
     <location>
-      <latitude>36.5083535</latitude>
+      <latitude>36.5088535</latitude>
       <longitude>-4.9833693</longitude>
     </location>
     <type>Duplex</type>
@@ -55126,8 +55126,8 @@
   </property>
   <property>
     <id>743478</id>
-    <date>2026-12-27 12:05:02</date>
-    <ref>CP45842</ref>
+    <date>2026-12-31 18:02:12</date>
+    <ref>CP46601</ref>
     <currency>EUR</currency>
     <price>991000</price>
     <price_freq>sale</price_freq>
@@ -55136,7 +55136,7 @@
     <town>Benalmadena</town>
     <location_detail>Reserva del Higuerón</location_detail>
     <location>
-      <latitude>36.5785759</latitude>
+      <latitude>36.5780759</latitude>
       <longitude>-4.5945785</longitude>
     </location>
     <type>Duplex Penthouse</type>
@@ -55331,8 +55331,8 @@
   </property>
   <property>
     <id>744066</id>
-    <date>2026-12-27 12:05:10</date>
-    <ref>CP45845</ref>
+    <date>2026-12-31 18:02:38</date>
+    <ref>CP46604</ref>
     <currency>EUR</currency>
     <price>2995000</price>
     <price_freq>sale</price_freq>
@@ -55341,7 +55341,7 @@
     <town>Benalmadena</town>
     <location_detail>La Capellania</location_detail>
     <location>
-      <latitude>36.5861127</latitude>
+      <latitude>36.5866127</latitude>
       <longitude>-4.5834508</longitude>
     </location>
     <type>Villa</type>
@@ -55572,8 +55572,8 @@
   </property>
   <property>
     <id>744394</id>
-    <date>2026-12-27 12:06:10</date>
-    <ref>CP45856</ref>
+    <date>2026-12-31 18:03:38</date>
+    <ref>CP46615</ref>
     <currency>EUR</currency>
     <price>1995000</price>
     <price_freq>sale</price_freq>
@@ -55582,7 +55582,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia - La Alzambra</location_detail>
     <location>
-      <latitude>36.4972598</latitude>
+      <latitude>36.4977598</latitude>
       <longitude>-4.957452</longitude>
     </location>
     <type>Town House</type>
@@ -55813,8 +55813,8 @@
   </property>
   <property>
     <id>745060</id>
-    <date>2026-12-27 12:06:34</date>
-    <ref>CP45859</ref>
+    <date>2026-12-31 18:04:07</date>
+    <ref>CP46618</ref>
     <currency>EUR</currency>
     <price>455000</price>
     <price_freq>sale</price_freq>
@@ -55823,7 +55823,7 @@
     <town>Estepona</town>
     <location_detail>Estepona West - Valle Romano</location_detail>
     <location>
-      <latitude>36.4234205</latitude>
+      <latitude>36.4239205</latitude>
       <longitude>-5.1994393</longitude>
     </location>
     <type>Penthouse</type>
@@ -55945,8 +55945,8 @@
   </property>
   <property>
     <id>745276</id>
-    <date>2026-12-27 12:06:34</date>
-    <ref>CP45860</ref>
+    <date>2026-12-31 18:04:05</date>
+    <ref>CP46619</ref>
     <currency>EUR</currency>
     <price>487500</price>
     <price_freq>sale</price_freq>
@@ -55955,7 +55955,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Cancelada</location_detail>
     <location>
-      <latitude>36.4688792</latitude>
+      <latitude>36.4683792</latitude>
       <longitude>-5.0605757</longitude>
     </location>
     <type>Apartment</type>
@@ -56083,8 +56083,8 @@
   </property>
   <property>
     <id>745368</id>
-    <date>2026-12-27 12:06:40</date>
-    <ref>CP45861</ref>
+    <date>2026-12-31 18:04:10</date>
+    <ref>CP46620</ref>
     <currency>EUR</currency>
     <price>1649500</price>
     <price_freq>sale</price_freq>
@@ -56093,7 +56093,7 @@
     <town>Marbella</town>
     <location_detail>Nueva Andalucia</location_detail>
     <location>
-      <latitude>36.5253061</latitude>
+      <latitude>36.5258061</latitude>
       <longitude>-4.9717775</longitude>
     </location>
     <type>Penthouse</type>
@@ -56320,8 +56320,8 @@
   </property>
   <property>
     <id>745505</id>
-    <date>2026-12-27 12:06:59</date>
-    <ref>CP45863</ref>
+    <date>2026-12-31 18:04:34</date>
+    <ref>CP46622</ref>
     <currency>EUR</currency>
     <price>1375000</price>
     <price_freq>sale</price_freq>
@@ -56330,7 +56330,7 @@
     <town>Benahavis</town>
     <location_detail>La Alqueria</location_detail>
     <location>
-      <latitude>36.4968767</latitude>
+      <latitude>36.4963767</latitude>
       <longitude>-5.0266851</longitude>
     </location>
     <type>Villa</type>
@@ -56482,8 +56482,8 @@
   </property>
   <property>
     <id>745870</id>
-    <date>2026-12-27 12:07:02</date>
-    <ref>CP45864</ref>
+    <date>2026-12-31 18:04:35</date>
+    <ref>CP46623</ref>
     <currency>EUR</currency>
     <price>560000</price>
     <price_freq>sale</price_freq>
@@ -56491,7 +56491,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4234205</latitude>
+      <latitude>36.4239205</latitude>
       <longitude>-5.1994393</longitude>
     </location>
     <type>Apartment</type>
@@ -56619,8 +56619,8 @@
   </property>
   <property>
     <id>746046</id>
-    <date>2026-12-27 12:07:16</date>
-    <ref>CP45867</ref>
+    <date>2026-12-31 18:04:40</date>
+    <ref>CP46626</ref>
     <currency>EUR</currency>
     <price>555000</price>
     <price_freq>sale</price_freq>
@@ -56628,7 +56628,7 @@
     <province>Malaga</province>
     <town>Istan</town>
     <location>
-      <latitude>36.5487727</latitude>
+      <latitude>36.5482727</latitude>
       <longitude>-4.9472506</longitude>
     </location>
     <type>Apartment</type>
@@ -56755,8 +56755,8 @@
   </property>
   <property>
     <id>746623</id>
-    <date>2026-12-27 12:07:37</date>
-    <ref>CP45871</ref>
+    <date>2026-12-31 18:05:08</date>
+    <ref>CP46630</ref>
     <currency>EUR</currency>
     <price>566000</price>
     <price_freq>sale</price_freq>
@@ -56765,7 +56765,7 @@
     <town>Estepona</town>
     <location_detail>Estepona West - Valle Romano</location_detail>
     <location>
-      <latitude>36.4252159</latitude>
+      <latitude>36.4257159</latitude>
       <longitude>-5.1920574</longitude>
     </location>
     <type>Apartment</type>
@@ -56897,8 +56897,8 @@
   </property>
   <property>
     <id>748042</id>
-    <date>2026-12-27 12:07:53</date>
-    <ref>CP45873</ref>
+    <date>2026-12-31 18:05:31</date>
+    <ref>CP46632</ref>
     <currency>EUR</currency>
     <price>1595000</price>
     <price_freq>sale</price_freq>
@@ -56907,7 +56907,7 @@
     <town>San Pedro de Alcantara</town>
     <location_detail>Guadalmina Alta</location_detail>
     <location>
-      <latitude>36.4894066</latitude>
+      <latitude>36.4899066</latitude>
       <longitude>-5.0080787</longitude>
     </location>
     <type>House</type>
@@ -57097,8 +57097,8 @@
   </property>
   <property>
     <id>749984</id>
-    <date>2026-12-27 12:07:42</date>
-    <ref>CP45872</ref>
+    <date>2026-12-31 18:05:10</date>
+    <ref>CP46631</ref>
     <currency>EUR</currency>
     <price>2500000</price>
     <price_freq>sale</price_freq>
@@ -57106,7 +57106,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.42321</latitude>
+      <latitude>36.42371</latitude>
       <longitude>-5.133</longitude>
     </location>
     <type>Penthouse</type>
@@ -57248,8 +57248,8 @@
   </property>
   <property>
     <id>750222</id>
-    <date>2026-12-27 12:07:54</date>
-    <ref>CP45874</ref>
+    <date>2026-12-31 18:05:33</date>
+    <ref>CP46633</ref>
     <currency>EUR</currency>
     <price>2795000</price>
     <price_freq>sale</price_freq>
@@ -57258,7 +57258,7 @@
     <town>Estepona</town>
     <location_detail>Estepona East - Benamara</location_detail>
     <location>
-      <latitude>36.4652105</latitude>
+      <latitude>36.4657105</latitude>
       <longitude>-5.0232668</longitude>
     </location>
     <type>Villa</type>
@@ -57431,8 +57431,8 @@
   </property>
   <property>
     <id>750588</id>
-    <date>2026-12-27 12:07:58</date>
-    <ref>CP45875</ref>
+    <date>2026-12-31 18:05:36</date>
+    <ref>CP46634</ref>
     <currency>EUR</currency>
     <price>2675000</price>
     <price_freq>sale</price_freq>
@@ -57441,7 +57441,7 @@
     <town>Benahavis</town>
     <location_detail>La Quinta</location_detail>
     <location>
-      <latitude>36.5135703</latitude>
+      <latitude>36.5130703</latitude>
       <longitude>-4.9977456</longitude>
     </location>
     <type>Villa</type>
@@ -57652,8 +57652,8 @@
   </property>
   <property>
     <id>750791</id>
-    <date>2026-12-27 12:08:04</date>
-    <ref>CP45876</ref>
+    <date>2026-12-31 18:05:36</date>
+    <ref>CP46635</ref>
     <currency>EUR</currency>
     <price>489000</price>
     <price_freq>sale</price_freq>
@@ -57661,7 +57661,7 @@
     <province>Malaga</province>
     <town>Torremolinos</town>
     <location>
-      <latitude>36.6079279</latitude>
+      <latitude>36.6074279</latitude>
       <longitude>-4.5130479</longitude>
     </location>
     <type>Apartment</type>
@@ -57788,8 +57788,8 @@
   </property>
   <property>
     <id>750817</id>
-    <date>2026-12-27 12:08:12</date>
-    <ref>CP45877</ref>
+    <date>2026-12-31 18:05:40</date>
+    <ref>CP46636</ref>
     <currency>EUR</currency>
     <price>750000</price>
     <price_freq>sale</price_freq>
@@ -57798,7 +57798,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este - Golden Beach</location_detail>
     <location>
-      <latitude>36.490584</latitude>
+      <latitude>36.490084</latitude>
       <longitude>-4.7862068</longitude>
     </location>
     <type>Apartment</type>
@@ -57929,8 +57929,8 @@
   </property>
   <property>
     <id>750829</id>
-    <date>2026-12-27 12:08:18</date>
-    <ref>CP45878</ref>
+    <date>2026-12-31 18:05:58</date>
+    <ref>CP46637</ref>
     <currency>EUR</currency>
     <price>415000</price>
     <price_freq>sale</price_freq>
@@ -57939,7 +57939,7 @@
     <town>Benahavis</town>
     <location_detail>Los Flamingos</location_detail>
     <location>
-      <latitude>36.4759397</latitude>
+      <latitude>36.4754397</latitude>
       <longitude>-5.0483894</longitude>
     </location>
     <type>Apartment</type>
@@ -58053,8 +58053,8 @@
   </property>
   <property>
     <id>752823</id>
-    <date>2026-12-27 12:08:22</date>
-    <ref>CP45879</ref>
+    <date>2026-12-31 18:06:02</date>
+    <ref>CP46638</ref>
     <currency>EUR</currency>
     <price>1375000</price>
     <price_freq>sale</price_freq>
@@ -58062,7 +58062,7 @@
     <province>Malaga</province>
     <town>Benahavis</town>
     <location>
-      <latitude>36.4703306</latitude>
+      <latitude>36.4708306</latitude>
       <longitude>-5.0178158</longitude>
     </location>
     <type>Apartment</type>
@@ -58192,8 +58192,8 @@
   </property>
   <property>
     <id>752840</id>
-    <date>2026-12-27 12:08:25</date>
-    <ref>CP45880</ref>
+    <date>2026-12-31 18:06:07</date>
+    <ref>CP46639</ref>
     <currency>EUR</currency>
     <price>690000</price>
     <price_freq>sale</price_freq>
@@ -58201,7 +58201,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.477976</latitude>
+      <latitude>36.477476</latitude>
       <longitude>-5.0769664</longitude>
     </location>
     <type>Apartment</type>
@@ -58333,8 +58333,8 @@
   </property>
   <property>
     <id>753370</id>
-    <date>2026-12-27 12:08:30</date>
-    <ref>CP45881</ref>
+    <date>2026-12-31 18:06:04</date>
+    <ref>CP46640</ref>
     <currency>EUR</currency>
     <price>820000</price>
     <price_freq>sale</price_freq>
@@ -58342,7 +58342,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4649621</latitude>
+      <latitude>36.4644621</latitude>
       <longitude>-5.0484445</longitude>
     </location>
     <type>Apartment</type>
@@ -58466,8 +58466,8 @@
   </property>
   <property>
     <id>753480</id>
-    <date>2026-12-27 12:08:38</date>
-    <ref>CP45882</ref>
+    <date>2026-12-31 18:06:11</date>
+    <ref>CP46641</ref>
     <currency>EUR</currency>
     <price>2300000</price>
     <price_freq>sale</price_freq>
@@ -58475,7 +58475,7 @@
     <province>Malaga</province>
     <town>San Pedro de Alcantara</town>
     <location>
-      <latitude>36.4887346</latitude>
+      <latitude>36.4882346</latitude>
       <longitude>-4.9965604</longitude>
     </location>
     <type>Villa</type>
@@ -58648,8 +58648,8 @@
   </property>
   <property>
     <id>754014</id>
-    <date>2026-12-27 12:08:49</date>
-    <ref>CP45884</ref>
+    <date>2026-12-31 18:06:32</date>
+    <ref>CP46643</ref>
     <currency>EUR</currency>
     <price>850000</price>
     <price_freq>sale</price_freq>
@@ -58658,7 +58658,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Este</location_detail>
     <location>
-      <latitude>36.5043973</latitude>
+      <latitude>36.5048973</latitude>
       <longitude>-4.7861102</longitude>
     </location>
     <type>Town House</type>
@@ -58800,8 +58800,8 @@
   </property>
   <property>
     <id>755263</id>
-    <date>2026-12-27 12:08:57</date>
-    <ref>CP45886</ref>
+    <date>2026-12-31 18:06:36</date>
+    <ref>CP46645</ref>
     <currency>EUR</currency>
     <price>2550000</price>
     <price_freq>sale</price_freq>
@@ -58810,7 +58810,7 @@
     <town>Benahavis</town>
     <location_detail>El Madroñal</location_detail>
     <location>
-      <latitude>36.5224422</latitude>
+      <latitude>36.5229422</latitude>
       <longitude>-5.0034114</longitude>
     </location>
     <type>Villa</type>
@@ -58950,8 +58950,8 @@
   </property>
   <property>
     <id>755633</id>
-    <date>2026-12-27 12:09:12</date>
-    <ref>CP45888</ref>
+    <date>2026-12-31 18:06:52</date>
+    <ref>CP46647</ref>
     <currency>EUR</currency>
     <price>1395000</price>
     <price_freq>sale</price_freq>
@@ -58960,7 +58960,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile</location_detail>
     <location>
-      <latitude>36.5160827</latitude>
+      <latitude>36.5165827</latitude>
       <longitude>-4.928947</longitude>
     </location>
     <type>Apartment</type>
@@ -59161,8 +59161,8 @@
   </property>
   <property>
     <id>756134</id>
-    <date>2026-12-27 12:09:16</date>
-    <ref>CP45889</ref>
+    <date>2026-12-31 18:07:00</date>
+    <ref>CP46648</ref>
     <currency>EUR</currency>
     <price>3000000</price>
     <price_freq>sale</price_freq>
@@ -59170,7 +59170,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.4541028</latitude>
+      <latitude>36.4546028</latitude>
       <longitude>-5.0809286</longitude>
     </location>
     <type>Villa</type>
@@ -59309,8 +59309,8 @@
   </property>
   <property>
     <id>756438</id>
-    <date>2026-12-27 12:09:24</date>
-    <ref>CP45891</ref>
+    <date>2026-12-31 18:07:07</date>
+    <ref>CP46650</ref>
     <currency>EUR</currency>
     <price>1590000</price>
     <price_freq>sale</price_freq>
@@ -59318,7 +59318,7 @@
     <province>Malaga</province>
     <town>Estepona</town>
     <location>
-      <latitude>36.42433</latitude>
+      <latitude>36.42483</latitude>
       <longitude>-5.20084</longitude>
     </location>
     <type>Villa</type>
@@ -59443,8 +59443,8 @@
   </property>
   <property>
     <id>756498</id>
-    <date>2026-12-27 12:09:33</date>
-    <ref>CP45892</ref>
+    <date>2026-12-31 18:07:14</date>
+    <ref>CP46651</ref>
     <currency>EUR</currency>
     <price>449000</price>
     <price_freq>sale</price_freq>
@@ -59453,7 +59453,7 @@
     <town>Marbella</town>
     <location_detail>Marbella Golden Mile</location_detail>
     <location>
-      <latitude>36.5136164</latitude>
+      <latitude>36.5131164</latitude>
       <longitude>-4.9142686</longitude>
     </location>
     <type>Apartment</type>
@@ -60331,75 +60331,6 @@
       </image>
       <image id="19">
         <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWbftBvuhgEjoxy5bcmywUwepu91lqX6UL17NhK7pRIthJn4Jhqj3TGeG8g-.jpg</url>
-      </image>
-    </images>
-  </property>
-  <property>
-    <id>759023</id>
-    <date>2026-11-26 12:17:20</date>
-    <ref>ND30005</ref>
-    <currency>EUR</currency>
-    <price>670000</price>
-    <price_freq>sale</price_freq>
-    <country>Spain</country>
-    <province>Malaga</province>
-    <town>Estepona</town>
-    <location>
-      <latitude>36.424705</latitude>
-      <longitude>-5.144852</longitude>
-    </location>
-    <type>Apartment</type>
-    <new_build>1</new_build>
-    <baths>2</baths>
-    <beds>3</beds>
-    <surface_area>
-      <built>106</built>
-      <plot>0</plot>
-    </surface_area>
-    <energy_rating>
-      <consumption>X</consumption>
-      <emissions>X</emissions>
-    </energy_rating>
-    <desc>
-      <sv>Upptäck en noggrant utvald bostad som erbjuder en enastående livsstil på en av Costa del Sols mest eftertraktade platser.&#xD;&#xD;Detta bostadsområde i Estepona består av 61 bostäder med två eller tre sovrum, däribland lägenheter, etagelägenheter och takvåningar. Alla är utformade för att maximera det naturliga ljusinsläppet, utomhuslivet och utsikten över Medelhavet.&#xD;&#xD;Bostäderna har österläge, vilket gör att de kan njuta av morgonsolen och får ljusa interiörer under dagens första del. Rymliga privata terrasser förlänger boytan utomhus och erbjuder en idealisk plats för måltider, avkoppling och för att njuta av det omgivande kustlandskapet.&#xD;&#xD;Bostadsutbudet omfattar flera olika planlösningar, från lägenheter på första våningen till takvåningar på tredje våningen. Bostäderna högre upp har särskilt fri utsikt mot horisonten.&#xD;&#xD;Varje bostad har utformats med omsorg och med fokus på kvalitet, funktionalitet och en diskret, modern stil. Material och ytskikt har valts för att skapa bekväma interiörer som lämpar sig både för permanentboende och längre vistelser på Costa del Sol.&#xD;&#xD;Läget vid Esteponas kust ger tillgång till områdets stränder och bekvämligheter samt en avslappnad medelhavslivsstil. Samtidigt gör regionens milda klimat att de boende kan njuta av sina terrasser och utomhusytor under större delen av året.&#xD;&#xD;Med en genomsnittlig årstemperatur på cirka 19 °C, milda vintrar, varma somrar och mer än 320 soldagar om året erbjuder Estepona en attraktiv miljö för boende året runt.&#xD;&#xD;Med havsutsikt, generösa terrasser och ett urval av genomtänkt utformade bostäder erbjuder detta bostadsområde en tilltalande möjlighet för dig som vill njuta av medelhavslivet i Estepona.&#xD;&#xD;LÅT OSS HJÄLPA DIG ATT FLYTTA!</sv>
-      <de>Entdecken Sie eine sorgfältig ausgewählte Immobilie, die einen außergewöhnlichen Lebensstil an einem der begehrtesten Standorte an der Costa del Sol bietet.&#xD;&#xD;Diese Wohnanlage in Estepona umfasst 61 Zwei- und Drei-Zimmer-Wohnungen, darunter Apartments, Maisonettewohnungen und Penthäuser. Alle wurden so konzipiert, dass sie möglichst viel natürliches Licht, ein Leben im Freien und Ausblicke auf das Mittelmeer bieten.&#xD;&#xD;Die Immobilien sind nach Osten ausgerichtet und profitieren so von der Morgensonne. Dadurch sind die Innenräume in der ersten Tageshälfte besonders hell. Großzügige private Terrassen erweitern den Wohnbereich nach draußen und bieten den idealen Rahmen zum Essen, Entspannen und Genießen der umliegenden Küstenlandschaft.&#xD;&#xD;Die Anlage bietet verschiedene Grundrisse – von Apartments im ersten Stock bis hin zu Penthäusern im dritten Stock. Die höher gelegenen Immobilien profitieren von besonders weiten Ausblicken bis zum Horizont.&#xD;&#xD;Jedes Zuhause wurde sorgfältig gestaltet, wobei Qualität, Funktionalität und ein zurückhaltender, zeitgemäßer Stil im Mittelpunkt standen. Materialien und Ausstattungen wurden ausgewählt, um komfortable Innenräume zu schaffen, die sich sowohl für dauerhaftes Wohnen als auch für längere Aufenthalte an der Costa del Sol eignen.&#xD;&#xD;Die Lage der Anlage an der Küste von Estepona ermöglicht den Zugang zu den Stränden und Einrichtungen der Region sowie zu einem entspannten mediterranen Lebensstil. Das milde Klima der Region ermöglicht es den Bewohnern zudem, ihre Terrassen und Außenbereiche einen Großteil des Jahres über zu nutzen.&#xD;&#xD;Mit einer durchschnittlichen Jahrestemperatur von etwa 19 °C, milden Wintern, warmen Sommern und mehr als 320 Sonnentagen im Jahr bietet Estepona ein attraktives Umfeld für ganzjähriges Wohnen.&#xD;&#xD;Mit Meerblick, großzügigen Terrassen und einer Auswahl durchdacht gestalteter Wohnungen bietet diese Anlage eine attraktive Gelegenheit für alle, die den mediterranen Lebensstil in Estepona genießen möchten.&#xD;&#xD;LASSEN SIE UNS SIE BEWEGEN!</de>
-      <fr>Découvrez un bien soigneusement sélectionné, offrant un cadre de vie exceptionnel dans l’un des endroits les plus prisés de la Costa del Sol.&#xD;&#xD;Ce programme résidentiel à Estepona comprend 61 logements de deux ou trois chambres, notamment des appartements, des duplex et des penthouses, tous conçus pour optimiser la lumière naturelle, la vie en plein air et les vues sur la Méditerranée.&#xD;&#xD;Les logements bénéficient d’une orientation est, qui leur permet de profiter du soleil matinal et offre des intérieurs lumineux tout au long de la première partie de la journée. De spacieuses terrasses privatives prolongent les espaces de vie à l’extérieur et constituent un cadre idéal pour prendre ses repas, se détendre et profiter du paysage côtier environnant.&#xD;&#xD;La résidence propose différents agencements, des appartements au premier étage aux penthouses situés au troisième étage. Les logements en hauteur bénéficient de vues particulièrement dégagées vers l’horizon.&#xD;&#xD;Chaque logement a été soigneusement conçu, avec une attention particulière portée à la qualité, à la fonctionnalité et à un style contemporain épuré. Les matériaux et les finitions ont été sélectionnés pour créer des intérieurs confortables, adaptés aussi bien à une résidence à l’année qu’à des séjours prolongés sur la Costa del Sol.&#xD;&#xD;Situé sur le littoral d’Estepona, le programme permet d’accéder aux plages et aux commodités de la région, tout en profitant d’un art de vivre méditerranéen décontracté. Le climat doux de la région permet aux résidents de profiter pleinement de leurs terrasses et espaces extérieurs pendant une grande partie de l’année.&#xD;&#xD;Avec une température moyenne annuelle d’environ 19 °C, des hivers doux, des étés chauds et plus de 320 jours d’ensoleillement par an, Estepona offre un cadre attrayant pour y vivre toute l’année.&#xD;&#xD;Alliant vues sur la mer, grandes terrasses et logements conçus avec soin, ce programme offre une belle opportunité à ceux qui souhaitent profiter de l’art de vivre méditerranéen à Estepona.&#xD;&#xD;LAISSEZ-NOUS VOUS ACCOMPAGNER !</fr>
-      <nl>Ontdek een zorgvuldig geselecteerde woning die een uitzonderlijke levensstijl biedt op een van de meest gewilde locaties aan de Costa del Sol.&#xD;&#xD;Dit residentiële complex in Estepona omvat 61 woningen met twee of drie slaapkamers, waaronder appartementen, duplexwoningen en penthouses. Alle zijn ontworpen om optimaal gebruik te maken van natuurlijk licht, buitenleven en uitzicht op de Middellandse Zee.&#xD;&#xD;De woningen zijn op het oosten georiënteerd, waardoor ze profiteren van de ochtendzon en de interieurs in de eerste helft van de dag licht en helder zijn. De ruime privéterrassen vergroten de leefruimte naar buiten en vormen de ideale plek om te dineren, te ontspannen en te genieten van het omliggende kustlandschap.&#xD;&#xD;De collectie biedt uiteenlopende indelingen, van appartementen op de eerste verdieping tot penthouses op de derde verdieping. De hoger gelegen woningen profiteren van bijzonder vrij uitzicht richting de horizon.&#xD;&#xD;Elke woning is zorgvuldig ontworpen met aandacht voor kwaliteit, functionaliteit en ingetogen, eigentijdse stijl. De materialen en afwerkingen zijn geselecteerd om comfortabele interieurs te creëren, geschikt voor zowel permanente bewoning als langdurig verblijf aan de Costa del Sol.&#xD;&#xD;Dankzij de ligging aan de kust van Estepona hebben bewoners toegang tot de stranden en voorzieningen van de omgeving en kunnen ze genieten van de ontspannen mediterrane levensstijl. Het milde klimaat in de regio maakt het bovendien mogelijk om een groot deel van het jaar optimaal gebruik te maken van de terrassen en buitenruimtes.&#xD;&#xD;Met een gemiddelde jaartemperatuur van circa 19 °C, zachte winters, warme zomers en meer dan 320 dagen zon per jaar biedt Estepona een aantrekkelijke omgeving om het hele jaar door te wonen.&#xD;&#xD;Met uitzicht op zee, royale terrassen en een selectie doordacht ontworpen woningen biedt dit complex een aantrekkelijke kans voor wie wil genieten van de mediterrane levensstijl in Estepona.&#xD;&#xD;WIJ BRENGEN U IN BEWEGING!</nl>
-      <en>Discover a carefully selected property offering an exceptional lifestyle in one of the most sought-after locations on the Costa del Sol.&#xD;&#xD;This residential development in Estepona comprises 61 two and three-bedroom homes, including apartments, duplexes and penthouses, all designed to maximise natural light, outdoor living and views towards the Mediterranean.&#xD;&#xD;The properties benefit from an east-facing orientation, allowing them to enjoy the morning sun and creating bright interiors throughout the first part of the day. Spacious private terraces extend the living areas outdoors and provide an ideal setting for dining, relaxing and enjoying the surrounding coastal scenery.&#xD;&#xD;The collection offers a variety of layouts, from first-floor apartments to penthouses positioned on the third floor, with elevated properties benefiting from particularly open views towards the horizon.&#xD;&#xD;Each home has been carefully designed with a focus on quality, functionality and understated contemporary style. Materials and finishes have been selected to create comfortable interiors intended for both permanent living and extended stays on the Costa del Sol.&#xD;&#xD;The development's location on the Estepona coastline provides access to the area's beaches, amenities and relaxed Mediterranean lifestyle, while the region's mild climate allows residents to make full use of their terraces and outdoor spaces throughout much of the year.&#xD;&#xD;With an average annual temperature of approximately 19°C, mild winters, warm summers and more than 320 days of sunshine each year, Estepona offers an attractive setting for year-round living.&#xD;&#xD;Combining sea views, generous terraces and a selection of thoughtfully designed homes, this development offers an appealing opportunity for those looking to enjoy the Mediterranean lifestyle in Estepona.&#xD;&#xD;LET US MOVE YOU!</en>
-      <es>Descubra una propiedad cuidadosamente seleccionada que ofrece un estilo de vida excepcional en una de las ubicaciones más codiciadas de la Costa del Sol.&#xD;&#xD;Esta promoción residencial en Estepona está compuesta por 61 viviendas de dos y tres dormitorios, incluyendo apartamentos, dúplex y áticos, todos diseñados para aprovechar al máximo la luz natural, los espacios exteriores y las vistas hacia el Mediterráneo.&#xD;&#xD;Las propiedades cuentan con orientación este, lo que permite disfrutar del sol de la mañana y aporta luminosidad a los interiores durante buena parte del día. Las amplias terrazas privadas prolongan las zonas de estar hacia el exterior y ofrecen un espacio ideal para comer, relajarse y disfrutar del entorno costero.&#xD;&#xD;La promoción ofrece distintas distribuciones, desde apartamentos en primera planta hasta áticos situados en la tercera planta, donde las viviendas más elevadas disfrutan de vistas especialmente abiertas hacia el horizonte.&#xD;&#xD;Cada vivienda ha sido cuidadosamente diseñada prestando especial atención a la calidad, la funcionalidad y un estilo contemporáneo discreto. Los materiales y acabados han sido seleccionados para crear interiores cómodos, pensados tanto para residencia habitual como para largas estancias en la Costa del Sol.&#xD;&#xD;La ubicación de la promoción en la costa de Estepona permite acceder fácilmente a las playas, servicios y al relajado estilo de vida mediterráneo de la zona, mientras que el clima templado permite disfrutar de las terrazas y espacios exteriores durante gran parte del año.&#xD;&#xD;Con una temperatura media anual de aproximadamente 19 °C, inviernos suaves, veranos cálidos y más de 320 días de sol al año, Estepona ofrece un entorno especialmente atractivo para vivir durante todo el año.&#xD;&#xD;Combinando vistas al mar, amplias terrazas y una cuidada selección de viviendas, esta promoción representa una atractiva oportunidad para disfrutar del estilo de vida mediterráneo en Estepona.&#xD;&#xD;LET US MOVE YOU!</es>
-      <da>Bad under Middelhavssolen. 61 hjem med 2 og 3 soveværelser, duplexer og penthouses med havudsigt og rummelige terrasser, hvorfra du vil føle Middelhavets lys hver dag.Lev dit bedste liv. Vores hjem vender mod øst, badet i sollys hele morgenen. Varmen akkumuleret i løbet af morgenen vil også aftage, når eftermiddagen skrider frem. Derudover vil den østlige orientering maksimere din terrasses eksponering for sollys, til glæde for familie og venner.Nyd mange vidunderlige aftener på Costa del Sol fra den private terrasse på dine østvendte soveværelser og beundre det fantastiske landskab i området.Hjem skræddersyet til dig. Den tilsyneladende enkelhed i designet af dit hjem trækker ikke ned fra kvaliteten af de anvendte materialer. Vi tror på sofistikation og satser altid på de bedste materialer.Hvert element, design og materiale i dit nye hjem er omhyggeligt gennemtænkt for at garantere et hjem af topkvalitet for livet.Derfor kan du vælge mellem 2 eller 3 soveværelser, alle med store terrasser, fra en lejlighed på første sal til en penthouse på tredje sal, hvis du foretrækker at betragte horisonten i dens klareste og mest uendelige form.Mange mennesker vælger at bo på Estepona-kysten med dets klima, den lokale livskvalitet og fællesskabet blandt beboerne. Estepona-kysten er det perfekte sted at bo året rundt. Du kan først købe dit hjem i Isea Estepona som et feriehjem, men snart vil du ønske at gøre denne kompleks til din permanente bopæl.Dit daglige velvære er garanteret med en gennemsnitlig årlig temperatur på 19ºC, milde vintre, varme somre og mere end 320 solskinsdage om året.</da>
-    </desc>
-    <features>
-      <feature>147 m² terrace</feature>
-      <feature>Garage</feature>
-    </features>
-    <images>
-      <image id="1">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2nbMCNVuu13VRcvrex7UDSeiM~HPVzHUNFy~TxVeK8EBVjWWbMeUP2o-.jpg</url>
-      </image>
-      <image id="2">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2iM8UVi~nGWK8aPne_xR8J8YtXClQokbB99wmSuCgYB1OUVXXZLAdN0-.jpg</url>
-      </image>
-      <image id="3">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2iQPWwucWtH7rO4tDgTLsb9JHLL1BV6CLiPYZ9Wc~W3a12w7bYv5xuo-.jpg</url>
-      </image>
-      <image id="4">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2iD92s3IV4m9TeJR_1Sw~lDCsYO~XsLyJQt~mBV35KThRlkAn0dXMyA-.jpg</url>
-      </image>
-      <image id="5">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2iRfntPSmGiuHIPi0TSh9fkwresO56x8KcNlPrniYoTurqqSFQRrGOI-.jpg</url>
-      </image>
-      <image id="6">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2isbgNinZQIhV~7nFOwOZeGttiDKeA_GDpioKy~3NxtmmQaypXLwLRE-.jpg</url>
-      </image>
-      <image id="7">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2nabiqLfZBknJqUBvytg0KsLvGO3Ur_ylukcdW22wnljHqHbCJbfnR8-.jpg</url>
-      </image>
-      <image id="8">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2nU2_dLHxh7cKUIThnctsiHX6L6bI5Wv_dSQ66Tf_JR23eQOhP_AGJc-.jpg</url>
-      </image>
-      <image id="9">
-        <url>https://media.inmobalia.com/imgV1/B98Le8~d7M9k3DegpEFZhS0lI_F8U4XZVzV0gubTf_AnKFvmW8vBUvQb~qNODMnE3lpMb2gtsWlk2nHL~kHqVAbwqP6PxZGEYTEf9I5wB_I~lcFBHfToKMF6kOQrkP0y~mU-.jpg</url>
       </image>
     </images>
   </property>
